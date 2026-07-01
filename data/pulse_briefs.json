@@ -1,0 +1,86 @@
+[
+  {
+    "id": "brief_2026w26",
+    "week": "2026-06-29",
+    "generated_date": "2026-06-29",
+    "summary": "Margins tightened this week on leafy and brassica items as the Salinas transition reduced yields while spot prices firmed. Cilantro and romaine saw the sharpest effective-cost moves. Cucurbit supply stable; mango softening into peak.",
+    "down_movers": [
+      {
+        "commodity_id": "com_cilantro",
+        "headline": "Cilantro margin down to 10.8%",
+        "body": "Effective cost $26.53/case (30ct) on 66.6% yield against a $18.14 raw price. Week-over-week margin move -12.4 pts.",
+        "metrics": {
+          "margin_pct": 10.8,
+          "effective_cost": 26.53,
+          "yield_pct": 66.6,
+          "delta": -12.4
+        }
+      },
+      {
+        "commodity_id": "com_broccoli",
+        "headline": "Broccoli margin down to 10.4%",
+        "body": "Effective cost $42.01/case (14ct) on 55.1% yield against a $23.85 raw price. Week-over-week margin move -11.9 pts.",
+        "metrics": {
+          "margin_pct": 10.4,
+          "effective_cost": 42.01,
+          "yield_pct": 55.1,
+          "delta": -11.9
+        }
+      },
+      {
+        "commodity_id": "com_beet",
+        "headline": "Beet margin down to 11.1%",
+        "body": "Effective cost $25.03/case (25lb) on 75.4% yield against a $20.04 raw price. Week-over-week margin move -10.7 pts.",
+        "metrics": {
+          "margin_pct": 11.1,
+          "effective_cost": 25.03,
+          "yield_pct": 75.4,
+          "delta": -10.7
+        }
+      }
+    ],
+    "up_movers": [
+      {
+        "commodity_id": "com_brussels",
+        "headline": "Brussels Sprouts margin up to 24.6%",
+        "body": "Effective cost $61.71/case (25lb) on 64.9% yield against a $42.47 raw price. Week-over-week margin move 13.1 pts.",
+        "metrics": {
+          "margin_pct": 24.6,
+          "effective_cost": 61.71,
+          "yield_pct": 64.9,
+          "delta": 13.1
+        }
+      },
+      {
+        "commodity_id": "com_mango",
+        "headline": "Mango margin up to 22.7%",
+        "body": "Effective cost $24.77/case (10-12ct) on 60.6% yield against a $15.47 raw price. Week-over-week margin move 10.3 pts.",
+        "metrics": {
+          "margin_pct": 22.7,
+          "effective_cost": 24.77,
+          "yield_pct": 60.6,
+          "delta": 10.3
+        }
+      },
+      {
+        "commodity_id": "com_springmix",
+        "headline": "Spring Mix margin up to 24.9%",
+        "body": "Effective cost $5.24/lb on 77.9% yield against a $4.2 raw price. Week-over-week margin move 7.8 pts.",
+        "metrics": {
+          "margin_pct": 24.9,
+          "effective_cost": 5.24,
+          "yield_pct": 77.9,
+          "delta": 7.8
+        }
+      }
+    ],
+    "alerts_referenced": [
+      "alr_0001",
+      "alr_0002",
+      "alr_0003",
+      "alr_0004",
+      "alr_0005"
+    ],
+    "freshness": "All internal figures synced within 24h except watermelon stock (held by staleness gate)."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "clinton",
+    "name": "Clinton",
+    "role": "admin",
+    "home_view": "dashboard"
+  },
+  {
+    "id": "buyer2",
+    "name": "Procurement \u2014 Buyer",
+    "role": "buyer",
+    "home_view": "dashboard"
+  },
+  {
+    "id": "ops_lead",
+    "name": "Operations Lead",
+    "role": "ops",
+    "home_view": "desk_notes"
+  },
+  {
+    "id": "exec1",
+    "name": "Executive",
+    "role": "exec",
+    "home_view": "pulse_brief"
+  }
+]

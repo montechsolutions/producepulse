@@ -1,0 +1,2690 @@
+[
+  {
+    "id": "yld_0001",
+    "commodity_id": "com_romaine",
+    "week": "2026-03-30",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 65.0,
+    "variance_pts": 3.0
+  },
+  {
+    "id": "yld_0002",
+    "commodity_id": "com_romaine",
+    "week": "2026-04-06",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 58.3,
+    "variance_pts": -3.7
+  },
+  {
+    "id": "yld_0003",
+    "commodity_id": "com_romaine",
+    "week": "2026-04-13",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 64.5,
+    "variance_pts": 2.5
+  },
+  {
+    "id": "yld_0004",
+    "commodity_id": "com_romaine",
+    "week": "2026-04-20",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 65.6,
+    "variance_pts": 3.6
+  },
+  {
+    "id": "yld_0005",
+    "commodity_id": "com_romaine",
+    "week": "2026-04-27",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 61.4,
+    "variance_pts": -0.6
+  },
+  {
+    "id": "yld_0006",
+    "commodity_id": "com_romaine",
+    "week": "2026-05-04",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 63.1,
+    "variance_pts": 1.1
+  },
+  {
+    "id": "yld_0007",
+    "commodity_id": "com_romaine",
+    "week": "2026-05-11",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 57.6,
+    "variance_pts": -4.4
+  },
+  {
+    "id": "yld_0008",
+    "commodity_id": "com_romaine",
+    "week": "2026-05-18",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 61.7,
+    "variance_pts": -0.3
+  },
+  {
+    "id": "yld_0009",
+    "commodity_id": "com_romaine",
+    "week": "2026-05-25",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 58.1,
+    "variance_pts": -3.9
+  },
+  {
+    "id": "yld_0010",
+    "commodity_id": "com_romaine",
+    "week": "2026-06-01",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 65.8,
+    "variance_pts": 3.8
+  },
+  {
+    "id": "yld_0011",
+    "commodity_id": "com_romaine",
+    "week": "2026-06-08",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 65.8,
+    "variance_pts": 3.8
+  },
+  {
+    "id": "yld_0012",
+    "commodity_id": "com_romaine",
+    "week": "2026-06-15",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 56.2,
+    "variance_pts": -5.8
+  },
+  {
+    "id": "yld_0013",
+    "commodity_id": "com_romaine",
+    "week": "2026-06-22",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 65.5,
+    "variance_pts": 3.5
+  },
+  {
+    "id": "yld_0014",
+    "commodity_id": "com_romaine",
+    "week": "2026-06-29",
+    "expected_yield_pct": 62.0,
+    "actual_yield_pct": 65.7,
+    "variance_pts": 3.7
+  },
+  {
+    "id": "yld_0015",
+    "commodity_id": "com_iceberg",
+    "week": "2026-03-30",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 58.5,
+    "variance_pts": 0.5
+  },
+  {
+    "id": "yld_0016",
+    "commodity_id": "com_iceberg",
+    "week": "2026-04-06",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 61.7,
+    "variance_pts": 3.7
+  },
+  {
+    "id": "yld_0017",
+    "commodity_id": "com_iceberg",
+    "week": "2026-04-13",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 58.7,
+    "variance_pts": 0.7
+  },
+  {
+    "id": "yld_0018",
+    "commodity_id": "com_iceberg",
+    "week": "2026-04-20",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 61.2,
+    "variance_pts": 3.2
+  },
+  {
+    "id": "yld_0019",
+    "commodity_id": "com_iceberg",
+    "week": "2026-04-27",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 56.8,
+    "variance_pts": -1.2
+  },
+  {
+    "id": "yld_0020",
+    "commodity_id": "com_iceberg",
+    "week": "2026-05-04",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 53.2,
+    "variance_pts": -4.8
+  },
+  {
+    "id": "yld_0021",
+    "commodity_id": "com_iceberg",
+    "week": "2026-05-11",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 54.2,
+    "variance_pts": -3.8
+  },
+  {
+    "id": "yld_0022",
+    "commodity_id": "com_iceberg",
+    "week": "2026-05-18",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 58.1,
+    "variance_pts": 0.1
+  },
+  {
+    "id": "yld_0023",
+    "commodity_id": "com_iceberg",
+    "week": "2026-05-25",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 59.8,
+    "variance_pts": 1.8
+  },
+  {
+    "id": "yld_0024",
+    "commodity_id": "com_iceberg",
+    "week": "2026-06-01",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 52.8,
+    "variance_pts": -5.2
+  },
+  {
+    "id": "yld_0025",
+    "commodity_id": "com_iceberg",
+    "week": "2026-06-08",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 61.6,
+    "variance_pts": 3.6
+  },
+  {
+    "id": "yld_0026",
+    "commodity_id": "com_iceberg",
+    "week": "2026-06-15",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 56.9,
+    "variance_pts": -1.1
+  },
+  {
+    "id": "yld_0027",
+    "commodity_id": "com_iceberg",
+    "week": "2026-06-22",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 52.6,
+    "variance_pts": -5.4
+  },
+  {
+    "id": "yld_0028",
+    "commodity_id": "com_iceberg",
+    "week": "2026-06-29",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 59.2,
+    "variance_pts": 1.2
+  },
+  {
+    "id": "yld_0029",
+    "commodity_id": "com_spinach",
+    "week": "2026-03-30",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 72.1,
+    "variance_pts": -5.9
+  },
+  {
+    "id": "yld_0030",
+    "commodity_id": "com_spinach",
+    "week": "2026-04-06",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 76.5,
+    "variance_pts": -1.5
+  },
+  {
+    "id": "yld_0031",
+    "commodity_id": "com_spinach",
+    "week": "2026-04-13",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 80.9,
+    "variance_pts": 2.9
+  },
+  {
+    "id": "yld_0032",
+    "commodity_id": "com_spinach",
+    "week": "2026-04-20",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 76.4,
+    "variance_pts": -1.6
+  },
+  {
+    "id": "yld_0033",
+    "commodity_id": "com_spinach",
+    "week": "2026-04-27",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 81.0,
+    "variance_pts": 3.0
+  },
+  {
+    "id": "yld_0034",
+    "commodity_id": "com_spinach",
+    "week": "2026-05-04",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 80.4,
+    "variance_pts": 2.4
+  },
+  {
+    "id": "yld_0035",
+    "commodity_id": "com_spinach",
+    "week": "2026-05-11",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 75.0,
+    "variance_pts": -3.0
+  },
+  {
+    "id": "yld_0036",
+    "commodity_id": "com_spinach",
+    "week": "2026-05-18",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 75.4,
+    "variance_pts": -2.6
+  },
+  {
+    "id": "yld_0037",
+    "commodity_id": "com_spinach",
+    "week": "2026-05-25",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 75.8,
+    "variance_pts": -2.2
+  },
+  {
+    "id": "yld_0038",
+    "commodity_id": "com_spinach",
+    "week": "2026-06-01",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 74.7,
+    "variance_pts": -3.3
+  },
+  {
+    "id": "yld_0039",
+    "commodity_id": "com_spinach",
+    "week": "2026-06-08",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 77.7,
+    "variance_pts": -0.3
+  },
+  {
+    "id": "yld_0040",
+    "commodity_id": "com_spinach",
+    "week": "2026-06-15",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 80.3,
+    "variance_pts": 2.3
+  },
+  {
+    "id": "yld_0041",
+    "commodity_id": "com_spinach",
+    "week": "2026-06-22",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 80.2,
+    "variance_pts": 2.2
+  },
+  {
+    "id": "yld_0042",
+    "commodity_id": "com_spinach",
+    "week": "2026-06-29",
+    "expected_yield_pct": 78.0,
+    "actual_yield_pct": 76.9,
+    "variance_pts": -1.1
+  },
+  {
+    "id": "yld_0043",
+    "commodity_id": "com_kale",
+    "week": "2026-03-30",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 71.9,
+    "variance_pts": 1.9
+  },
+  {
+    "id": "yld_0044",
+    "commodity_id": "com_kale",
+    "week": "2026-04-06",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 70.4,
+    "variance_pts": 0.4
+  },
+  {
+    "id": "yld_0045",
+    "commodity_id": "com_kale",
+    "week": "2026-04-13",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 70.7,
+    "variance_pts": 0.7
+  },
+  {
+    "id": "yld_0046",
+    "commodity_id": "com_kale",
+    "week": "2026-04-20",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 73.1,
+    "variance_pts": 3.1
+  },
+  {
+    "id": "yld_0047",
+    "commodity_id": "com_kale",
+    "week": "2026-04-27",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 71.6,
+    "variance_pts": 1.6
+  },
+  {
+    "id": "yld_0048",
+    "commodity_id": "com_kale",
+    "week": "2026-05-04",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 70.0,
+    "variance_pts": 0.0
+  },
+  {
+    "id": "yld_0049",
+    "commodity_id": "com_kale",
+    "week": "2026-05-11",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 68.4,
+    "variance_pts": -1.6
+  },
+  {
+    "id": "yld_0050",
+    "commodity_id": "com_kale",
+    "week": "2026-05-18",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 73.7,
+    "variance_pts": 3.7
+  },
+  {
+    "id": "yld_0051",
+    "commodity_id": "com_kale",
+    "week": "2026-05-25",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 71.3,
+    "variance_pts": 1.3
+  },
+  {
+    "id": "yld_0052",
+    "commodity_id": "com_kale",
+    "week": "2026-06-01",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 69.8,
+    "variance_pts": -0.2
+  },
+  {
+    "id": "yld_0053",
+    "commodity_id": "com_kale",
+    "week": "2026-06-08",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 70.9,
+    "variance_pts": 0.9
+  },
+  {
+    "id": "yld_0054",
+    "commodity_id": "com_kale",
+    "week": "2026-06-15",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 67.6,
+    "variance_pts": -2.4
+  },
+  {
+    "id": "yld_0055",
+    "commodity_id": "com_kale",
+    "week": "2026-06-22",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 64.5,
+    "variance_pts": -5.5
+  },
+  {
+    "id": "yld_0056",
+    "commodity_id": "com_kale",
+    "week": "2026-06-29",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 64.8,
+    "variance_pts": -5.2
+  },
+  {
+    "id": "yld_0057",
+    "commodity_id": "com_springmix",
+    "week": "2026-03-30",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 75.6,
+    "variance_pts": 1.6
+  },
+  {
+    "id": "yld_0058",
+    "commodity_id": "com_springmix",
+    "week": "2026-04-06",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 71.2,
+    "variance_pts": -2.8
+  },
+  {
+    "id": "yld_0059",
+    "commodity_id": "com_springmix",
+    "week": "2026-04-13",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 76.0,
+    "variance_pts": 2.0
+  },
+  {
+    "id": "yld_0060",
+    "commodity_id": "com_springmix",
+    "week": "2026-04-20",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 71.6,
+    "variance_pts": -2.4
+  },
+  {
+    "id": "yld_0061",
+    "commodity_id": "com_springmix",
+    "week": "2026-04-27",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 69.4,
+    "variance_pts": -4.6
+  },
+  {
+    "id": "yld_0062",
+    "commodity_id": "com_springmix",
+    "week": "2026-05-04",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 75.8,
+    "variance_pts": 1.8
+  },
+  {
+    "id": "yld_0063",
+    "commodity_id": "com_springmix",
+    "week": "2026-05-11",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 69.6,
+    "variance_pts": -4.4
+  },
+  {
+    "id": "yld_0064",
+    "commodity_id": "com_springmix",
+    "week": "2026-05-18",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 76.3,
+    "variance_pts": 2.3
+  },
+  {
+    "id": "yld_0065",
+    "commodity_id": "com_springmix",
+    "week": "2026-05-25",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 74.9,
+    "variance_pts": 0.9
+  },
+  {
+    "id": "yld_0066",
+    "commodity_id": "com_springmix",
+    "week": "2026-06-01",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 75.1,
+    "variance_pts": 1.1
+  },
+  {
+    "id": "yld_0067",
+    "commodity_id": "com_springmix",
+    "week": "2026-06-08",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 72.2,
+    "variance_pts": -1.8
+  },
+  {
+    "id": "yld_0068",
+    "commodity_id": "com_springmix",
+    "week": "2026-06-15",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 69.3,
+    "variance_pts": -4.7
+  },
+  {
+    "id": "yld_0069",
+    "commodity_id": "com_springmix",
+    "week": "2026-06-22",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 74.9,
+    "variance_pts": 0.9
+  },
+  {
+    "id": "yld_0070",
+    "commodity_id": "com_springmix",
+    "week": "2026-06-29",
+    "expected_yield_pct": 74.0,
+    "actual_yield_pct": 77.9,
+    "variance_pts": 3.9
+  },
+  {
+    "id": "yld_0071",
+    "commodity_id": "com_broccoli",
+    "week": "2026-03-30",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 50.7,
+    "variance_pts": -4.3
+  },
+  {
+    "id": "yld_0072",
+    "commodity_id": "com_broccoli",
+    "week": "2026-04-06",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 50.2,
+    "variance_pts": -4.8
+  },
+  {
+    "id": "yld_0073",
+    "commodity_id": "com_broccoli",
+    "week": "2026-04-13",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 55.9,
+    "variance_pts": 0.9
+  },
+  {
+    "id": "yld_0074",
+    "commodity_id": "com_broccoli",
+    "week": "2026-04-20",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 58.8,
+    "variance_pts": 3.8
+  },
+  {
+    "id": "yld_0075",
+    "commodity_id": "com_broccoli",
+    "week": "2026-04-27",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 50.1,
+    "variance_pts": -4.9
+  },
+  {
+    "id": "yld_0076",
+    "commodity_id": "com_broccoli",
+    "week": "2026-05-04",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 53.3,
+    "variance_pts": -1.7
+  },
+  {
+    "id": "yld_0077",
+    "commodity_id": "com_broccoli",
+    "week": "2026-05-11",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 55.6,
+    "variance_pts": 0.6
+  },
+  {
+    "id": "yld_0078",
+    "commodity_id": "com_broccoli",
+    "week": "2026-05-18",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 58.1,
+    "variance_pts": 3.1
+  },
+  {
+    "id": "yld_0079",
+    "commodity_id": "com_broccoli",
+    "week": "2026-05-25",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 49.1,
+    "variance_pts": -5.9
+  },
+  {
+    "id": "yld_0080",
+    "commodity_id": "com_broccoli",
+    "week": "2026-06-01",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 55.0,
+    "variance_pts": 0.0
+  },
+  {
+    "id": "yld_0081",
+    "commodity_id": "com_broccoli",
+    "week": "2026-06-08",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 55.7,
+    "variance_pts": 0.7
+  },
+  {
+    "id": "yld_0082",
+    "commodity_id": "com_broccoli",
+    "week": "2026-06-15",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 56.5,
+    "variance_pts": 1.5
+  },
+  {
+    "id": "yld_0083",
+    "commodity_id": "com_broccoli",
+    "week": "2026-06-22",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 52.5,
+    "variance_pts": -2.5
+  },
+  {
+    "id": "yld_0084",
+    "commodity_id": "com_broccoli",
+    "week": "2026-06-29",
+    "expected_yield_pct": 55.0,
+    "actual_yield_pct": 55.1,
+    "variance_pts": 0.1
+  },
+  {
+    "id": "yld_0085",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-03-30",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 50.2,
+    "variance_pts": 2.2
+  },
+  {
+    "id": "yld_0086",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-04-06",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 49.2,
+    "variance_pts": 1.2
+  },
+  {
+    "id": "yld_0087",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-04-13",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 49.5,
+    "variance_pts": 1.5
+  },
+  {
+    "id": "yld_0088",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-04-20",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 51.2,
+    "variance_pts": 3.2
+  },
+  {
+    "id": "yld_0089",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-04-27",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 46.7,
+    "variance_pts": -1.3
+  },
+  {
+    "id": "yld_0090",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-05-04",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 48.7,
+    "variance_pts": 0.7
+  },
+  {
+    "id": "yld_0091",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-05-11",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 51.8,
+    "variance_pts": 3.8
+  },
+  {
+    "id": "yld_0092",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-05-18",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 46.1,
+    "variance_pts": -1.9
+  },
+  {
+    "id": "yld_0093",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-05-25",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 46.7,
+    "variance_pts": -1.3
+  },
+  {
+    "id": "yld_0094",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-06-01",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 45.6,
+    "variance_pts": -2.4
+  },
+  {
+    "id": "yld_0095",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-06-08",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 42.8,
+    "variance_pts": -5.2
+  },
+  {
+    "id": "yld_0096",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-06-15",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 46.6,
+    "variance_pts": -1.4
+  },
+  {
+    "id": "yld_0097",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-06-22",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 50.4,
+    "variance_pts": 2.4
+  },
+  {
+    "id": "yld_0098",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-06-29",
+    "expected_yield_pct": 48.0,
+    "actual_yield_pct": 51.8,
+    "variance_pts": 3.8
+  },
+  {
+    "id": "yld_0099",
+    "commodity_id": "com_brussels",
+    "week": "2026-03-30",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 68.9,
+    "variance_pts": 2.9
+  },
+  {
+    "id": "yld_0100",
+    "commodity_id": "com_brussels",
+    "week": "2026-04-06",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 63.7,
+    "variance_pts": -2.3
+  },
+  {
+    "id": "yld_0101",
+    "commodity_id": "com_brussels",
+    "week": "2026-04-13",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 66.7,
+    "variance_pts": 0.7
+  },
+  {
+    "id": "yld_0102",
+    "commodity_id": "com_brussels",
+    "week": "2026-04-20",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 66.8,
+    "variance_pts": 0.8
+  },
+  {
+    "id": "yld_0103",
+    "commodity_id": "com_brussels",
+    "week": "2026-04-27",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 67.0,
+    "variance_pts": 1.0
+  },
+  {
+    "id": "yld_0104",
+    "commodity_id": "com_brussels",
+    "week": "2026-05-04",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 68.9,
+    "variance_pts": 2.9
+  },
+  {
+    "id": "yld_0105",
+    "commodity_id": "com_brussels",
+    "week": "2026-05-11",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 62.0,
+    "variance_pts": -4.0
+  },
+  {
+    "id": "yld_0106",
+    "commodity_id": "com_brussels",
+    "week": "2026-05-18",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 64.0,
+    "variance_pts": -2.0
+  },
+  {
+    "id": "yld_0107",
+    "commodity_id": "com_brussels",
+    "week": "2026-05-25",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 65.0,
+    "variance_pts": -1.0
+  },
+  {
+    "id": "yld_0108",
+    "commodity_id": "com_brussels",
+    "week": "2026-06-01",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 65.9,
+    "variance_pts": -0.1
+  },
+  {
+    "id": "yld_0109",
+    "commodity_id": "com_brussels",
+    "week": "2026-06-08",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 69.4,
+    "variance_pts": 3.4
+  },
+  {
+    "id": "yld_0110",
+    "commodity_id": "com_brussels",
+    "week": "2026-06-15",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 69.5,
+    "variance_pts": 3.5
+  },
+  {
+    "id": "yld_0111",
+    "commodity_id": "com_brussels",
+    "week": "2026-06-22",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 61.5,
+    "variance_pts": -4.5
+  },
+  {
+    "id": "yld_0112",
+    "commodity_id": "com_brussels",
+    "week": "2026-06-29",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 64.9,
+    "variance_pts": -1.1
+  },
+  {
+    "id": "yld_0113",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-03-30",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 78.3,
+    "variance_pts": -5.7
+  },
+  {
+    "id": "yld_0114",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-04-06",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 83.0,
+    "variance_pts": -1.0
+  },
+  {
+    "id": "yld_0115",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-04-13",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 84.0,
+    "variance_pts": 0.0
+  },
+  {
+    "id": "yld_0116",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-04-20",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 84.2,
+    "variance_pts": 0.2
+  },
+  {
+    "id": "yld_0117",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-04-27",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 83.2,
+    "variance_pts": -0.8
+  },
+  {
+    "id": "yld_0118",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-05-04",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 80.9,
+    "variance_pts": -3.1
+  },
+  {
+    "id": "yld_0119",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-05-11",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 83.4,
+    "variance_pts": -0.6
+  },
+  {
+    "id": "yld_0120",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-05-18",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 78.2,
+    "variance_pts": -5.8
+  },
+  {
+    "id": "yld_0121",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-05-25",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 86.8,
+    "variance_pts": 2.8
+  },
+  {
+    "id": "yld_0122",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-06-01",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 86.5,
+    "variance_pts": 2.5
+  },
+  {
+    "id": "yld_0123",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-06-08",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 79.8,
+    "variance_pts": -4.2
+  },
+  {
+    "id": "yld_0124",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-06-15",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 86.8,
+    "variance_pts": 2.8
+  },
+  {
+    "id": "yld_0125",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-06-22",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 81.1,
+    "variance_pts": -2.9
+  },
+  {
+    "id": "yld_0126",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-06-29",
+    "expected_yield_pct": 84.0,
+    "actual_yield_pct": 83.7,
+    "variance_pts": -0.3
+  },
+  {
+    "id": "yld_0127",
+    "commodity_id": "com_onion_red",
+    "week": "2026-03-30",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 81.4,
+    "variance_pts": -0.6
+  },
+  {
+    "id": "yld_0128",
+    "commodity_id": "com_onion_red",
+    "week": "2026-04-06",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 77.6,
+    "variance_pts": -4.4
+  },
+  {
+    "id": "yld_0129",
+    "commodity_id": "com_onion_red",
+    "week": "2026-04-13",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 81.9,
+    "variance_pts": -0.1
+  },
+  {
+    "id": "yld_0130",
+    "commodity_id": "com_onion_red",
+    "week": "2026-04-20",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 83.7,
+    "variance_pts": 1.7
+  },
+  {
+    "id": "yld_0131",
+    "commodity_id": "com_onion_red",
+    "week": "2026-04-27",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 81.9,
+    "variance_pts": -0.1
+  },
+  {
+    "id": "yld_0132",
+    "commodity_id": "com_onion_red",
+    "week": "2026-05-04",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 84.1,
+    "variance_pts": 2.1
+  },
+  {
+    "id": "yld_0133",
+    "commodity_id": "com_onion_red",
+    "week": "2026-05-11",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 82.3,
+    "variance_pts": 0.3
+  },
+  {
+    "id": "yld_0134",
+    "commodity_id": "com_onion_red",
+    "week": "2026-05-18",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 85.9,
+    "variance_pts": 3.9
+  },
+  {
+    "id": "yld_0135",
+    "commodity_id": "com_onion_red",
+    "week": "2026-05-25",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 78.4,
+    "variance_pts": -3.6
+  },
+  {
+    "id": "yld_0136",
+    "commodity_id": "com_onion_red",
+    "week": "2026-06-01",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 76.8,
+    "variance_pts": -5.2
+  },
+  {
+    "id": "yld_0137",
+    "commodity_id": "com_onion_red",
+    "week": "2026-06-08",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 77.1,
+    "variance_pts": -4.9
+  },
+  {
+    "id": "yld_0138",
+    "commodity_id": "com_onion_red",
+    "week": "2026-06-15",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 76.4,
+    "variance_pts": -5.6
+  },
+  {
+    "id": "yld_0139",
+    "commodity_id": "com_onion_red",
+    "week": "2026-06-22",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 81.1,
+    "variance_pts": -0.9
+  },
+  {
+    "id": "yld_0140",
+    "commodity_id": "com_onion_red",
+    "week": "2026-06-29",
+    "expected_yield_pct": 82.0,
+    "actual_yield_pct": 80.7,
+    "variance_pts": -1.3
+  },
+  {
+    "id": "yld_0141",
+    "commodity_id": "com_garlic",
+    "week": "2026-03-30",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 87.7,
+    "variance_pts": -0.3
+  },
+  {
+    "id": "yld_0142",
+    "commodity_id": "com_garlic",
+    "week": "2026-04-06",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 86.9,
+    "variance_pts": -1.1
+  },
+  {
+    "id": "yld_0143",
+    "commodity_id": "com_garlic",
+    "week": "2026-04-13",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 87.0,
+    "variance_pts": -1.0
+  },
+  {
+    "id": "yld_0144",
+    "commodity_id": "com_garlic",
+    "week": "2026-04-20",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 83.7,
+    "variance_pts": -4.3
+  },
+  {
+    "id": "yld_0145",
+    "commodity_id": "com_garlic",
+    "week": "2026-04-27",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 84.0,
+    "variance_pts": -4.0
+  },
+  {
+    "id": "yld_0146",
+    "commodity_id": "com_garlic",
+    "week": "2026-05-04",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 82.8,
+    "variance_pts": -5.2
+  },
+  {
+    "id": "yld_0147",
+    "commodity_id": "com_garlic",
+    "week": "2026-05-11",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 84.7,
+    "variance_pts": -3.3
+  },
+  {
+    "id": "yld_0148",
+    "commodity_id": "com_garlic",
+    "week": "2026-05-18",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 90.0,
+    "variance_pts": 2.0
+  },
+  {
+    "id": "yld_0149",
+    "commodity_id": "com_garlic",
+    "week": "2026-05-25",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 89.2,
+    "variance_pts": 1.2
+  },
+  {
+    "id": "yld_0150",
+    "commodity_id": "com_garlic",
+    "week": "2026-06-01",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 84.7,
+    "variance_pts": -3.3
+  },
+  {
+    "id": "yld_0151",
+    "commodity_id": "com_garlic",
+    "week": "2026-06-08",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 86.3,
+    "variance_pts": -1.7
+  },
+  {
+    "id": "yld_0152",
+    "commodity_id": "com_garlic",
+    "week": "2026-06-15",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 90.2,
+    "variance_pts": 2.2
+  },
+  {
+    "id": "yld_0153",
+    "commodity_id": "com_garlic",
+    "week": "2026-06-22",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 88.6,
+    "variance_pts": 0.6
+  },
+  {
+    "id": "yld_0154",
+    "commodity_id": "com_garlic",
+    "week": "2026-06-29",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 84.5,
+    "variance_pts": -3.5
+  },
+  {
+    "id": "yld_0155",
+    "commodity_id": "com_carrot",
+    "week": "2026-03-30",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 79.5,
+    "variance_pts": -0.5
+  },
+  {
+    "id": "yld_0156",
+    "commodity_id": "com_carrot",
+    "week": "2026-04-06",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 79.2,
+    "variance_pts": -0.8
+  },
+  {
+    "id": "yld_0157",
+    "commodity_id": "com_carrot",
+    "week": "2026-04-13",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 80.6,
+    "variance_pts": 0.6
+  },
+  {
+    "id": "yld_0158",
+    "commodity_id": "com_carrot",
+    "week": "2026-04-20",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 76.7,
+    "variance_pts": -3.3
+  },
+  {
+    "id": "yld_0159",
+    "commodity_id": "com_carrot",
+    "week": "2026-04-27",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 82.5,
+    "variance_pts": 2.5
+  },
+  {
+    "id": "yld_0160",
+    "commodity_id": "com_carrot",
+    "week": "2026-05-04",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 81.3,
+    "variance_pts": 1.3
+  },
+  {
+    "id": "yld_0161",
+    "commodity_id": "com_carrot",
+    "week": "2026-05-11",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 78.6,
+    "variance_pts": -1.4
+  },
+  {
+    "id": "yld_0162",
+    "commodity_id": "com_carrot",
+    "week": "2026-05-18",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 81.7,
+    "variance_pts": 1.7
+  },
+  {
+    "id": "yld_0163",
+    "commodity_id": "com_carrot",
+    "week": "2026-05-25",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 82.6,
+    "variance_pts": 2.6
+  },
+  {
+    "id": "yld_0164",
+    "commodity_id": "com_carrot",
+    "week": "2026-06-01",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 82.5,
+    "variance_pts": 2.5
+  },
+  {
+    "id": "yld_0165",
+    "commodity_id": "com_carrot",
+    "week": "2026-06-08",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 75.6,
+    "variance_pts": -4.4
+  },
+  {
+    "id": "yld_0166",
+    "commodity_id": "com_carrot",
+    "week": "2026-06-15",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 76.4,
+    "variance_pts": -3.6
+  },
+  {
+    "id": "yld_0167",
+    "commodity_id": "com_carrot",
+    "week": "2026-06-22",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 82.0,
+    "variance_pts": 2.0
+  },
+  {
+    "id": "yld_0168",
+    "commodity_id": "com_carrot",
+    "week": "2026-06-29",
+    "expected_yield_pct": 80.0,
+    "actual_yield_pct": 83.9,
+    "variance_pts": 3.9
+  },
+  {
+    "id": "yld_0169",
+    "commodity_id": "com_beet",
+    "week": "2026-03-30",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 68.0,
+    "variance_pts": -4.0
+  },
+  {
+    "id": "yld_0170",
+    "commodity_id": "com_beet",
+    "week": "2026-04-06",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 73.9,
+    "variance_pts": 1.9
+  },
+  {
+    "id": "yld_0171",
+    "commodity_id": "com_beet",
+    "week": "2026-04-13",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 72.4,
+    "variance_pts": 0.4
+  },
+  {
+    "id": "yld_0172",
+    "commodity_id": "com_beet",
+    "week": "2026-04-20",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 73.8,
+    "variance_pts": 1.8
+  },
+  {
+    "id": "yld_0173",
+    "commodity_id": "com_beet",
+    "week": "2026-04-27",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 69.1,
+    "variance_pts": -2.9
+  },
+  {
+    "id": "yld_0174",
+    "commodity_id": "com_beet",
+    "week": "2026-05-04",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 75.6,
+    "variance_pts": 3.6
+  },
+  {
+    "id": "yld_0175",
+    "commodity_id": "com_beet",
+    "week": "2026-05-11",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 74.9,
+    "variance_pts": 2.9
+  },
+  {
+    "id": "yld_0176",
+    "commodity_id": "com_beet",
+    "week": "2026-05-18",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 74.4,
+    "variance_pts": 2.4
+  },
+  {
+    "id": "yld_0177",
+    "commodity_id": "com_beet",
+    "week": "2026-05-25",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 71.0,
+    "variance_pts": -1.0
+  },
+  {
+    "id": "yld_0178",
+    "commodity_id": "com_beet",
+    "week": "2026-06-01",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 71.8,
+    "variance_pts": -0.2
+  },
+  {
+    "id": "yld_0179",
+    "commodity_id": "com_beet",
+    "week": "2026-06-08",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 71.0,
+    "variance_pts": -1.0
+  },
+  {
+    "id": "yld_0180",
+    "commodity_id": "com_beet",
+    "week": "2026-06-15",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 73.7,
+    "variance_pts": 1.7
+  },
+  {
+    "id": "yld_0181",
+    "commodity_id": "com_beet",
+    "week": "2026-06-22",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 73.4,
+    "variance_pts": 1.4
+  },
+  {
+    "id": "yld_0182",
+    "commodity_id": "com_beet",
+    "week": "2026-06-29",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 75.4,
+    "variance_pts": 3.4
+  },
+  {
+    "id": "yld_0183",
+    "commodity_id": "com_radish",
+    "week": "2026-03-30",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 64.1,
+    "variance_pts": -3.9
+  },
+  {
+    "id": "yld_0184",
+    "commodity_id": "com_radish",
+    "week": "2026-04-06",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 70.6,
+    "variance_pts": 2.6
+  },
+  {
+    "id": "yld_0185",
+    "commodity_id": "com_radish",
+    "week": "2026-04-13",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 69.0,
+    "variance_pts": 1.0
+  },
+  {
+    "id": "yld_0186",
+    "commodity_id": "com_radish",
+    "week": "2026-04-20",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 66.7,
+    "variance_pts": -1.3
+  },
+  {
+    "id": "yld_0187",
+    "commodity_id": "com_radish",
+    "week": "2026-04-27",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 69.8,
+    "variance_pts": 1.8
+  },
+  {
+    "id": "yld_0188",
+    "commodity_id": "com_radish",
+    "week": "2026-05-04",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 65.7,
+    "variance_pts": -2.3
+  },
+  {
+    "id": "yld_0189",
+    "commodity_id": "com_radish",
+    "week": "2026-05-11",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 71.1,
+    "variance_pts": 3.1
+  },
+  {
+    "id": "yld_0190",
+    "commodity_id": "com_radish",
+    "week": "2026-05-18",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 70.0,
+    "variance_pts": 2.0
+  },
+  {
+    "id": "yld_0191",
+    "commodity_id": "com_radish",
+    "week": "2026-05-25",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 68.7,
+    "variance_pts": 0.7
+  },
+  {
+    "id": "yld_0192",
+    "commodity_id": "com_radish",
+    "week": "2026-06-01",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 68.4,
+    "variance_pts": 0.4
+  },
+  {
+    "id": "yld_0193",
+    "commodity_id": "com_radish",
+    "week": "2026-06-08",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 68.9,
+    "variance_pts": 0.9
+  },
+  {
+    "id": "yld_0194",
+    "commodity_id": "com_radish",
+    "week": "2026-06-15",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 66.4,
+    "variance_pts": -1.6
+  },
+  {
+    "id": "yld_0195",
+    "commodity_id": "com_radish",
+    "week": "2026-06-22",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 71.3,
+    "variance_pts": 3.3
+  },
+  {
+    "id": "yld_0196",
+    "commodity_id": "com_radish",
+    "week": "2026-06-29",
+    "expected_yield_pct": 68.0,
+    "actual_yield_pct": 71.4,
+    "variance_pts": 3.4
+  },
+  {
+    "id": "yld_0197",
+    "commodity_id": "com_honeydew",
+    "week": "2026-03-30",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 54.6,
+    "variance_pts": 2.6
+  },
+  {
+    "id": "yld_0198",
+    "commodity_id": "com_honeydew",
+    "week": "2026-04-06",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 49.2,
+    "variance_pts": -2.8
+  },
+  {
+    "id": "yld_0199",
+    "commodity_id": "com_honeydew",
+    "week": "2026-04-13",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 53.9,
+    "variance_pts": 1.9
+  },
+  {
+    "id": "yld_0200",
+    "commodity_id": "com_honeydew",
+    "week": "2026-04-20",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 53.8,
+    "variance_pts": 1.8
+  },
+  {
+    "id": "yld_0201",
+    "commodity_id": "com_honeydew",
+    "week": "2026-04-27",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 55.3,
+    "variance_pts": 3.3
+  },
+  {
+    "id": "yld_0202",
+    "commodity_id": "com_honeydew",
+    "week": "2026-05-04",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 55.2,
+    "variance_pts": 3.2
+  },
+  {
+    "id": "yld_0203",
+    "commodity_id": "com_honeydew",
+    "week": "2026-05-11",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 48.6,
+    "variance_pts": -3.4
+  },
+  {
+    "id": "yld_0204",
+    "commodity_id": "com_honeydew",
+    "week": "2026-05-18",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 53.3,
+    "variance_pts": 1.3
+  },
+  {
+    "id": "yld_0205",
+    "commodity_id": "com_honeydew",
+    "week": "2026-05-25",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 53.0,
+    "variance_pts": 1.0
+  },
+  {
+    "id": "yld_0206",
+    "commodity_id": "com_honeydew",
+    "week": "2026-06-01",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 47.8,
+    "variance_pts": -4.2
+  },
+  {
+    "id": "yld_0207",
+    "commodity_id": "com_honeydew",
+    "week": "2026-06-08",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 46.0,
+    "variance_pts": -6.0
+  },
+  {
+    "id": "yld_0208",
+    "commodity_id": "com_honeydew",
+    "week": "2026-06-15",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 51.8,
+    "variance_pts": -0.2
+  },
+  {
+    "id": "yld_0209",
+    "commodity_id": "com_honeydew",
+    "week": "2026-06-22",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 53.1,
+    "variance_pts": 1.1
+  },
+  {
+    "id": "yld_0210",
+    "commodity_id": "com_honeydew",
+    "week": "2026-06-29",
+    "expected_yield_pct": 52.0,
+    "actual_yield_pct": 47.3,
+    "variance_pts": -4.7
+  },
+  {
+    "id": "yld_0211",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-03-30",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 53.4,
+    "variance_pts": 3.4
+  },
+  {
+    "id": "yld_0212",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-04-06",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 45.3,
+    "variance_pts": -4.7
+  },
+  {
+    "id": "yld_0213",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-04-13",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 47.3,
+    "variance_pts": -2.7
+  },
+  {
+    "id": "yld_0214",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-04-20",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 47.7,
+    "variance_pts": -2.3
+  },
+  {
+    "id": "yld_0215",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-04-27",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 52.3,
+    "variance_pts": 2.3
+  },
+  {
+    "id": "yld_0216",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-05-04",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 44.2,
+    "variance_pts": -5.8
+  },
+  {
+    "id": "yld_0217",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-05-11",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 46.3,
+    "variance_pts": -3.7
+  },
+  {
+    "id": "yld_0218",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-05-18",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 46.6,
+    "variance_pts": -3.4
+  },
+  {
+    "id": "yld_0219",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-05-25",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 50.2,
+    "variance_pts": 0.2
+  },
+  {
+    "id": "yld_0220",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-06-01",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 53.6,
+    "variance_pts": 3.6
+  },
+  {
+    "id": "yld_0221",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-06-08",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 44.1,
+    "variance_pts": -5.9
+  },
+  {
+    "id": "yld_0222",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-06-15",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 53.3,
+    "variance_pts": 3.3
+  },
+  {
+    "id": "yld_0223",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-06-22",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 46.2,
+    "variance_pts": -3.8
+  },
+  {
+    "id": "yld_0224",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-06-29",
+    "expected_yield_pct": 50.0,
+    "actual_yield_pct": 52.1,
+    "variance_pts": 2.1
+  },
+  {
+    "id": "yld_0225",
+    "commodity_id": "com_watermelon",
+    "week": "2026-03-30",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 43.8,
+    "variance_pts": -2.2
+  },
+  {
+    "id": "yld_0226",
+    "commodity_id": "com_watermelon",
+    "week": "2026-04-06",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 42.2,
+    "variance_pts": -3.8
+  },
+  {
+    "id": "yld_0227",
+    "commodity_id": "com_watermelon",
+    "week": "2026-04-13",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 41.9,
+    "variance_pts": -4.1
+  },
+  {
+    "id": "yld_0228",
+    "commodity_id": "com_watermelon",
+    "week": "2026-04-20",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 40.3,
+    "variance_pts": -5.7
+  },
+  {
+    "id": "yld_0229",
+    "commodity_id": "com_watermelon",
+    "week": "2026-04-27",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 44.5,
+    "variance_pts": -1.5
+  },
+  {
+    "id": "yld_0230",
+    "commodity_id": "com_watermelon",
+    "week": "2026-05-04",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 46.5,
+    "variance_pts": 0.5
+  },
+  {
+    "id": "yld_0231",
+    "commodity_id": "com_watermelon",
+    "week": "2026-05-11",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 48.7,
+    "variance_pts": 2.7
+  },
+  {
+    "id": "yld_0232",
+    "commodity_id": "com_watermelon",
+    "week": "2026-05-18",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 42.1,
+    "variance_pts": -3.9
+  },
+  {
+    "id": "yld_0233",
+    "commodity_id": "com_watermelon",
+    "week": "2026-05-25",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 46.0,
+    "variance_pts": 0.0
+  },
+  {
+    "id": "yld_0234",
+    "commodity_id": "com_watermelon",
+    "week": "2026-06-01",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 40.5,
+    "variance_pts": -5.5
+  },
+  {
+    "id": "yld_0235",
+    "commodity_id": "com_watermelon",
+    "week": "2026-06-08",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 43.5,
+    "variance_pts": -2.5
+  },
+  {
+    "id": "yld_0236",
+    "commodity_id": "com_watermelon",
+    "week": "2026-06-15",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 48.0,
+    "variance_pts": 2.0
+  },
+  {
+    "id": "yld_0237",
+    "commodity_id": "com_watermelon",
+    "week": "2026-06-22",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 40.1,
+    "variance_pts": -5.9
+  },
+  {
+    "id": "yld_0238",
+    "commodity_id": "com_watermelon",
+    "week": "2026-06-29",
+    "expected_yield_pct": 46.0,
+    "actual_yield_pct": 49.8,
+    "variance_pts": 3.8
+  },
+  {
+    "id": "yld_0239",
+    "commodity_id": "com_cucumber",
+    "week": "2026-03-30",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 78.9,
+    "variance_pts": 2.9
+  },
+  {
+    "id": "yld_0240",
+    "commodity_id": "com_cucumber",
+    "week": "2026-04-06",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 71.7,
+    "variance_pts": -4.3
+  },
+  {
+    "id": "yld_0241",
+    "commodity_id": "com_cucumber",
+    "week": "2026-04-13",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 74.7,
+    "variance_pts": -1.3
+  },
+  {
+    "id": "yld_0242",
+    "commodity_id": "com_cucumber",
+    "week": "2026-04-20",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 74.3,
+    "variance_pts": -1.7
+  },
+  {
+    "id": "yld_0243",
+    "commodity_id": "com_cucumber",
+    "week": "2026-04-27",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 79.8,
+    "variance_pts": 3.8
+  },
+  {
+    "id": "yld_0244",
+    "commodity_id": "com_cucumber",
+    "week": "2026-05-04",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 72.8,
+    "variance_pts": -3.2
+  },
+  {
+    "id": "yld_0245",
+    "commodity_id": "com_cucumber",
+    "week": "2026-05-11",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 79.0,
+    "variance_pts": 3.0
+  },
+  {
+    "id": "yld_0246",
+    "commodity_id": "com_cucumber",
+    "week": "2026-05-18",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 79.3,
+    "variance_pts": 3.3
+  },
+  {
+    "id": "yld_0247",
+    "commodity_id": "com_cucumber",
+    "week": "2026-05-25",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 71.6,
+    "variance_pts": -4.4
+  },
+  {
+    "id": "yld_0248",
+    "commodity_id": "com_cucumber",
+    "week": "2026-06-01",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 79.5,
+    "variance_pts": 3.5
+  },
+  {
+    "id": "yld_0249",
+    "commodity_id": "com_cucumber",
+    "week": "2026-06-08",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 76.4,
+    "variance_pts": 0.4
+  },
+  {
+    "id": "yld_0250",
+    "commodity_id": "com_cucumber",
+    "week": "2026-06-15",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 70.5,
+    "variance_pts": -5.5
+  },
+  {
+    "id": "yld_0251",
+    "commodity_id": "com_cucumber",
+    "week": "2026-06-22",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 71.6,
+    "variance_pts": -4.4
+  },
+  {
+    "id": "yld_0252",
+    "commodity_id": "com_cucumber",
+    "week": "2026-06-29",
+    "expected_yield_pct": 76.0,
+    "actual_yield_pct": 79.0,
+    "variance_pts": 3.0
+  },
+  {
+    "id": "yld_0253",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-03-30",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 73.9,
+    "variance_pts": 3.9
+  },
+  {
+    "id": "yld_0254",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-04-06",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 65.1,
+    "variance_pts": -4.9
+  },
+  {
+    "id": "yld_0255",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-04-13",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 67.5,
+    "variance_pts": -2.5
+  },
+  {
+    "id": "yld_0256",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-04-20",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 72.3,
+    "variance_pts": 2.3
+  },
+  {
+    "id": "yld_0257",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-04-27",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 69.6,
+    "variance_pts": -0.4
+  },
+  {
+    "id": "yld_0258",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-05-04",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 74.0,
+    "variance_pts": 4.0
+  },
+  {
+    "id": "yld_0259",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-05-11",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 65.8,
+    "variance_pts": -4.2
+  },
+  {
+    "id": "yld_0260",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-05-18",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 69.0,
+    "variance_pts": -1.0
+  },
+  {
+    "id": "yld_0261",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-05-25",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 66.8,
+    "variance_pts": -3.2
+  },
+  {
+    "id": "yld_0262",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-06-01",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 67.7,
+    "variance_pts": -2.3
+  },
+  {
+    "id": "yld_0263",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-06-08",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 67.2,
+    "variance_pts": -2.8
+  },
+  {
+    "id": "yld_0264",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-06-15",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 71.1,
+    "variance_pts": 1.1
+  },
+  {
+    "id": "yld_0265",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-06-22",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 66.7,
+    "variance_pts": -3.3
+  },
+  {
+    "id": "yld_0266",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-06-29",
+    "expected_yield_pct": 70.0,
+    "actual_yield_pct": 64.4,
+    "variance_pts": -5.6
+  },
+  {
+    "id": "yld_0267",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-03-30",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 91.5,
+    "variance_pts": 3.5
+  },
+  {
+    "id": "yld_0268",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-04-06",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 90.0,
+    "variance_pts": 2.0
+  },
+  {
+    "id": "yld_0269",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-04-13",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 90.0,
+    "variance_pts": 2.0
+  },
+  {
+    "id": "yld_0270",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-04-20",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 89.4,
+    "variance_pts": 1.4
+  },
+  {
+    "id": "yld_0271",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-04-27",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 82.9,
+    "variance_pts": -5.1
+  },
+  {
+    "id": "yld_0272",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-05-04",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 89.7,
+    "variance_pts": 1.7
+  },
+  {
+    "id": "yld_0273",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-05-11",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 84.1,
+    "variance_pts": -3.9
+  },
+  {
+    "id": "yld_0274",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-05-18",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 88.5,
+    "variance_pts": 0.5
+  },
+  {
+    "id": "yld_0275",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-05-25",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 85.0,
+    "variance_pts": -3.0
+  },
+  {
+    "id": "yld_0276",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-06-01",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 91.2,
+    "variance_pts": 3.2
+  },
+  {
+    "id": "yld_0277",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-06-08",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 85.6,
+    "variance_pts": -2.4
+  },
+  {
+    "id": "yld_0278",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-06-15",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 84.0,
+    "variance_pts": -4.0
+  },
+  {
+    "id": "yld_0279",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-06-22",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 84.7,
+    "variance_pts": -3.3
+  },
+  {
+    "id": "yld_0280",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-06-29",
+    "expected_yield_pct": 88.0,
+    "actual_yield_pct": 86.2,
+    "variance_pts": -1.8
+  },
+  {
+    "id": "yld_0281",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-03-30",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 72.3,
+    "variance_pts": 0.3
+  },
+  {
+    "id": "yld_0282",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-04-06",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 75.7,
+    "variance_pts": 3.7
+  },
+  {
+    "id": "yld_0283",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-04-13",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 73.1,
+    "variance_pts": 1.1
+  },
+  {
+    "id": "yld_0284",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-04-20",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 72.5,
+    "variance_pts": 0.5
+  },
+  {
+    "id": "yld_0285",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-04-27",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 66.8,
+    "variance_pts": -5.2
+  },
+  {
+    "id": "yld_0286",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-05-04",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 75.8,
+    "variance_pts": 3.8
+  },
+  {
+    "id": "yld_0287",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-05-11",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 68.5,
+    "variance_pts": -3.5
+  },
+  {
+    "id": "yld_0288",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-05-18",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 71.5,
+    "variance_pts": -0.5
+  },
+  {
+    "id": "yld_0289",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-05-25",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 71.1,
+    "variance_pts": -0.9
+  },
+  {
+    "id": "yld_0290",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-06-01",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 73.2,
+    "variance_pts": 1.2
+  },
+  {
+    "id": "yld_0291",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-06-08",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 71.9,
+    "variance_pts": -0.1
+  },
+  {
+    "id": "yld_0292",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-06-15",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 73.4,
+    "variance_pts": 1.4
+  },
+  {
+    "id": "yld_0293",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-06-22",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 74.4,
+    "variance_pts": 2.4
+  },
+  {
+    "id": "yld_0294",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-06-29",
+    "expected_yield_pct": 72.0,
+    "actual_yield_pct": 73.0,
+    "variance_pts": 1.0
+  },
+  {
+    "id": "yld_0295",
+    "commodity_id": "com_cilantro",
+    "week": "2026-03-30",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 65.6,
+    "variance_pts": 1.6
+  },
+  {
+    "id": "yld_0296",
+    "commodity_id": "com_cilantro",
+    "week": "2026-04-06",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 61.4,
+    "variance_pts": -2.6
+  },
+  {
+    "id": "yld_0297",
+    "commodity_id": "com_cilantro",
+    "week": "2026-04-13",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 60.1,
+    "variance_pts": -3.9
+  },
+  {
+    "id": "yld_0298",
+    "commodity_id": "com_cilantro",
+    "week": "2026-04-20",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 60.6,
+    "variance_pts": -3.4
+  },
+  {
+    "id": "yld_0299",
+    "commodity_id": "com_cilantro",
+    "week": "2026-04-27",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 58.2,
+    "variance_pts": -5.8
+  },
+  {
+    "id": "yld_0300",
+    "commodity_id": "com_cilantro",
+    "week": "2026-05-04",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 64.6,
+    "variance_pts": 0.6
+  },
+  {
+    "id": "yld_0301",
+    "commodity_id": "com_cilantro",
+    "week": "2026-05-11",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 64.6,
+    "variance_pts": 0.6
+  },
+  {
+    "id": "yld_0302",
+    "commodity_id": "com_cilantro",
+    "week": "2026-05-18",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 61.0,
+    "variance_pts": -3.0
+  },
+  {
+    "id": "yld_0303",
+    "commodity_id": "com_cilantro",
+    "week": "2026-05-25",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 64.9,
+    "variance_pts": 0.9
+  },
+  {
+    "id": "yld_0304",
+    "commodity_id": "com_cilantro",
+    "week": "2026-06-01",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 66.0,
+    "variance_pts": 2.0
+  },
+  {
+    "id": "yld_0305",
+    "commodity_id": "com_cilantro",
+    "week": "2026-06-08",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 59.9,
+    "variance_pts": -4.1
+  },
+  {
+    "id": "yld_0306",
+    "commodity_id": "com_cilantro",
+    "week": "2026-06-15",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 59.9,
+    "variance_pts": -4.1
+  },
+  {
+    "id": "yld_0307",
+    "commodity_id": "com_cilantro",
+    "week": "2026-06-22",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 59.5,
+    "variance_pts": -4.5
+  },
+  {
+    "id": "yld_0308",
+    "commodity_id": "com_cilantro",
+    "week": "2026-06-29",
+    "expected_yield_pct": 64.0,
+    "actual_yield_pct": 66.6,
+    "variance_pts": 2.6
+  },
+  {
+    "id": "yld_0309",
+    "commodity_id": "com_parsley",
+    "week": "2026-03-30",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 67.7,
+    "variance_pts": 1.7
+  },
+  {
+    "id": "yld_0310",
+    "commodity_id": "com_parsley",
+    "week": "2026-04-06",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 61.2,
+    "variance_pts": -4.8
+  },
+  {
+    "id": "yld_0311",
+    "commodity_id": "com_parsley",
+    "week": "2026-04-13",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 64.5,
+    "variance_pts": -1.5
+  },
+  {
+    "id": "yld_0312",
+    "commodity_id": "com_parsley",
+    "week": "2026-04-20",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 64.5,
+    "variance_pts": -1.5
+  },
+  {
+    "id": "yld_0313",
+    "commodity_id": "com_parsley",
+    "week": "2026-04-27",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 68.3,
+    "variance_pts": 2.3
+  },
+  {
+    "id": "yld_0314",
+    "commodity_id": "com_parsley",
+    "week": "2026-05-04",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 61.0,
+    "variance_pts": -5.0
+  },
+  {
+    "id": "yld_0315",
+    "commodity_id": "com_parsley",
+    "week": "2026-05-11",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 64.2,
+    "variance_pts": -1.8
+  },
+  {
+    "id": "yld_0316",
+    "commodity_id": "com_parsley",
+    "week": "2026-05-18",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 67.3,
+    "variance_pts": 1.3
+  },
+  {
+    "id": "yld_0317",
+    "commodity_id": "com_parsley",
+    "week": "2026-05-25",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 64.0,
+    "variance_pts": -2.0
+  },
+  {
+    "id": "yld_0318",
+    "commodity_id": "com_parsley",
+    "week": "2026-06-01",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 69.4,
+    "variance_pts": 3.4
+  },
+  {
+    "id": "yld_0319",
+    "commodity_id": "com_parsley",
+    "week": "2026-06-08",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 62.3,
+    "variance_pts": -3.7
+  },
+  {
+    "id": "yld_0320",
+    "commodity_id": "com_parsley",
+    "week": "2026-06-15",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 65.8,
+    "variance_pts": -0.2
+  },
+  {
+    "id": "yld_0321",
+    "commodity_id": "com_parsley",
+    "week": "2026-06-22",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 66.5,
+    "variance_pts": 0.5
+  },
+  {
+    "id": "yld_0322",
+    "commodity_id": "com_parsley",
+    "week": "2026-06-29",
+    "expected_yield_pct": 66.0,
+    "actual_yield_pct": 66.2,
+    "variance_pts": 0.2
+  },
+  {
+    "id": "yld_0323",
+    "commodity_id": "com_mango",
+    "week": "2026-03-30",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 56.4,
+    "variance_pts": -1.6
+  },
+  {
+    "id": "yld_0324",
+    "commodity_id": "com_mango",
+    "week": "2026-04-06",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 56.7,
+    "variance_pts": -1.3
+  },
+  {
+    "id": "yld_0325",
+    "commodity_id": "com_mango",
+    "week": "2026-04-13",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 57.9,
+    "variance_pts": -0.1
+  },
+  {
+    "id": "yld_0326",
+    "commodity_id": "com_mango",
+    "week": "2026-04-20",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 60.5,
+    "variance_pts": 2.5
+  },
+  {
+    "id": "yld_0327",
+    "commodity_id": "com_mango",
+    "week": "2026-04-27",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 60.8,
+    "variance_pts": 2.8
+  },
+  {
+    "id": "yld_0328",
+    "commodity_id": "com_mango",
+    "week": "2026-05-04",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 56.2,
+    "variance_pts": -1.8
+  },
+  {
+    "id": "yld_0329",
+    "commodity_id": "com_mango",
+    "week": "2026-05-11",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 55.6,
+    "variance_pts": -2.4
+  },
+  {
+    "id": "yld_0330",
+    "commodity_id": "com_mango",
+    "week": "2026-05-18",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 53.6,
+    "variance_pts": -4.4
+  },
+  {
+    "id": "yld_0331",
+    "commodity_id": "com_mango",
+    "week": "2026-05-25",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 52.9,
+    "variance_pts": -5.1
+  },
+  {
+    "id": "yld_0332",
+    "commodity_id": "com_mango",
+    "week": "2026-06-01",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 53.6,
+    "variance_pts": -4.4
+  },
+  {
+    "id": "yld_0333",
+    "commodity_id": "com_mango",
+    "week": "2026-06-08",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 61.4,
+    "variance_pts": 3.4
+  },
+  {
+    "id": "yld_0334",
+    "commodity_id": "com_mango",
+    "week": "2026-06-15",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 57.6,
+    "variance_pts": -0.4
+  },
+  {
+    "id": "yld_0335",
+    "commodity_id": "com_mango",
+    "week": "2026-06-22",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 54.6,
+    "variance_pts": -3.4
+  },
+  {
+    "id": "yld_0336",
+    "commodity_id": "com_mango",
+    "week": "2026-06-29",
+    "expected_yield_pct": 58.0,
+    "actual_yield_pct": 60.6,
+    "variance_pts": 2.6
+  }
+]

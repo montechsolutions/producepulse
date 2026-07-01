@@ -1,0 +1,102 @@
+[
+  {
+    "id": "wire_001",
+    "lane": "market",
+    "headline": "Lettuce markets firm as Salinas transitions to Huron",
+    "body": "Cooler nights slowed growth; expect tighter romaine and iceberg supply for 2\u20133 weeks.",
+    "source": "USDA MMN",
+    "commodity_id": "com_romaine",
+    "is_standing": false,
+    "published_date": "2026-06-25"
+  },
+  {
+    "id": "wire_002",
+    "lane": "market",
+    "headline": "Broccoli spot prices climb on Mexican crossing delays",
+    "body": "Nogales volumes down week-over-week; foodservice demand steady.",
+    "source": "Trade desk",
+    "commodity_id": "com_broccoli",
+    "is_standing": false,
+    "published_date": "2026-06-29"
+  },
+  {
+    "id": "wire_003",
+    "lane": "produce",
+    "headline": "INSV pressure reported in coastal California spinach",
+    "body": "Impatiens necrotic spot virus flagged in several fields; monitor tip burn and yield.",
+    "source": "LGMA bulletin",
+    "commodity_id": "com_spinach",
+    "is_standing": false,
+    "published_date": "2026-06-28"
+  },
+  {
+    "id": "wire_004",
+    "lane": "produce",
+    "headline": "Ontario greenhouse cucumber quality strong this cycle",
+    "body": "Leamington reports excellent grade-out; expect stable cut-cucumber yields.",
+    "source": "Grower report",
+    "commodity_id": "com_cucumber",
+    "is_standing": false,
+    "published_date": "2026-06-25"
+  },
+  {
+    "id": "wire_005",
+    "lane": "logistics",
+    "headline": "Reefer capacity tightening on Nogales\u2013Toronto lane",
+    "body": "Rates up modestly; build a day of buffer on cross-border cucurbits.",
+    "source": "Carrier notice",
+    "commodity_id": "com_honeydew",
+    "is_standing": false,
+    "published_date": "2026-06-24"
+  },
+  {
+    "id": "wire_006",
+    "lane": "logistics",
+    "headline": "Border wait times normalizing after holiday backlog",
+    "body": "Crossing times back to baseline; no action needed.",
+    "source": "Freight desk",
+    "commodity_id": null,
+    "is_standing": false,
+    "published_date": "2026-06-27"
+  },
+  {
+    "id": "wire_007",
+    "lane": "market",
+    "headline": "Mango market watch \u2014 Michoac\u00e1n volumes rising",
+    "body": "Ataulfo and Tommy Atkins crossing steadily; pricing softening into peak. Standing weekly feature.",
+    "source": "Trade desk",
+    "commodity_id": "com_mango",
+    "is_standing": true,
+    "published_date": "2026-06-29"
+  },
+  {
+    "id": "wire_008",
+    "lane": "produce",
+    "headline": "Carrot sizing running small out of Bakersfield",
+    "body": "Heat pushed early bulking; expect more offgrade on jumbo specs.",
+    "source": "Grower report",
+    "commodity_id": "com_carrot",
+    "is_standing": false,
+    "published_date": "2026-06-28"
+  },
+  {
+    "id": "wire_009",
+    "lane": "market",
+    "headline": "Cilantro spikes on short Oxnard supply",
+    "body": "Herb availability tight; substitute or pre-buy where menus allow.",
+    "source": "USDA MMN",
+    "commodity_id": "com_cilantro",
+    "is_standing": false,
+    "published_date": "2026-06-25"
+  },
+  {
+    "id": "wire_010",
+    "lane": "logistics",
+    "headline": "BC wildfire smoke advisories \u2014 no lane impact yet",
+    "body": "Delta origins operating normally; monitoring air-quality closures.",
+    "source": "Ops",
+    "commodity_id": null,
+    "is_standing": false,
+    "published_date": "2026-06-29"
+  }
+]

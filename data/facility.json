@@ -1,0 +1,11 @@
+[
+  {
+    "id": "fac_goldenyield",
+    "name": "Golden Yield DC",
+    "role": "processing_facility",
+    "city": "Leamington, ON",
+    "lat": 42.05,
+    "lon": -82.6,
+    "note": "Fresh-cut processing facility. Inbound loads converge here."
+  }
+]

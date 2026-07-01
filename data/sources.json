@@ -1,0 +1,62 @@
+[
+  {
+    "id": "src_usda_mmn",
+    "name": "USDA My Market News",
+    "type": "market_price",
+    "cadence": "daily",
+    "status": "green",
+    "connector": "REST API (free key)",
+    "last_sync": "2026-06-29",
+    "record_count": 16447
+  },
+  {
+    "id": "src_gats",
+    "name": "USDA FAS GATS",
+    "type": "trade_flow",
+    "cadence": "monthly",
+    "status": "green",
+    "connector": "Bulk export",
+    "last_sync": "2026-06-27",
+    "record_count": 40653
+  },
+  {
+    "id": "src_cimt",
+    "name": "StatsCan CIMT",
+    "type": "trade_flow",
+    "cadence": "monthly",
+    "status": "amber",
+    "connector": "CSV (CAD-native)",
+    "last_sync": "2026-06-29",
+    "record_count": 37981
+  },
+  {
+    "id": "src_openmeteo",
+    "name": "Open-Meteo",
+    "type": "weather",
+    "cadence": "daily",
+    "status": "green",
+    "connector": "REST API (no key)",
+    "last_sync": "2026-06-29",
+    "record_count": 43790
+  },
+  {
+    "id": "src_d365",
+    "name": "Dynamics 365 / ERP",
+    "type": "internal_erp",
+    "cadence": "daily",
+    "status": "green",
+    "connector": "Scheduled export",
+    "last_sync": "2026-06-27",
+    "record_count": 36913
+  },
+  {
+    "id": "src_powerapps",
+    "name": "PowerApps QA Capture",
+    "type": "internal_powerapps",
+    "cadence": "realtime",
+    "status": "amber",
+    "connector": "Dataverse connector",
+    "last_sync": "2026-06-28",
+    "record_count": 15646
+  }
+]

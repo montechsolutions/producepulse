@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "qa_0001",
+    "commodity_id": "com_radish",
+    "date": "2026-03-24",
+    "issue_type": "dehydration",
+    "severity": "low",
+    "qty_affected_units": 11,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0002",
+    "commodity_id": "com_cucumber",
+    "date": "2026-06-01",
+    "issue_type": "size out-of-spec",
+    "severity": "high",
+    "qty_affected_units": 10,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0003",
+    "commodity_id": "com_spinach",
+    "date": "2026-03-29",
+    "issue_type": "foreign material",
+    "severity": "medium",
+    "qty_affected_units": 20,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0004",
+    "commodity_id": "com_brussels",
+    "date": "2026-04-20",
+    "issue_type": "bruising",
+    "severity": "low",
+    "qty_affected_units": 50,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0005",
+    "commodity_id": "com_brussels",
+    "date": "2026-03-25",
+    "issue_type": "bruising",
+    "severity": "low",
+    "qty_affected_units": 24,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0006",
+    "commodity_id": "com_onion_red",
+    "date": "2026-01-30",
+    "issue_type": "bruising",
+    "severity": "medium",
+    "qty_affected_units": 69,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0007",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-04-18",
+    "issue_type": "foreign material",
+    "severity": "high",
+    "qty_affected_units": 79,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0008",
+    "commodity_id": "com_iceberg",
+    "date": "2026-05-17",
+    "issue_type": "size out-of-spec",
+    "severity": "medium",
+    "qty_affected_units": 25,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0009",
+    "commodity_id": "com_mango",
+    "date": "2026-02-13",
+    "issue_type": "size out-of-spec",
+    "severity": "high",
+    "qty_affected_units": 63,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0010",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-06-27",
+    "issue_type": "discoloration",
+    "severity": "high",
+    "qty_affected_units": 86,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0011",
+    "commodity_id": "com_beet",
+    "date": "2026-02-04",
+    "issue_type": "decay",
+    "severity": "medium",
+    "qty_affected_units": 83,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0012",
+    "commodity_id": "com_parsley",
+    "date": "2026-04-27",
+    "issue_type": "size out-of-spec",
+    "severity": "high",
+    "qty_affected_units": 60,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0013",
+    "commodity_id": "com_carrot",
+    "date": "2026-03-02",
+    "issue_type": "foreign material",
+    "severity": "high",
+    "qty_affected_units": 37,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0014",
+    "commodity_id": "com_watermelon",
+    "date": "2026-05-02",
+    "issue_type": "bruising",
+    "severity": "medium",
+    "qty_affected_units": 41,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0015",
+    "commodity_id": "com_garlic",
+    "date": "2026-06-06",
+    "issue_type": "bruising",
+    "severity": "low",
+    "qty_affected_units": 32,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0016",
+    "commodity_id": "com_broccoli",
+    "date": "2026-02-02",
+    "issue_type": "bruising",
+    "severity": "low",
+    "qty_affected_units": 38,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0017",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-06-27",
+    "issue_type": "discoloration",
+    "severity": "medium",
+    "qty_affected_units": 63,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0018",
+    "commodity_id": "com_cilantro",
+    "date": "2026-02-13",
+    "issue_type": "size out-of-spec",
+    "severity": "low",
+    "qty_affected_units": 3,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0019",
+    "commodity_id": "com_mango",
+    "date": "2026-06-28",
+    "issue_type": "temperature abuse",
+    "severity": "medium",
+    "qty_affected_units": 33,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0020",
+    "commodity_id": "com_cilantro",
+    "date": "2026-02-14",
+    "issue_type": "decay",
+    "severity": "high",
+    "qty_affected_units": 79,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0021",
+    "commodity_id": "com_broccoli",
+    "date": "2026-02-15",
+    "issue_type": "discoloration",
+    "severity": "low",
+    "qty_affected_units": 11,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0022",
+    "commodity_id": "com_springmix",
+    "date": "2026-02-18",
+    "issue_type": "decay",
+    "severity": "medium",
+    "qty_affected_units": 56,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0023",
+    "commodity_id": "com_broccoli",
+    "date": "2026-03-26",
+    "issue_type": "temperature abuse",
+    "severity": "low",
+    "qty_affected_units": 88,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0024",
+    "commodity_id": "com_cucumber",
+    "date": "2026-05-30",
+    "issue_type": "foreign material",
+    "severity": "medium",
+    "qty_affected_units": 63,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0025",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-06-29",
+    "issue_type": "size out-of-spec",
+    "severity": "high",
+    "qty_affected_units": 29,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0026",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-02-18",
+    "issue_type": "insect damage",
+    "severity": "low",
+    "qty_affected_units": 81,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0027",
+    "commodity_id": "com_iceberg",
+    "date": "2026-03-30",
+    "issue_type": "insect damage",
+    "severity": "low",
+    "qty_affected_units": 44,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0028",
+    "commodity_id": "com_kale",
+    "date": "2026-06-28",
+    "issue_type": "discoloration",
+    "severity": "medium",
+    "qty_affected_units": 53,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0029",
+    "commodity_id": "com_kale",
+    "date": "2026-03-11",
+    "issue_type": "dehydration",
+    "severity": "medium",
+    "qty_affected_units": 12,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0030",
+    "commodity_id": "com_springmix",
+    "date": "2026-03-16",
+    "issue_type": "insect damage",
+    "severity": "low",
+    "qty_affected_units": 2,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0031",
+    "commodity_id": "com_cilantro",
+    "date": "2026-04-26",
+    "issue_type": "insect damage",
+    "severity": "low",
+    "qty_affected_units": 52,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0032",
+    "commodity_id": "com_carrot",
+    "date": "2026-03-12",
+    "issue_type": "foreign material",
+    "severity": "low",
+    "qty_affected_units": 15,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0033",
+    "commodity_id": "com_cilantro",
+    "date": "2026-03-09",
+    "issue_type": "discoloration",
+    "severity": "low",
+    "qty_affected_units": 47,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0034",
+    "commodity_id": "com_romaine",
+    "date": "2026-03-30",
+    "issue_type": "bruising",
+    "severity": "low",
+    "qty_affected_units": 26,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0035",
+    "commodity_id": "com_springmix",
+    "date": "2026-03-20",
+    "issue_type": "temperature abuse",
+    "severity": "medium",
+    "qty_affected_units": 6,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0036",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-02-27",
+    "issue_type": "bruising",
+    "severity": "medium",
+    "qty_affected_units": 55,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0037",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-05-28",
+    "issue_type": "size out-of-spec",
+    "severity": "medium",
+    "qty_affected_units": 66,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0038",
+    "commodity_id": "com_mango",
+    "date": "2026-03-22",
+    "issue_type": "bruising",
+    "severity": "low",
+    "qty_affected_units": 15,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0039",
+    "commodity_id": "com_springmix",
+    "date": "2026-05-21",
+    "issue_type": "decay",
+    "severity": "medium",
+    "qty_affected_units": 89,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0040",
+    "commodity_id": "com_cilantro",
+    "date": "2026-04-03",
+    "issue_type": "decay",
+    "severity": "medium",
+    "qty_affected_units": 57,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0041",
+    "commodity_id": "com_onion_red",
+    "date": "2026-02-25",
+    "issue_type": "size out-of-spec",
+    "severity": "low",
+    "qty_affected_units": 33,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0042",
+    "commodity_id": "com_mango",
+    "date": "2026-02-19",
+    "issue_type": "dehydration",
+    "severity": "low",
+    "qty_affected_units": 37,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0043",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-04-27",
+    "issue_type": "dehydration",
+    "severity": "medium",
+    "qty_affected_units": 62,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0044",
+    "commodity_id": "com_kale",
+    "date": "2026-02-21",
+    "issue_type": "discoloration",
+    "severity": "high",
+    "qty_affected_units": 26,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0045",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-05-22",
+    "issue_type": "bruising",
+    "severity": "low",
+    "qty_affected_units": 18,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0046",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-11",
+    "issue_type": "size out-of-spec",
+    "severity": "low",
+    "qty_affected_units": 4,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0047",
+    "commodity_id": "com_spinach",
+    "date": "2026-06-16",
+    "issue_type": "size out-of-spec",
+    "severity": "medium",
+    "qty_affected_units": 69,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0048",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-05-01",
+    "issue_type": "temperature abuse",
+    "severity": "low",
+    "qty_affected_units": 56,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0049",
+    "commodity_id": "com_watermelon",
+    "date": "2026-03-12",
+    "issue_type": "foreign material",
+    "severity": "low",
+    "qty_affected_units": 16,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0050",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-04-01",
+    "issue_type": "dehydration",
+    "severity": "medium",
+    "qty_affected_units": 42,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0051",
+    "commodity_id": "com_broccoli",
+    "date": "2026-06-19",
+    "issue_type": "decay",
+    "severity": "low",
+    "qty_affected_units": 86,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0052",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-04-17",
+    "issue_type": "foreign material",
+    "severity": "medium",
+    "qty_affected_units": 79,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0053",
+    "commodity_id": "com_broccoli",
+    "date": "2026-04-26",
+    "issue_type": "temperature abuse",
+    "severity": "medium",
+    "qty_affected_units": 44,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0054",
+    "commodity_id": "com_kale",
+    "date": "2026-06-26",
+    "issue_type": "discoloration",
+    "severity": "high",
+    "qty_affected_units": 44,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0055",
+    "commodity_id": "com_carrot",
+    "date": "2026-01-30",
+    "issue_type": "temperature abuse",
+    "severity": "high",
+    "qty_affected_units": 32,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0056",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-01-31",
+    "issue_type": "bruising",
+    "severity": "medium",
+    "qty_affected_units": 15,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0057",
+    "commodity_id": "com_mango",
+    "date": "2026-05-30",
+    "issue_type": "dehydration",
+    "severity": "low",
+    "qty_affected_units": 26,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0058",
+    "commodity_id": "com_kale",
+    "date": "2026-06-10",
+    "issue_type": "temperature abuse",
+    "severity": "high",
+    "qty_affected_units": 40,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0059",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-02-13",
+    "issue_type": "decay",
+    "severity": "low",
+    "qty_affected_units": 18,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0060",
+    "commodity_id": "com_cucumber",
+    "date": "2026-04-26",
+    "issue_type": "temperature abuse",
+    "severity": "high",
+    "qty_affected_units": 48,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0061",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-30",
+    "issue_type": "bruising",
+    "severity": "medium",
+    "qty_affected_units": 63,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0062",
+    "commodity_id": "com_watermelon",
+    "date": "2026-06-24",
+    "issue_type": "foreign material",
+    "severity": "low",
+    "qty_affected_units": 18,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0063",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-06-14",
+    "issue_type": "size out-of-spec",
+    "severity": "low",
+    "qty_affected_units": 65,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0064",
+    "commodity_id": "com_watermelon",
+    "date": "2026-06-10",
+    "issue_type": "insect damage",
+    "severity": "low",
+    "qty_affected_units": 67,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0065",
+    "commodity_id": "com_beet",
+    "date": "2026-03-19",
+    "issue_type": "foreign material",
+    "severity": "high",
+    "qty_affected_units": 28,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0066",
+    "commodity_id": "com_broccoli",
+    "date": "2026-02-03",
+    "issue_type": "decay",
+    "severity": "low",
+    "qty_affected_units": 67,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0067",
+    "commodity_id": "com_parsley",
+    "date": "2026-02-15",
+    "issue_type": "foreign material",
+    "severity": "medium",
+    "qty_affected_units": 30,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0068",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-02-08",
+    "issue_type": "discoloration",
+    "severity": "low",
+    "qty_affected_units": 30,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0069",
+    "commodity_id": "com_brussels",
+    "date": "2026-04-16",
+    "issue_type": "discoloration",
+    "severity": "low",
+    "qty_affected_units": 37,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0070",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-06-16",
+    "issue_type": "dehydration",
+    "severity": "low",
+    "qty_affected_units": 70,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0071",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-04-02",
+    "issue_type": "temperature abuse",
+    "severity": "high",
+    "qty_affected_units": 43,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0072",
+    "commodity_id": "com_parsley",
+    "date": "2026-02-09",
+    "issue_type": "discoloration",
+    "severity": "medium",
+    "qty_affected_units": 54,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0073",
+    "commodity_id": "com_onion_red",
+    "date": "2026-04-07",
+    "issue_type": "decay",
+    "severity": "low",
+    "qty_affected_units": 47,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0074",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-15",
+    "issue_type": "decay",
+    "severity": "medium",
+    "qty_affected_units": 70,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0075",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-06-02",
+    "issue_type": "foreign material",
+    "severity": "medium",
+    "qty_affected_units": 82,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0076",
+    "commodity_id": "com_cucumber",
+    "date": "2026-05-08",
+    "issue_type": "dehydration",
+    "severity": "medium",
+    "qty_affected_units": 43,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0077",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-03-20",
+    "issue_type": "insect damage",
+    "severity": "low",
+    "qty_affected_units": 31,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0078",
+    "commodity_id": "com_radish",
+    "date": "2026-03-27",
+    "issue_type": "insect damage",
+    "severity": "low",
+    "qty_affected_units": 13,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0079",
+    "commodity_id": "com_honeydew",
+    "date": "2026-05-13",
+    "issue_type": "dehydration",
+    "severity": "low",
+    "qty_affected_units": 74,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0080",
+    "commodity_id": "com_mango",
+    "date": "2026-05-14",
+    "issue_type": "decay",
+    "severity": "medium",
+    "qty_affected_units": 41,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0081",
+    "commodity_id": "com_broccoli",
+    "date": "2026-03-21",
+    "issue_type": "dehydration",
+    "severity": "high",
+    "qty_affected_units": 10,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0082",
+    "commodity_id": "com_radish",
+    "date": "2026-04-28",
+    "issue_type": "size out-of-spec",
+    "severity": "medium",
+    "qty_affected_units": 14,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0083",
+    "commodity_id": "com_springmix",
+    "date": "2026-06-26",
+    "issue_type": "bruising",
+    "severity": "high",
+    "qty_affected_units": 50,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0084",
+    "commodity_id": "com_kale",
+    "date": "2026-06-26",
+    "issue_type": "discoloration",
+    "severity": "low",
+    "qty_affected_units": 33,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0085",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-24",
+    "issue_type": "decay",
+    "severity": "high",
+    "qty_affected_units": 3,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0086",
+    "commodity_id": "com_kale",
+    "date": "2026-02-11",
+    "issue_type": "bruising",
+    "severity": "medium",
+    "qty_affected_units": 27,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0087",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-03-08",
+    "issue_type": "foreign material",
+    "severity": "low",
+    "qty_affected_units": 44,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0088",
+    "commodity_id": "com_brussels",
+    "date": "2026-06-15",
+    "issue_type": "foreign material",
+    "severity": "high",
+    "qty_affected_units": 82,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0089",
+    "commodity_id": "com_romaine",
+    "date": "2026-06-18",
+    "issue_type": "foreign material",
+    "severity": "low",
+    "qty_affected_units": 15,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0090",
+    "commodity_id": "com_radish",
+    "date": "2026-05-24",
+    "issue_type": "dehydration",
+    "severity": "low",
+    "qty_affected_units": 5,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0091",
+    "commodity_id": "com_beet",
+    "date": "2026-05-23",
+    "issue_type": "foreign material",
+    "severity": "medium",
+    "qty_affected_units": 30,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0092",
+    "commodity_id": "com_cilantro",
+    "date": "2026-03-23",
+    "issue_type": "insect damage",
+    "severity": "low",
+    "qty_affected_units": 23,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0093",
+    "commodity_id": "com_brussels",
+    "date": "2026-06-03",
+    "issue_type": "temperature abuse",
+    "severity": "medium",
+    "qty_affected_units": 11,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0094",
+    "commodity_id": "com_kale",
+    "date": "2026-03-29",
+    "issue_type": "decay",
+    "severity": "low",
+    "qty_affected_units": 79,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0095",
+    "commodity_id": "com_radish",
+    "date": "2026-02-14",
+    "issue_type": "discoloration",
+    "severity": "medium",
+    "qty_affected_units": 88,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0096",
+    "commodity_id": "com_cilantro",
+    "date": "2026-04-13",
+    "issue_type": "foreign material",
+    "severity": "high",
+    "qty_affected_units": 46,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0097",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-02-22",
+    "issue_type": "foreign material",
+    "severity": "medium",
+    "qty_affected_units": 11,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0098",
+    "commodity_id": "com_springmix",
+    "date": "2026-05-23",
+    "issue_type": "discoloration",
+    "severity": "medium",
+    "qty_affected_units": 51,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0099",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-06-12",
+    "issue_type": "size out-of-spec",
+    "severity": "low",
+    "qty_affected_units": 37,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0100",
+    "commodity_id": "com_garlic",
+    "date": "2026-05-28",
+    "issue_type": "size out-of-spec",
+    "severity": "low",
+    "qty_affected_units": 47,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0101",
+    "commodity_id": "com_radish",
+    "date": "2026-02-26",
+    "issue_type": "temperature abuse",
+    "severity": "medium",
+    "qty_affected_units": 19,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0102",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-04-28",
+    "issue_type": "size out-of-spec",
+    "severity": "medium",
+    "qty_affected_units": 72,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0103",
+    "commodity_id": "com_cucumber",
+    "date": "2026-02-23",
+    "issue_type": "dehydration",
+    "severity": "high",
+    "qty_affected_units": 51,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0104",
+    "commodity_id": "com_parsley",
+    "date": "2026-03-14",
+    "issue_type": "dehydration",
+    "severity": "high",
+    "qty_affected_units": 13,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0105",
+    "commodity_id": "com_romaine",
+    "date": "2026-05-08",
+    "issue_type": "temperature abuse",
+    "severity": "low",
+    "qty_affected_units": 73,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0106",
+    "commodity_id": "com_springmix",
+    "date": "2026-06-01",
+    "issue_type": "temperature abuse",
+    "severity": "low",
+    "qty_affected_units": 48,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0107",
+    "commodity_id": "com_springmix",
+    "date": "2026-04-15",
+    "issue_type": "discoloration",
+    "severity": "medium",
+    "qty_affected_units": 72,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0108",
+    "commodity_id": "com_radish",
+    "date": "2026-04-28",
+    "issue_type": "dehydration",
+    "severity": "low",
+    "qty_affected_units": 9,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0109",
+    "commodity_id": "com_kale",
+    "date": "2026-05-24",
+    "issue_type": "decay",
+    "severity": "medium",
+    "qty_affected_units": 56,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0110",
+    "commodity_id": "com_parsley",
+    "date": "2026-06-02",
+    "issue_type": "bruising",
+    "severity": "high",
+    "qty_affected_units": 63,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0111",
+    "commodity_id": "com_broccoli",
+    "date": "2026-06-22",
+    "issue_type": "temperature abuse",
+    "severity": "low",
+    "qty_affected_units": 20,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0112",
+    "commodity_id": "com_spinach",
+    "date": "2026-06-26",
+    "issue_type": "size out-of-spec",
+    "severity": "high",
+    "qty_affected_units": 21,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0113",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-05-25",
+    "issue_type": "foreign material",
+    "severity": "high",
+    "qty_affected_units": 62,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0114",
+    "commodity_id": "com_garlic",
+    "date": "2026-03-08",
+    "issue_type": "foreign material",
+    "severity": "low",
+    "qty_affected_units": 16,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0115",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-06-21",
+    "issue_type": "discoloration",
+    "severity": "high",
+    "qty_affected_units": 66,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0116",
+    "commodity_id": "com_beet",
+    "date": "2026-03-13",
+    "issue_type": "foreign material",
+    "severity": "medium",
+    "qty_affected_units": 75,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0117",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-02",
+    "issue_type": "discoloration",
+    "severity": "medium",
+    "qty_affected_units": 36,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0118",
+    "commodity_id": "com_watermelon",
+    "date": "2026-03-25",
+    "issue_type": "dehydration",
+    "severity": "low",
+    "qty_affected_units": 53,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0119",
+    "commodity_id": "com_brussels",
+    "date": "2026-03-21",
+    "issue_type": "bruising",
+    "severity": "low",
+    "qty_affected_units": 90,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0120",
+    "commodity_id": "com_garlic",
+    "date": "2026-03-18",
+    "issue_type": "discoloration",
+    "severity": "medium",
+    "qty_affected_units": 8,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0121",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-03-13",
+    "issue_type": "foreign material",
+    "severity": "low",
+    "qty_affected_units": 15,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0122",
+    "commodity_id": "com_carrot",
+    "date": "2026-04-05",
+    "issue_type": "dehydration",
+    "severity": "low",
+    "qty_affected_units": 38,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0123",
+    "commodity_id": "com_kale",
+    "date": "2026-06-13",
+    "issue_type": "decay",
+    "severity": "low",
+    "qty_affected_units": 41,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0124",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-06-21",
+    "issue_type": "foreign material",
+    "severity": "low",
+    "qty_affected_units": 12,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0125",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-06-18",
+    "issue_type": "insect damage",
+    "severity": "high",
+    "qty_affected_units": 7,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0126",
+    "commodity_id": "com_spinach",
+    "date": "2026-04-11",
+    "issue_type": "temperature abuse",
+    "severity": "low",
+    "qty_affected_units": 38,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0127",
+    "commodity_id": "com_watermelon",
+    "date": "2026-05-11",
+    "issue_type": "size out-of-spec",
+    "severity": "medium",
+    "qty_affected_units": 47,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0128",
+    "commodity_id": "com_parsley",
+    "date": "2026-06-05",
+    "issue_type": "size out-of-spec",
+    "severity": "medium",
+    "qty_affected_units": 66,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0129",
+    "commodity_id": "com_springmix",
+    "date": "2026-06-23",
+    "issue_type": "size out-of-spec",
+    "severity": "high",
+    "qty_affected_units": 63,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0130",
+    "commodity_id": "com_iceberg",
+    "date": "2026-04-16",
+    "issue_type": "discoloration",
+    "severity": "low",
+    "qty_affected_units": 89,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0131",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-06-06",
+    "issue_type": "dehydration",
+    "severity": "low",
+    "qty_affected_units": 89,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0132",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-19",
+    "issue_type": "temperature abuse",
+    "severity": "high",
+    "qty_affected_units": 59,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0133",
+    "commodity_id": "com_garlic",
+    "date": "2026-04-16",
+    "issue_type": "size out-of-spec",
+    "severity": "medium",
+    "qty_affected_units": 7,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0134",
+    "commodity_id": "com_cilantro",
+    "date": "2026-03-22",
+    "issue_type": "dehydration",
+    "severity": "low",
+    "qty_affected_units": 80,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0135",
+    "commodity_id": "com_springmix",
+    "date": "2026-02-04",
+    "issue_type": "bruising",
+    "severity": "medium",
+    "qty_affected_units": 3,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0136",
+    "commodity_id": "com_onion_red",
+    "date": "2026-02-09",
+    "issue_type": "insect damage",
+    "severity": "low",
+    "qty_affected_units": 14,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0137",
+    "commodity_id": "com_broccoli",
+    "date": "2026-04-15",
+    "issue_type": "bruising",
+    "severity": "low",
+    "qty_affected_units": 37,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0138",
+    "commodity_id": "com_carrot",
+    "date": "2026-06-07",
+    "issue_type": "discoloration",
+    "severity": "low",
+    "qty_affected_units": 60,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  },
+  {
+    "id": "qa_0139",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-04-25",
+    "issue_type": "discoloration",
+    "severity": "medium",
+    "qty_affected_units": 17,
+    "source_id": "src_powerapps",
+    "note": "Caught on line QC"
+  },
+  {
+    "id": "qa_0140",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-06-19",
+    "issue_type": "foreign material",
+    "severity": "medium",
+    "qty_affected_units": 53,
+    "source_id": "src_powerapps",
+    "note": "Flagged at receiving inspection"
+  }
+]

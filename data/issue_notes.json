@@ -1,0 +1,117 @@
+[
+  {
+    "id": "note_001",
+    "title": "Romaine short on Tuesday build",
+    "body": "Taylor confirmed 40 cases short; covered with Church Brothers spot at +$3.",
+    "tag": "short",
+    "commodity_id": "com_romaine",
+    "status": "open",
+    "created_date": "2026-06-20",
+    "resolved_date": null,
+    "thread": [
+      {
+        "role": "user",
+        "message": "Buyer flagged short at 6am build.",
+        "timestamp": "2026-06-29"
+      },
+      {
+        "role": "agent",
+        "message": "Salinas is tightening (see Wire). Suggest locking a backup grower this week.",
+        "timestamp": "2026-06-21"
+      },
+      {
+        "role": "user",
+        "message": "Agreed, sourcing from Church.",
+        "timestamp": "2026-06-21"
+      }
+    ]
+  },
+  {
+    "id": "note_002",
+    "title": "Cauliflower discoloration at receiving",
+    "body": "Two pallets showed browning; QA held for inspection. Likely field heat.",
+    "tag": "quality",
+    "commodity_id": "com_cauliflower",
+    "status": "open",
+    "created_date": "2026-06-26",
+    "resolved_date": null,
+    "thread": [
+      {
+        "role": "user",
+        "message": "Receiving flagged browning on Culiac\u00e1n load.",
+        "timestamp": "2026-06-26"
+      },
+      {
+        "role": "agent",
+        "message": "Cauliflower yield is already running low this week \u2014 recommend downgrade not reject if usable.",
+        "timestamp": "2026-06-24"
+      }
+    ]
+  },
+  {
+    "id": "note_003",
+    "title": "Nogales crossing delay on honeydew",
+    "body": "Reefer held 8h at border; product landed warm, prioritized for immediate run.",
+    "tag": "delay",
+    "commodity_id": "com_honeydew",
+    "status": "resolved",
+    "created_date": "2026-06-27",
+    "resolved_date": "2026-06-29",
+    "thread": [
+      {
+        "role": "user",
+        "message": "Load stuck at Nogales.",
+        "timestamp": "2026-06-29"
+      },
+      {
+        "role": "agent",
+        "message": "Honeydew is climacteric and chill-sensitive \u2014 run first, don't hold cold too long.",
+        "timestamp": "2026-06-24"
+      }
+    ]
+  },
+  {
+    "id": "note_004",
+    "title": "Mixed load short-dated cilantro",
+    "body": "Cilantro on combined load arrived 2 days shorter shelf than spec.",
+    "tag": "load",
+    "commodity_id": "com_cilantro",
+    "status": "open",
+    "created_date": "2026-06-26",
+    "resolved_date": null,
+    "thread": [
+      {
+        "role": "user",
+        "message": "Cilantro dated tight.",
+        "timestamp": "2026-06-26"
+      },
+      {
+        "role": "agent",
+        "message": "Cilantro market is spiking too \u2014 worth a supplier conversation on rotation.",
+        "timestamp": "2026-06-28"
+      }
+    ]
+  },
+  {
+    "id": "note_005",
+    "title": "Set up standing mango review",
+    "body": "Weekly mango feature agreed; track Michoac\u00e1n volume + price into peak.",
+    "tag": "general",
+    "commodity_id": "com_mango",
+    "status": "resolved",
+    "created_date": "2026-06-26",
+    "resolved_date": "2026-06-28",
+    "thread": [
+      {
+        "role": "user",
+        "message": "Let's watch mango weekly.",
+        "timestamp": "2026-06-25"
+      },
+      {
+        "role": "agent",
+        "message": "Added as standing Wire feature.",
+        "timestamp": "2026-06-22"
+      }
+    ]
+  }
+]

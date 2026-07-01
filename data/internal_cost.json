@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "cst_0001",
+    "commodity_id": "com_romaine",
+    "week": "2026-03-30",
+    "contract_rate_cad": 21.39,
+    "market_rate_cad": 22.5,
+    "yield_pct": 65.0,
+    "effective_cost_cad": 32.91
+  },
+  {
+    "id": "cst_0002",
+    "commodity_id": "com_romaine",
+    "week": "2026-04-06",
+    "contract_rate_cad": 21.91,
+    "market_rate_cad": 22.89,
+    "yield_pct": 58.3,
+    "effective_cost_cad": 37.58
+  },
+  {
+    "id": "cst_0003",
+    "commodity_id": "com_romaine",
+    "week": "2026-04-13",
+    "contract_rate_cad": 21.73,
+    "market_rate_cad": 23.24,
+    "yield_pct": 64.5,
+    "effective_cost_cad": 33.69
+  },
+  {
+    "id": "cst_0004",
+    "commodity_id": "com_romaine",
+    "week": "2026-04-20",
+    "contract_rate_cad": 23.18,
+    "market_rate_cad": 23.61,
+    "yield_pct": 65.6,
+    "effective_cost_cad": 35.34
+  },
+  {
+    "id": "cst_0005",
+    "commodity_id": "com_romaine",
+    "week": "2026-04-27",
+    "contract_rate_cad": 22.32,
+    "market_rate_cad": 23.79,
+    "yield_pct": 61.4,
+    "effective_cost_cad": 36.35
+  },
+  {
+    "id": "cst_0006",
+    "commodity_id": "com_romaine",
+    "week": "2026-05-04",
+    "contract_rate_cad": 23.43,
+    "market_rate_cad": 23.19,
+    "yield_pct": 63.1,
+    "effective_cost_cad": 37.13
+  },
+  {
+    "id": "cst_0007",
+    "commodity_id": "com_romaine",
+    "week": "2026-05-11",
+    "contract_rate_cad": 21.39,
+    "market_rate_cad": 22.96,
+    "yield_pct": 57.6,
+    "effective_cost_cad": 37.14
+  },
+  {
+    "id": "cst_0008",
+    "commodity_id": "com_romaine",
+    "week": "2026-05-18",
+    "contract_rate_cad": 22.02,
+    "market_rate_cad": 22.84,
+    "yield_pct": 61.7,
+    "effective_cost_cad": 35.69
+  },
+  {
+    "id": "cst_0009",
+    "commodity_id": "com_romaine",
+    "week": "2026-05-25",
+    "contract_rate_cad": 21.13,
+    "market_rate_cad": 21.33,
+    "yield_pct": 58.1,
+    "effective_cost_cad": 36.37
+  },
+  {
+    "id": "cst_0010",
+    "commodity_id": "com_romaine",
+    "week": "2026-06-01",
+    "contract_rate_cad": 19.9,
+    "market_rate_cad": 21.29,
+    "yield_pct": 65.8,
+    "effective_cost_cad": 30.24
+  },
+  {
+    "id": "cst_0011",
+    "commodity_id": "com_romaine",
+    "week": "2026-06-08",
+    "contract_rate_cad": 24.18,
+    "market_rate_cad": 24.84,
+    "yield_pct": 65.8,
+    "effective_cost_cad": 36.75
+  },
+  {
+    "id": "cst_0012",
+    "commodity_id": "com_romaine",
+    "week": "2026-06-15",
+    "contract_rate_cad": 21.33,
+    "market_rate_cad": 21.05,
+    "yield_pct": 56.2,
+    "effective_cost_cad": 37.95
+  },
+  {
+    "id": "cst_0013",
+    "commodity_id": "com_romaine",
+    "week": "2026-06-22",
+    "contract_rate_cad": 22.12,
+    "market_rate_cad": 21.84,
+    "yield_pct": 65.5,
+    "effective_cost_cad": 33.77
+  },
+  {
+    "id": "cst_0014",
+    "commodity_id": "com_romaine",
+    "week": "2026-06-29",
+    "contract_rate_cad": 21.52,
+    "market_rate_cad": 22.08,
+    "yield_pct": 65.7,
+    "effective_cost_cad": 32.75
+  },
+  {
+    "id": "cst_0015",
+    "commodity_id": "com_iceberg",
+    "week": "2026-03-30",
+    "contract_rate_cad": 17.09,
+    "market_rate_cad": 18.0,
+    "yield_pct": 58.5,
+    "effective_cost_cad": 29.21
+  },
+  {
+    "id": "cst_0016",
+    "commodity_id": "com_iceberg",
+    "week": "2026-04-06",
+    "contract_rate_cad": 17.82,
+    "market_rate_cad": 17.9,
+    "yield_pct": 61.7,
+    "effective_cost_cad": 28.88
+  },
+  {
+    "id": "cst_0017",
+    "commodity_id": "com_iceberg",
+    "week": "2026-04-13",
+    "contract_rate_cad": 18.99,
+    "market_rate_cad": 18.99,
+    "yield_pct": 58.7,
+    "effective_cost_cad": 32.35
+  },
+  {
+    "id": "cst_0018",
+    "commodity_id": "com_iceberg",
+    "week": "2026-04-20",
+    "contract_rate_cad": 18.1,
+    "market_rate_cad": 18.98,
+    "yield_pct": 61.2,
+    "effective_cost_cad": 29.58
+  },
+  {
+    "id": "cst_0019",
+    "commodity_id": "com_iceberg",
+    "week": "2026-04-27",
+    "contract_rate_cad": 17.64,
+    "market_rate_cad": 19.09,
+    "yield_pct": 56.8,
+    "effective_cost_cad": 31.06
+  },
+  {
+    "id": "cst_0020",
+    "commodity_id": "com_iceberg",
+    "week": "2026-05-04",
+    "contract_rate_cad": 17.3,
+    "market_rate_cad": 18.75,
+    "yield_pct": 53.2,
+    "effective_cost_cad": 32.52
+  },
+  {
+    "id": "cst_0021",
+    "commodity_id": "com_iceberg",
+    "week": "2026-05-11",
+    "contract_rate_cad": 17.65,
+    "market_rate_cad": 18.47,
+    "yield_pct": 54.2,
+    "effective_cost_cad": 32.56
+  },
+  {
+    "id": "cst_0022",
+    "commodity_id": "com_iceberg",
+    "week": "2026-05-18",
+    "contract_rate_cad": 16.65,
+    "market_rate_cad": 17.72,
+    "yield_pct": 58.1,
+    "effective_cost_cad": 28.66
+  },
+  {
+    "id": "cst_0023",
+    "commodity_id": "com_iceberg",
+    "week": "2026-05-25",
+    "contract_rate_cad": 17.39,
+    "market_rate_cad": 17.45,
+    "yield_pct": 59.8,
+    "effective_cost_cad": 29.08
+  },
+  {
+    "id": "cst_0024",
+    "commodity_id": "com_iceberg",
+    "week": "2026-06-01",
+    "contract_rate_cad": 17.45,
+    "market_rate_cad": 17.36,
+    "yield_pct": 52.8,
+    "effective_cost_cad": 33.05
+  },
+  {
+    "id": "cst_0025",
+    "commodity_id": "com_iceberg",
+    "week": "2026-06-08",
+    "contract_rate_cad": 17.24,
+    "market_rate_cad": 16.94,
+    "yield_pct": 61.6,
+    "effective_cost_cad": 27.99
+  },
+  {
+    "id": "cst_0026",
+    "commodity_id": "com_iceberg",
+    "week": "2026-06-15",
+    "contract_rate_cad": 16.55,
+    "market_rate_cad": 16.88,
+    "yield_pct": 56.9,
+    "effective_cost_cad": 29.09
+  },
+  {
+    "id": "cst_0027",
+    "commodity_id": "com_iceberg",
+    "week": "2026-06-22",
+    "contract_rate_cad": 17.33,
+    "market_rate_cad": 17.56,
+    "yield_pct": 52.6,
+    "effective_cost_cad": 32.95
+  },
+  {
+    "id": "cst_0028",
+    "commodity_id": "com_iceberg",
+    "week": "2026-06-29",
+    "contract_rate_cad": 17.16,
+    "market_rate_cad": 17.82,
+    "yield_pct": 59.2,
+    "effective_cost_cad": 28.99
+  },
+  {
+    "id": "cst_0029",
+    "commodity_id": "com_spinach",
+    "week": "2026-03-30",
+    "contract_rate_cad": 2.96,
+    "market_rate_cad": 3.1,
+    "yield_pct": 72.1,
+    "effective_cost_cad": 4.11
+  },
+  {
+    "id": "cst_0030",
+    "commodity_id": "com_spinach",
+    "week": "2026-04-06",
+    "contract_rate_cad": 3.08,
+    "market_rate_cad": 3.16,
+    "yield_pct": 76.5,
+    "effective_cost_cad": 4.03
+  },
+  {
+    "id": "cst_0031",
+    "commodity_id": "com_spinach",
+    "week": "2026-04-13",
+    "contract_rate_cad": 3.19,
+    "market_rate_cad": 3.21,
+    "yield_pct": 80.9,
+    "effective_cost_cad": 3.94
+  },
+  {
+    "id": "cst_0032",
+    "commodity_id": "com_spinach",
+    "week": "2026-04-20",
+    "contract_rate_cad": 3.07,
+    "market_rate_cad": 3.28,
+    "yield_pct": 76.4,
+    "effective_cost_cad": 4.02
+  },
+  {
+    "id": "cst_0033",
+    "commodity_id": "com_spinach",
+    "week": "2026-04-27",
+    "contract_rate_cad": 3.32,
+    "market_rate_cad": 3.34,
+    "yield_pct": 81.0,
+    "effective_cost_cad": 4.1
+  },
+  {
+    "id": "cst_0034",
+    "commodity_id": "com_spinach",
+    "week": "2026-05-04",
+    "contract_rate_cad": 3.2,
+    "market_rate_cad": 3.27,
+    "yield_pct": 80.4,
+    "effective_cost_cad": 3.98
+  },
+  {
+    "id": "cst_0035",
+    "commodity_id": "com_spinach",
+    "week": "2026-05-11",
+    "contract_rate_cad": 3.23,
+    "market_rate_cad": 3.17,
+    "yield_pct": 75.0,
+    "effective_cost_cad": 4.31
+  },
+  {
+    "id": "cst_0036",
+    "commodity_id": "com_spinach",
+    "week": "2026-05-18",
+    "contract_rate_cad": 3.13,
+    "market_rate_cad": 3.09,
+    "yield_pct": 75.4,
+    "effective_cost_cad": 4.15
+  },
+  {
+    "id": "cst_0037",
+    "commodity_id": "com_spinach",
+    "week": "2026-05-25",
+    "contract_rate_cad": 2.82,
+    "market_rate_cad": 3.06,
+    "yield_pct": 75.8,
+    "effective_cost_cad": 3.72
+  },
+  {
+    "id": "cst_0038",
+    "commodity_id": "com_spinach",
+    "week": "2026-06-01",
+    "contract_rate_cad": 2.75,
+    "market_rate_cad": 2.93,
+    "yield_pct": 74.7,
+    "effective_cost_cad": 3.68
+  },
+  {
+    "id": "cst_0039",
+    "commodity_id": "com_spinach",
+    "week": "2026-06-08",
+    "contract_rate_cad": 2.96,
+    "market_rate_cad": 2.93,
+    "yield_pct": 77.7,
+    "effective_cost_cad": 3.81
+  },
+  {
+    "id": "cst_0040",
+    "commodity_id": "com_spinach",
+    "week": "2026-06-15",
+    "contract_rate_cad": 2.8,
+    "market_rate_cad": 2.95,
+    "yield_pct": 80.3,
+    "effective_cost_cad": 3.49
+  },
+  {
+    "id": "cst_0041",
+    "commodity_id": "com_spinach",
+    "week": "2026-06-22",
+    "contract_rate_cad": 2.92,
+    "market_rate_cad": 3.07,
+    "yield_pct": 80.2,
+    "effective_cost_cad": 3.64
+  },
+  {
+    "id": "cst_0042",
+    "commodity_id": "com_spinach",
+    "week": "2026-06-29",
+    "contract_rate_cad": 3.05,
+    "market_rate_cad": 3.07,
+    "yield_pct": 76.9,
+    "effective_cost_cad": 3.97
+  },
+  {
+    "id": "cst_0043",
+    "commodity_id": "com_kale",
+    "week": "2026-03-30",
+    "contract_rate_cad": 19.64,
+    "market_rate_cad": 21.0,
+    "yield_pct": 71.9,
+    "effective_cost_cad": 27.32
+  },
+  {
+    "id": "cst_0044",
+    "commodity_id": "com_kale",
+    "week": "2026-04-06",
+    "contract_rate_cad": 21.13,
+    "market_rate_cad": 21.48,
+    "yield_pct": 70.4,
+    "effective_cost_cad": 30.01
+  },
+  {
+    "id": "cst_0045",
+    "commodity_id": "com_kale",
+    "week": "2026-04-13",
+    "contract_rate_cad": 20.97,
+    "market_rate_cad": 22.1,
+    "yield_pct": 70.7,
+    "effective_cost_cad": 29.66
+  },
+  {
+    "id": "cst_0046",
+    "commodity_id": "com_kale",
+    "week": "2026-04-20",
+    "contract_rate_cad": 21.72,
+    "market_rate_cad": 22.06,
+    "yield_pct": 73.1,
+    "effective_cost_cad": 29.71
+  },
+  {
+    "id": "cst_0047",
+    "commodity_id": "com_kale",
+    "week": "2026-04-27",
+    "contract_rate_cad": 21.15,
+    "market_rate_cad": 21.82,
+    "yield_pct": 71.6,
+    "effective_cost_cad": 29.54
+  },
+  {
+    "id": "cst_0048",
+    "commodity_id": "com_kale",
+    "week": "2026-05-04",
+    "contract_rate_cad": 20.96,
+    "market_rate_cad": 21.92,
+    "yield_pct": 70.0,
+    "effective_cost_cad": 29.94
+  },
+  {
+    "id": "cst_0049",
+    "commodity_id": "com_kale",
+    "week": "2026-05-11",
+    "contract_rate_cad": 20.53,
+    "market_rate_cad": 21.71,
+    "yield_pct": 68.4,
+    "effective_cost_cad": 30.01
+  },
+  {
+    "id": "cst_0050",
+    "commodity_id": "com_kale",
+    "week": "2026-05-18",
+    "contract_rate_cad": 21.42,
+    "market_rate_cad": 21.38,
+    "yield_pct": 73.7,
+    "effective_cost_cad": 29.06
+  },
+  {
+    "id": "cst_0051",
+    "commodity_id": "com_kale",
+    "week": "2026-05-25",
+    "contract_rate_cad": 18.82,
+    "market_rate_cad": 20.42,
+    "yield_pct": 71.3,
+    "effective_cost_cad": 26.4
+  },
+  {
+    "id": "cst_0052",
+    "commodity_id": "com_kale",
+    "week": "2026-06-01",
+    "contract_rate_cad": 19.12,
+    "market_rate_cad": 20.46,
+    "yield_pct": 69.8,
+    "effective_cost_cad": 27.39
+  },
+  {
+    "id": "cst_0053",
+    "commodity_id": "com_kale",
+    "week": "2026-06-08",
+    "contract_rate_cad": 18.64,
+    "market_rate_cad": 19.5,
+    "yield_pct": 70.9,
+    "effective_cost_cad": 26.29
+  },
+  {
+    "id": "cst_0054",
+    "commodity_id": "com_kale",
+    "week": "2026-06-15",
+    "contract_rate_cad": 19.77,
+    "market_rate_cad": 20.1,
+    "yield_pct": 67.6,
+    "effective_cost_cad": 29.25
+  },
+  {
+    "id": "cst_0055",
+    "commodity_id": "com_kale",
+    "week": "2026-06-22",
+    "contract_rate_cad": 19.16,
+    "market_rate_cad": 20.19,
+    "yield_pct": 64.5,
+    "effective_cost_cad": 29.71
+  },
+  {
+    "id": "cst_0056",
+    "commodity_id": "com_kale",
+    "week": "2026-06-29",
+    "contract_rate_cad": 19.39,
+    "market_rate_cad": 20.64,
+    "yield_pct": 64.8,
+    "effective_cost_cad": 29.92
+  },
+  {
+    "id": "cst_0057",
+    "commodity_id": "com_springmix",
+    "week": "2026-03-30",
+    "contract_rate_cad": 4.16,
+    "market_rate_cad": 4.25,
+    "yield_pct": 75.6,
+    "effective_cost_cad": 5.5
+  },
+  {
+    "id": "cst_0058",
+    "commodity_id": "com_springmix",
+    "week": "2026-04-06",
+    "contract_rate_cad": 4.14,
+    "market_rate_cad": 4.35,
+    "yield_pct": 71.2,
+    "effective_cost_cad": 5.81
+  },
+  {
+    "id": "cst_0059",
+    "commodity_id": "com_springmix",
+    "week": "2026-04-13",
+    "contract_rate_cad": 4.22,
+    "market_rate_cad": 4.46,
+    "yield_pct": 76.0,
+    "effective_cost_cad": 5.55
+  },
+  {
+    "id": "cst_0060",
+    "commodity_id": "com_springmix",
+    "week": "2026-04-20",
+    "contract_rate_cad": 4.39,
+    "market_rate_cad": 4.51,
+    "yield_pct": 71.6,
+    "effective_cost_cad": 6.13
+  },
+  {
+    "id": "cst_0061",
+    "commodity_id": "com_springmix",
+    "week": "2026-04-27",
+    "contract_rate_cad": 4.21,
+    "market_rate_cad": 4.51,
+    "yield_pct": 69.4,
+    "effective_cost_cad": 6.07
+  },
+  {
+    "id": "cst_0062",
+    "commodity_id": "com_springmix",
+    "week": "2026-05-04",
+    "contract_rate_cad": 4.23,
+    "market_rate_cad": 4.4,
+    "yield_pct": 75.8,
+    "effective_cost_cad": 5.58
+  },
+  {
+    "id": "cst_0063",
+    "commodity_id": "com_springmix",
+    "week": "2026-05-11",
+    "contract_rate_cad": 4.09,
+    "market_rate_cad": 4.34,
+    "yield_pct": 69.6,
+    "effective_cost_cad": 5.88
+  },
+  {
+    "id": "cst_0064",
+    "commodity_id": "com_springmix",
+    "week": "2026-05-18",
+    "contract_rate_cad": 4.29,
+    "market_rate_cad": 4.29,
+    "yield_pct": 76.3,
+    "effective_cost_cad": 5.62
+  },
+  {
+    "id": "cst_0065",
+    "commodity_id": "com_springmix",
+    "week": "2026-05-25",
+    "contract_rate_cad": 4.2,
+    "market_rate_cad": 4.14,
+    "yield_pct": 74.9,
+    "effective_cost_cad": 5.61
+  },
+  {
+    "id": "cst_0066",
+    "commodity_id": "com_springmix",
+    "week": "2026-06-01",
+    "contract_rate_cad": 3.93,
+    "market_rate_cad": 3.97,
+    "yield_pct": 75.1,
+    "effective_cost_cad": 5.23
+  },
+  {
+    "id": "cst_0067",
+    "commodity_id": "com_springmix",
+    "week": "2026-06-08",
+    "contract_rate_cad": 4.04,
+    "market_rate_cad": 3.99,
+    "yield_pct": 72.2,
+    "effective_cost_cad": 5.6
+  },
+  {
+    "id": "cst_0068",
+    "commodity_id": "com_springmix",
+    "week": "2026-06-15",
+    "contract_rate_cad": 3.67,
+    "market_rate_cad": 3.98,
+    "yield_pct": 69.3,
+    "effective_cost_cad": 5.3
+  },
+  {
+    "id": "cst_0069",
+    "commodity_id": "com_springmix",
+    "week": "2026-06-22",
+    "contract_rate_cad": 3.85,
+    "market_rate_cad": 4.12,
+    "yield_pct": 74.9,
+    "effective_cost_cad": 5.14
+  },
+  {
+    "id": "cst_0070",
+    "commodity_id": "com_springmix",
+    "week": "2026-06-29",
+    "contract_rate_cad": 4.08,
+    "market_rate_cad": 4.2,
+    "yield_pct": 77.9,
+    "effective_cost_cad": 5.24
+  },
+  {
+    "id": "cst_0071",
+    "commodity_id": "com_broccoli",
+    "week": "2026-03-30",
+    "contract_rate_cad": 22.81,
+    "market_rate_cad": 24.0,
+    "yield_pct": 50.7,
+    "effective_cost_cad": 44.99
+  },
+  {
+    "id": "cst_0072",
+    "commodity_id": "com_broccoli",
+    "week": "2026-04-06",
+    "contract_rate_cad": 22.89,
+    "market_rate_cad": 24.54,
+    "yield_pct": 50.2,
+    "effective_cost_cad": 45.6
+  },
+  {
+    "id": "cst_0073",
+    "commodity_id": "com_broccoli",
+    "week": "2026-04-13",
+    "contract_rate_cad": 23.92,
+    "market_rate_cad": 25.16,
+    "yield_pct": 55.9,
+    "effective_cost_cad": 42.79
+  },
+  {
+    "id": "cst_0074",
+    "commodity_id": "com_broccoli",
+    "week": "2026-04-20",
+    "contract_rate_cad": 24.15,
+    "market_rate_cad": 25.09,
+    "yield_pct": 58.8,
+    "effective_cost_cad": 41.07
+  },
+  {
+    "id": "cst_0075",
+    "commodity_id": "com_broccoli",
+    "week": "2026-04-27",
+    "contract_rate_cad": 23.24,
+    "market_rate_cad": 25.21,
+    "yield_pct": 50.1,
+    "effective_cost_cad": 46.39
+  },
+  {
+    "id": "cst_0076",
+    "commodity_id": "com_broccoli",
+    "week": "2026-05-04",
+    "contract_rate_cad": 23.47,
+    "market_rate_cad": 24.98,
+    "yield_pct": 53.3,
+    "effective_cost_cad": 44.03
+  },
+  {
+    "id": "cst_0077",
+    "commodity_id": "com_broccoli",
+    "week": "2026-05-11",
+    "contract_rate_cad": 23.98,
+    "market_rate_cad": 24.49,
+    "yield_pct": 55.6,
+    "effective_cost_cad": 43.13
+  },
+  {
+    "id": "cst_0078",
+    "commodity_id": "com_broccoli",
+    "week": "2026-05-18",
+    "contract_rate_cad": 22.3,
+    "market_rate_cad": 24.13,
+    "yield_pct": 58.1,
+    "effective_cost_cad": 38.38
+  },
+  {
+    "id": "cst_0079",
+    "commodity_id": "com_broccoli",
+    "week": "2026-05-25",
+    "contract_rate_cad": 21.6,
+    "market_rate_cad": 23.23,
+    "yield_pct": 49.1,
+    "effective_cost_cad": 43.99
+  },
+  {
+    "id": "cst_0080",
+    "commodity_id": "com_broccoli",
+    "week": "2026-06-01",
+    "contract_rate_cad": 21.91,
+    "market_rate_cad": 22.39,
+    "yield_pct": 55.0,
+    "effective_cost_cad": 39.84
+  },
+  {
+    "id": "cst_0081",
+    "commodity_id": "com_broccoli",
+    "week": "2026-06-08",
+    "contract_rate_cad": 20.46,
+    "market_rate_cad": 22.17,
+    "yield_pct": 55.7,
+    "effective_cost_cad": 36.73
+  },
+  {
+    "id": "cst_0082",
+    "commodity_id": "com_broccoli",
+    "week": "2026-06-15",
+    "contract_rate_cad": 21.4,
+    "market_rate_cad": 22.58,
+    "yield_pct": 56.5,
+    "effective_cost_cad": 37.88
+  },
+  {
+    "id": "cst_0083",
+    "commodity_id": "com_broccoli",
+    "week": "2026-06-22",
+    "contract_rate_cad": 25.5,
+    "market_rate_cad": 25.36,
+    "yield_pct": 52.5,
+    "effective_cost_cad": 48.57
+  },
+  {
+    "id": "cst_0084",
+    "commodity_id": "com_broccoli",
+    "week": "2026-06-29",
+    "contract_rate_cad": 23.15,
+    "market_rate_cad": 23.85,
+    "yield_pct": 55.1,
+    "effective_cost_cad": 42.01
+  },
+  {
+    "id": "cst_0085",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-03-30",
+    "contract_rate_cad": 26.4,
+    "market_rate_cad": 26.5,
+    "yield_pct": 50.2,
+    "effective_cost_cad": 52.59
+  },
+  {
+    "id": "cst_0086",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-04-06",
+    "contract_rate_cad": 27.28,
+    "market_rate_cad": 26.84,
+    "yield_pct": 49.2,
+    "effective_cost_cad": 55.45
+  },
+  {
+    "id": "cst_0087",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-04-13",
+    "contract_rate_cad": 25.63,
+    "market_rate_cad": 27.85,
+    "yield_pct": 49.5,
+    "effective_cost_cad": 51.78
+  },
+  {
+    "id": "cst_0088",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-04-20",
+    "contract_rate_cad": 28.36,
+    "market_rate_cad": 28.02,
+    "yield_pct": 51.2,
+    "effective_cost_cad": 55.39
+  },
+  {
+    "id": "cst_0089",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-04-27",
+    "contract_rate_cad": 27.68,
+    "market_rate_cad": 27.96,
+    "yield_pct": 46.7,
+    "effective_cost_cad": 59.27
+  },
+  {
+    "id": "cst_0090",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-05-04",
+    "contract_rate_cad": 25.6,
+    "market_rate_cad": 27.51,
+    "yield_pct": 48.7,
+    "effective_cost_cad": 52.57
+  },
+  {
+    "id": "cst_0091",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-05-11",
+    "contract_rate_cad": 26.21,
+    "market_rate_cad": 27.23,
+    "yield_pct": 51.8,
+    "effective_cost_cad": 50.6
+  },
+  {
+    "id": "cst_0092",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-05-18",
+    "contract_rate_cad": 25.97,
+    "market_rate_cad": 26.07,
+    "yield_pct": 46.1,
+    "effective_cost_cad": 56.33
+  },
+  {
+    "id": "cst_0093",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-05-25",
+    "contract_rate_cad": 24.65,
+    "market_rate_cad": 25.36,
+    "yield_pct": 46.7,
+    "effective_cost_cad": 52.78
+  },
+  {
+    "id": "cst_0094",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-06-01",
+    "contract_rate_cad": 23.77,
+    "market_rate_cad": 25.05,
+    "yield_pct": 45.6,
+    "effective_cost_cad": 52.13
+  },
+  {
+    "id": "cst_0095",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-06-08",
+    "contract_rate_cad": 24.26,
+    "market_rate_cad": 25.03,
+    "yield_pct": 42.8,
+    "effective_cost_cad": 56.68
+  },
+  {
+    "id": "cst_0096",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-06-15",
+    "contract_rate_cad": 24.7,
+    "market_rate_cad": 24.86,
+    "yield_pct": 46.6,
+    "effective_cost_cad": 53.0
+  },
+  {
+    "id": "cst_0097",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-06-22",
+    "contract_rate_cad": 26.58,
+    "market_rate_cad": 28.2,
+    "yield_pct": 50.4,
+    "effective_cost_cad": 52.74
+  },
+  {
+    "id": "cst_0098",
+    "commodity_id": "com_cauliflower",
+    "week": "2026-06-29",
+    "contract_rate_cad": 26.3,
+    "market_rate_cad": 27.32,
+    "yield_pct": 51.8,
+    "effective_cost_cad": 50.77
+  },
+  {
+    "id": "cst_0099",
+    "commodity_id": "com_brussels",
+    "week": "2026-03-30",
+    "contract_rate_cad": 42.01,
+    "market_rate_cad": 42.0,
+    "yield_pct": 68.9,
+    "effective_cost_cad": 60.97
+  },
+  {
+    "id": "cst_0100",
+    "commodity_id": "com_brussels",
+    "week": "2026-04-06",
+    "contract_rate_cad": 39.59,
+    "market_rate_cad": 42.97,
+    "yield_pct": 63.7,
+    "effective_cost_cad": 62.15
+  },
+  {
+    "id": "cst_0101",
+    "commodity_id": "com_brussels",
+    "week": "2026-04-13",
+    "contract_rate_cad": 41.96,
+    "market_rate_cad": 43.73,
+    "yield_pct": 66.7,
+    "effective_cost_cad": 62.91
+  },
+  {
+    "id": "cst_0102",
+    "commodity_id": "com_brussels",
+    "week": "2026-04-20",
+    "contract_rate_cad": 42.11,
+    "market_rate_cad": 45.19,
+    "yield_pct": 66.8,
+    "effective_cost_cad": 63.04
+  },
+  {
+    "id": "cst_0103",
+    "commodity_id": "com_brussels",
+    "week": "2026-04-27",
+    "contract_rate_cad": 45.18,
+    "market_rate_cad": 44.39,
+    "yield_pct": 67.0,
+    "effective_cost_cad": 67.43
+  },
+  {
+    "id": "cst_0104",
+    "commodity_id": "com_brussels",
+    "week": "2026-05-04",
+    "contract_rate_cad": 41.0,
+    "market_rate_cad": 43.76,
+    "yield_pct": 68.9,
+    "effective_cost_cad": 59.51
+  },
+  {
+    "id": "cst_0105",
+    "commodity_id": "com_brussels",
+    "week": "2026-05-11",
+    "contract_rate_cad": 40.51,
+    "market_rate_cad": 43.09,
+    "yield_pct": 62.0,
+    "effective_cost_cad": 65.34
+  },
+  {
+    "id": "cst_0106",
+    "commodity_id": "com_brussels",
+    "week": "2026-05-18",
+    "contract_rate_cad": 39.78,
+    "market_rate_cad": 42.17,
+    "yield_pct": 64.0,
+    "effective_cost_cad": 62.16
+  },
+  {
+    "id": "cst_0107",
+    "commodity_id": "com_brussels",
+    "week": "2026-05-25",
+    "contract_rate_cad": 40.3,
+    "market_rate_cad": 40.44,
+    "yield_pct": 65.0,
+    "effective_cost_cad": 62.0
+  },
+  {
+    "id": "cst_0108",
+    "commodity_id": "com_brussels",
+    "week": "2026-06-01",
+    "contract_rate_cad": 38.6,
+    "market_rate_cad": 38.77,
+    "yield_pct": 65.9,
+    "effective_cost_cad": 58.57
+  },
+  {
+    "id": "cst_0109",
+    "commodity_id": "com_brussels",
+    "week": "2026-06-08",
+    "contract_rate_cad": 37.32,
+    "market_rate_cad": 39.05,
+    "yield_pct": 69.4,
+    "effective_cost_cad": 53.78
+  },
+  {
+    "id": "cst_0110",
+    "commodity_id": "com_brussels",
+    "week": "2026-06-15",
+    "contract_rate_cad": 40.71,
+    "market_rate_cad": 39.96,
+    "yield_pct": 69.5,
+    "effective_cost_cad": 58.58
+  },
+  {
+    "id": "cst_0111",
+    "commodity_id": "com_brussels",
+    "week": "2026-06-22",
+    "contract_rate_cad": 39.65,
+    "market_rate_cad": 41.07,
+    "yield_pct": 61.5,
+    "effective_cost_cad": 64.47
+  },
+  {
+    "id": "cst_0112",
+    "commodity_id": "com_brussels",
+    "week": "2026-06-29",
+    "contract_rate_cad": 40.05,
+    "market_rate_cad": 42.47,
+    "yield_pct": 64.9,
+    "effective_cost_cad": 61.71
+  },
+  {
+    "id": "cst_0113",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-03-30",
+    "contract_rate_cad": 19.38,
+    "market_rate_cad": 19.5,
+    "yield_pct": 78.3,
+    "effective_cost_cad": 24.75
+  },
+  {
+    "id": "cst_0114",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-04-06",
+    "contract_rate_cad": 18.01,
+    "market_rate_cad": 19.52,
+    "yield_pct": 83.0,
+    "effective_cost_cad": 21.7
+  },
+  {
+    "id": "cst_0115",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-04-13",
+    "contract_rate_cad": 19.63,
+    "market_rate_cad": 20.6,
+    "yield_pct": 84.0,
+    "effective_cost_cad": 23.37
+  },
+  {
+    "id": "cst_0116",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-04-20",
+    "contract_rate_cad": 20.64,
+    "market_rate_cad": 20.72,
+    "yield_pct": 84.2,
+    "effective_cost_cad": 24.51
+  },
+  {
+    "id": "cst_0117",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-04-27",
+    "contract_rate_cad": 19.96,
+    "market_rate_cad": 20.59,
+    "yield_pct": 83.2,
+    "effective_cost_cad": 23.99
+  },
+  {
+    "id": "cst_0118",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-05-04",
+    "contract_rate_cad": 19.55,
+    "market_rate_cad": 20.16,
+    "yield_pct": 80.9,
+    "effective_cost_cad": 24.17
+  },
+  {
+    "id": "cst_0119",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-05-11",
+    "contract_rate_cad": 19.98,
+    "market_rate_cad": 19.96,
+    "yield_pct": 83.4,
+    "effective_cost_cad": 23.96
+  },
+  {
+    "id": "cst_0120",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-05-18",
+    "contract_rate_cad": 19.75,
+    "market_rate_cad": 19.82,
+    "yield_pct": 78.2,
+    "effective_cost_cad": 25.26
+  },
+  {
+    "id": "cst_0121",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-05-25",
+    "contract_rate_cad": 17.53,
+    "market_rate_cad": 18.81,
+    "yield_pct": 86.8,
+    "effective_cost_cad": 20.2
+  },
+  {
+    "id": "cst_0122",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-06-01",
+    "contract_rate_cad": 17.61,
+    "market_rate_cad": 18.26,
+    "yield_pct": 86.5,
+    "effective_cost_cad": 20.36
+  },
+  {
+    "id": "cst_0123",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-06-08",
+    "contract_rate_cad": 18.09,
+    "market_rate_cad": 18.35,
+    "yield_pct": 79.8,
+    "effective_cost_cad": 22.67
+  },
+  {
+    "id": "cst_0124",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-06-15",
+    "contract_rate_cad": 17.49,
+    "market_rate_cad": 18.68,
+    "yield_pct": 86.8,
+    "effective_cost_cad": 20.15
+  },
+  {
+    "id": "cst_0125",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-06-22",
+    "contract_rate_cad": 17.88,
+    "market_rate_cad": 18.65,
+    "yield_pct": 81.1,
+    "effective_cost_cad": 22.05
+  },
+  {
+    "id": "cst_0126",
+    "commodity_id": "com_onion_yel",
+    "week": "2026-06-29",
+    "contract_rate_cad": 18.88,
+    "market_rate_cad": 19.48,
+    "yield_pct": 83.7,
+    "effective_cost_cad": 22.56
+  },
+  {
+    "id": "cst_0127",
+    "commodity_id": "com_onion_red",
+    "week": "2026-03-30",
+    "contract_rate_cad": 16.44,
+    "market_rate_cad": 17.0,
+    "yield_pct": 81.4,
+    "effective_cost_cad": 20.2
+  },
+  {
+    "id": "cst_0128",
+    "commodity_id": "com_onion_red",
+    "week": "2026-04-06",
+    "contract_rate_cad": 16.33,
+    "market_rate_cad": 17.64,
+    "yield_pct": 77.6,
+    "effective_cost_cad": 21.04
+  },
+  {
+    "id": "cst_0129",
+    "commodity_id": "com_onion_red",
+    "week": "2026-04-13",
+    "contract_rate_cad": 16.85,
+    "market_rate_cad": 17.59,
+    "yield_pct": 81.9,
+    "effective_cost_cad": 20.57
+  },
+  {
+    "id": "cst_0130",
+    "commodity_id": "com_onion_red",
+    "week": "2026-04-20",
+    "contract_rate_cad": 17.19,
+    "market_rate_cad": 18.12,
+    "yield_pct": 83.7,
+    "effective_cost_cad": 20.54
+  },
+  {
+    "id": "cst_0131",
+    "commodity_id": "com_onion_red",
+    "week": "2026-04-27",
+    "contract_rate_cad": 16.7,
+    "market_rate_cad": 17.9,
+    "yield_pct": 81.9,
+    "effective_cost_cad": 20.39
+  },
+  {
+    "id": "cst_0132",
+    "commodity_id": "com_onion_red",
+    "week": "2026-05-04",
+    "contract_rate_cad": 17.74,
+    "market_rate_cad": 18.13,
+    "yield_pct": 84.1,
+    "effective_cost_cad": 21.09
+  },
+  {
+    "id": "cst_0133",
+    "commodity_id": "com_onion_red",
+    "week": "2026-05-11",
+    "contract_rate_cad": 16.96,
+    "market_rate_cad": 17.7,
+    "yield_pct": 82.3,
+    "effective_cost_cad": 20.61
+  },
+  {
+    "id": "cst_0134",
+    "commodity_id": "com_onion_red",
+    "week": "2026-05-18",
+    "contract_rate_cad": 16.29,
+    "market_rate_cad": 16.95,
+    "yield_pct": 85.9,
+    "effective_cost_cad": 18.96
+  },
+  {
+    "id": "cst_0135",
+    "commodity_id": "com_onion_red",
+    "week": "2026-05-25",
+    "contract_rate_cad": 15.1,
+    "market_rate_cad": 16.01,
+    "yield_pct": 78.4,
+    "effective_cost_cad": 19.26
+  },
+  {
+    "id": "cst_0136",
+    "commodity_id": "com_onion_red",
+    "week": "2026-06-01",
+    "contract_rate_cad": 15.91,
+    "market_rate_cad": 16.09,
+    "yield_pct": 76.8,
+    "effective_cost_cad": 20.72
+  },
+  {
+    "id": "cst_0137",
+    "commodity_id": "com_onion_red",
+    "week": "2026-06-08",
+    "contract_rate_cad": 15.17,
+    "market_rate_cad": 16.19,
+    "yield_pct": 77.1,
+    "effective_cost_cad": 19.68
+  },
+  {
+    "id": "cst_0138",
+    "commodity_id": "com_onion_red",
+    "week": "2026-06-15",
+    "contract_rate_cad": 15.78,
+    "market_rate_cad": 16.01,
+    "yield_pct": 76.4,
+    "effective_cost_cad": 20.65
+  },
+  {
+    "id": "cst_0139",
+    "commodity_id": "com_onion_red",
+    "week": "2026-06-22",
+    "contract_rate_cad": 15.79,
+    "market_rate_cad": 16.41,
+    "yield_pct": 81.1,
+    "effective_cost_cad": 19.47
+  },
+  {
+    "id": "cst_0140",
+    "commodity_id": "com_onion_red",
+    "week": "2026-06-29",
+    "contract_rate_cad": 15.71,
+    "market_rate_cad": 17.04,
+    "yield_pct": 80.7,
+    "effective_cost_cad": 19.47
+  },
+  {
+    "id": "cst_0141",
+    "commodity_id": "com_garlic",
+    "week": "2026-03-30",
+    "contract_rate_cad": 74.27,
+    "market_rate_cad": 78.0,
+    "yield_pct": 87.7,
+    "effective_cost_cad": 84.69
+  },
+  {
+    "id": "cst_0142",
+    "commodity_id": "com_garlic",
+    "week": "2026-04-06",
+    "contract_rate_cad": 79.3,
+    "market_rate_cad": 80.17,
+    "yield_pct": 86.9,
+    "effective_cost_cad": 91.25
+  },
+  {
+    "id": "cst_0143",
+    "commodity_id": "com_garlic",
+    "week": "2026-04-13",
+    "contract_rate_cad": 80.65,
+    "market_rate_cad": 80.56,
+    "yield_pct": 87.0,
+    "effective_cost_cad": 92.7
+  },
+  {
+    "id": "cst_0144",
+    "commodity_id": "com_garlic",
+    "week": "2026-04-20",
+    "contract_rate_cad": 77.42,
+    "market_rate_cad": 81.5,
+    "yield_pct": 83.7,
+    "effective_cost_cad": 92.5
+  },
+  {
+    "id": "cst_0145",
+    "commodity_id": "com_garlic",
+    "week": "2026-04-27",
+    "contract_rate_cad": 82.73,
+    "market_rate_cad": 84.11,
+    "yield_pct": 84.0,
+    "effective_cost_cad": 98.49
+  },
+  {
+    "id": "cst_0146",
+    "commodity_id": "com_garlic",
+    "week": "2026-05-04",
+    "contract_rate_cad": 80.23,
+    "market_rate_cad": 79.83,
+    "yield_pct": 82.8,
+    "effective_cost_cad": 96.9
+  },
+  {
+    "id": "cst_0147",
+    "commodity_id": "com_garlic",
+    "week": "2026-05-11",
+    "contract_rate_cad": 75.15,
+    "market_rate_cad": 79.13,
+    "yield_pct": 84.7,
+    "effective_cost_cad": 88.72
+  },
+  {
+    "id": "cst_0148",
+    "commodity_id": "com_garlic",
+    "week": "2026-05-18",
+    "contract_rate_cad": 77.34,
+    "market_rate_cad": 78.72,
+    "yield_pct": 90.0,
+    "effective_cost_cad": 85.93
+  },
+  {
+    "id": "cst_0149",
+    "commodity_id": "com_garlic",
+    "week": "2026-05-25",
+    "contract_rate_cad": 73.51,
+    "market_rate_cad": 75.18,
+    "yield_pct": 89.2,
+    "effective_cost_cad": 82.41
+  },
+  {
+    "id": "cst_0150",
+    "commodity_id": "com_garlic",
+    "week": "2026-06-01",
+    "contract_rate_cad": 71.9,
+    "market_rate_cad": 73.62,
+    "yield_pct": 84.7,
+    "effective_cost_cad": 84.89
+  },
+  {
+    "id": "cst_0151",
+    "commodity_id": "com_garlic",
+    "week": "2026-06-08",
+    "contract_rate_cad": 69.7,
+    "market_rate_cad": 73.01,
+    "yield_pct": 86.3,
+    "effective_cost_cad": 80.76
+  },
+  {
+    "id": "cst_0152",
+    "commodity_id": "com_garlic",
+    "week": "2026-06-15",
+    "contract_rate_cad": 71.03,
+    "market_rate_cad": 73.19,
+    "yield_pct": 90.2,
+    "effective_cost_cad": 78.75
+  },
+  {
+    "id": "cst_0153",
+    "commodity_id": "com_garlic",
+    "week": "2026-06-22",
+    "contract_rate_cad": 71.2,
+    "market_rate_cad": 74.84,
+    "yield_pct": 88.6,
+    "effective_cost_cad": 80.36
+  },
+  {
+    "id": "cst_0154",
+    "commodity_id": "com_garlic",
+    "week": "2026-06-29",
+    "contract_rate_cad": 74.81,
+    "market_rate_cad": 77.0,
+    "yield_pct": 84.5,
+    "effective_cost_cad": 88.53
+  },
+  {
+    "id": "cst_0155",
+    "commodity_id": "com_carrot",
+    "week": "2026-03-30",
+    "contract_rate_cad": 23.19,
+    "market_rate_cad": 23.0,
+    "yield_pct": 79.5,
+    "effective_cost_cad": 29.17
+  },
+  {
+    "id": "cst_0156",
+    "commodity_id": "com_carrot",
+    "week": "2026-04-06",
+    "contract_rate_cad": 21.96,
+    "market_rate_cad": 23.39,
+    "yield_pct": 79.2,
+    "effective_cost_cad": 27.73
+  },
+  {
+    "id": "cst_0157",
+    "commodity_id": "com_carrot",
+    "week": "2026-04-13",
+    "contract_rate_cad": 23.74,
+    "market_rate_cad": 23.68,
+    "yield_pct": 80.6,
+    "effective_cost_cad": 29.45
+  },
+  {
+    "id": "cst_0158",
+    "commodity_id": "com_carrot",
+    "week": "2026-04-20",
+    "contract_rate_cad": 23.67,
+    "market_rate_cad": 24.06,
+    "yield_pct": 76.7,
+    "effective_cost_cad": 30.86
+  },
+  {
+    "id": "cst_0159",
+    "commodity_id": "com_carrot",
+    "week": "2026-04-27",
+    "contract_rate_cad": 24.74,
+    "market_rate_cad": 24.48,
+    "yield_pct": 82.5,
+    "effective_cost_cad": 29.99
+  },
+  {
+    "id": "cst_0160",
+    "commodity_id": "com_carrot",
+    "week": "2026-05-04",
+    "contract_rate_cad": 21.99,
+    "market_rate_cad": 23.75,
+    "yield_pct": 81.3,
+    "effective_cost_cad": 27.05
+  },
+  {
+    "id": "cst_0161",
+    "commodity_id": "com_carrot",
+    "week": "2026-05-11",
+    "contract_rate_cad": 22.36,
+    "market_rate_cad": 23.69,
+    "yield_pct": 78.6,
+    "effective_cost_cad": 28.45
+  },
+  {
+    "id": "cst_0162",
+    "commodity_id": "com_carrot",
+    "week": "2026-05-18",
+    "contract_rate_cad": 22.89,
+    "market_rate_cad": 22.79,
+    "yield_pct": 81.7,
+    "effective_cost_cad": 28.02
+  },
+  {
+    "id": "cst_0163",
+    "commodity_id": "com_carrot",
+    "week": "2026-05-25",
+    "contract_rate_cad": 22.35,
+    "market_rate_cad": 22.1,
+    "yield_pct": 82.6,
+    "effective_cost_cad": 27.06
+  },
+  {
+    "id": "cst_0164",
+    "commodity_id": "com_carrot",
+    "week": "2026-06-01",
+    "contract_rate_cad": 21.02,
+    "market_rate_cad": 22.2,
+    "yield_pct": 82.5,
+    "effective_cost_cad": 25.48
+  },
+  {
+    "id": "cst_0165",
+    "commodity_id": "com_carrot",
+    "week": "2026-06-08",
+    "contract_rate_cad": 21.52,
+    "market_rate_cad": 21.77,
+    "yield_pct": 75.6,
+    "effective_cost_cad": 28.47
+  },
+  {
+    "id": "cst_0166",
+    "commodity_id": "com_carrot",
+    "week": "2026-06-15",
+    "contract_rate_cad": 20.0,
+    "market_rate_cad": 21.39,
+    "yield_pct": 76.4,
+    "effective_cost_cad": 26.18
+  },
+  {
+    "id": "cst_0167",
+    "commodity_id": "com_carrot",
+    "week": "2026-06-22",
+    "contract_rate_cad": 21.4,
+    "market_rate_cad": 22.5,
+    "yield_pct": 82.0,
+    "effective_cost_cad": 26.1
+  },
+  {
+    "id": "cst_0168",
+    "commodity_id": "com_carrot",
+    "week": "2026-06-29",
+    "contract_rate_cad": 22.05,
+    "market_rate_cad": 22.92,
+    "yield_pct": 83.9,
+    "effective_cost_cad": 26.28
+  },
+  {
+    "id": "cst_0169",
+    "commodity_id": "com_beet",
+    "week": "2026-03-30",
+    "contract_rate_cad": 18.95,
+    "market_rate_cad": 20.0,
+    "yield_pct": 68.0,
+    "effective_cost_cad": 27.87
+  },
+  {
+    "id": "cst_0170",
+    "commodity_id": "com_beet",
+    "week": "2026-04-06",
+    "contract_rate_cad": 19.54,
+    "market_rate_cad": 20.62,
+    "yield_pct": 73.9,
+    "effective_cost_cad": 26.44
+  },
+  {
+    "id": "cst_0171",
+    "commodity_id": "com_beet",
+    "week": "2026-04-13",
+    "contract_rate_cad": 19.39,
+    "market_rate_cad": 20.98,
+    "yield_pct": 72.4,
+    "effective_cost_cad": 26.78
+  },
+  {
+    "id": "cst_0172",
+    "commodity_id": "com_beet",
+    "week": "2026-04-20",
+    "contract_rate_cad": 19.45,
+    "market_rate_cad": 21.02,
+    "yield_pct": 73.8,
+    "effective_cost_cad": 26.36
+  },
+  {
+    "id": "cst_0173",
+    "commodity_id": "com_beet",
+    "week": "2026-04-27",
+    "contract_rate_cad": 20.19,
+    "market_rate_cad": 21.26,
+    "yield_pct": 69.1,
+    "effective_cost_cad": 29.22
+  },
+  {
+    "id": "cst_0174",
+    "commodity_id": "com_beet",
+    "week": "2026-05-04",
+    "contract_rate_cad": 21.13,
+    "market_rate_cad": 20.93,
+    "yield_pct": 75.6,
+    "effective_cost_cad": 27.95
+  },
+  {
+    "id": "cst_0175",
+    "commodity_id": "com_beet",
+    "week": "2026-05-11",
+    "contract_rate_cad": 19.57,
+    "market_rate_cad": 20.39,
+    "yield_pct": 74.9,
+    "effective_cost_cad": 26.13
+  },
+  {
+    "id": "cst_0176",
+    "commodity_id": "com_beet",
+    "week": "2026-05-18",
+    "contract_rate_cad": 18.97,
+    "market_rate_cad": 20.1,
+    "yield_pct": 74.4,
+    "effective_cost_cad": 25.5
+  },
+  {
+    "id": "cst_0177",
+    "commodity_id": "com_beet",
+    "week": "2026-05-25",
+    "contract_rate_cad": 18.1,
+    "market_rate_cad": 19.42,
+    "yield_pct": 71.0,
+    "effective_cost_cad": 25.49
+  },
+  {
+    "id": "cst_0178",
+    "commodity_id": "com_beet",
+    "week": "2026-06-01",
+    "contract_rate_cad": 19.06,
+    "market_rate_cad": 19.11,
+    "yield_pct": 71.8,
+    "effective_cost_cad": 26.55
+  },
+  {
+    "id": "cst_0179",
+    "commodity_id": "com_beet",
+    "week": "2026-06-08",
+    "contract_rate_cad": 17.54,
+    "market_rate_cad": 18.88,
+    "yield_pct": 71.0,
+    "effective_cost_cad": 24.7
+  },
+  {
+    "id": "cst_0180",
+    "commodity_id": "com_beet",
+    "week": "2026-06-15",
+    "contract_rate_cad": 18.26,
+    "market_rate_cad": 19.19,
+    "yield_pct": 73.7,
+    "effective_cost_cad": 24.78
+  },
+  {
+    "id": "cst_0181",
+    "commodity_id": "com_beet",
+    "week": "2026-06-22",
+    "contract_rate_cad": 19.69,
+    "market_rate_cad": 19.68,
+    "yield_pct": 73.4,
+    "effective_cost_cad": 26.83
+  },
+  {
+    "id": "cst_0182",
+    "commodity_id": "com_beet",
+    "week": "2026-06-29",
+    "contract_rate_cad": 18.87,
+    "market_rate_cad": 20.04,
+    "yield_pct": 75.4,
+    "effective_cost_cad": 25.03
+  },
+  {
+    "id": "cst_0183",
+    "commodity_id": "com_radish",
+    "week": "2026-03-30",
+    "contract_rate_cad": 15.63,
+    "market_rate_cad": 16.5,
+    "yield_pct": 64.1,
+    "effective_cost_cad": 24.38
+  },
+  {
+    "id": "cst_0184",
+    "commodity_id": "com_radish",
+    "week": "2026-04-06",
+    "contract_rate_cad": 15.31,
+    "market_rate_cad": 16.54,
+    "yield_pct": 70.6,
+    "effective_cost_cad": 21.69
+  },
+  {
+    "id": "cst_0185",
+    "commodity_id": "com_radish",
+    "week": "2026-04-13",
+    "contract_rate_cad": 15.82,
+    "market_rate_cad": 16.99,
+    "yield_pct": 69.0,
+    "effective_cost_cad": 22.93
+  },
+  {
+    "id": "cst_0186",
+    "commodity_id": "com_radish",
+    "week": "2026-04-20",
+    "contract_rate_cad": 16.69,
+    "market_rate_cad": 17.67,
+    "yield_pct": 66.7,
+    "effective_cost_cad": 25.02
+  },
+  {
+    "id": "cst_0187",
+    "commodity_id": "com_radish",
+    "week": "2026-04-27",
+    "contract_rate_cad": 16.17,
+    "market_rate_cad": 17.3,
+    "yield_pct": 69.8,
+    "effective_cost_cad": 23.17
+  },
+  {
+    "id": "cst_0188",
+    "commodity_id": "com_radish",
+    "week": "2026-05-04",
+    "contract_rate_cad": 16.21,
+    "market_rate_cad": 17.05,
+    "yield_pct": 65.7,
+    "effective_cost_cad": 24.67
+  },
+  {
+    "id": "cst_0189",
+    "commodity_id": "com_radish",
+    "week": "2026-05-11",
+    "contract_rate_cad": 15.75,
+    "market_rate_cad": 17.05,
+    "yield_pct": 71.1,
+    "effective_cost_cad": 22.15
+  },
+  {
+    "id": "cst_0190",
+    "commodity_id": "com_radish",
+    "week": "2026-05-18",
+    "contract_rate_cad": 15.17,
+    "market_rate_cad": 16.39,
+    "yield_pct": 70.0,
+    "effective_cost_cad": 21.67
+  },
+  {
+    "id": "cst_0191",
+    "commodity_id": "com_radish",
+    "week": "2026-05-25",
+    "contract_rate_cad": 14.99,
+    "market_rate_cad": 15.86,
+    "yield_pct": 68.7,
+    "effective_cost_cad": 21.82
+  },
+  {
+    "id": "cst_0192",
+    "commodity_id": "com_radish",
+    "week": "2026-06-01",
+    "contract_rate_cad": 15.4,
+    "market_rate_cad": 15.55,
+    "yield_pct": 68.4,
+    "effective_cost_cad": 22.51
+  },
+  {
+    "id": "cst_0193",
+    "commodity_id": "com_radish",
+    "week": "2026-06-08",
+    "contract_rate_cad": 15.18,
+    "market_rate_cad": 15.59,
+    "yield_pct": 68.9,
+    "effective_cost_cad": 22.03
+  },
+  {
+    "id": "cst_0194",
+    "commodity_id": "com_radish",
+    "week": "2026-06-15",
+    "contract_rate_cad": 14.3,
+    "market_rate_cad": 15.53,
+    "yield_pct": 66.4,
+    "effective_cost_cad": 21.54
+  },
+  {
+    "id": "cst_0195",
+    "commodity_id": "com_radish",
+    "week": "2026-06-22",
+    "contract_rate_cad": 15.99,
+    "market_rate_cad": 15.8,
+    "yield_pct": 71.3,
+    "effective_cost_cad": 22.43
+  },
+  {
+    "id": "cst_0196",
+    "commodity_id": "com_radish",
+    "week": "2026-06-29",
+    "contract_rate_cad": 16.42,
+    "market_rate_cad": 16.49,
+    "yield_pct": 71.4,
+    "effective_cost_cad": 23.0
+  },
+  {
+    "id": "cst_0197",
+    "commodity_id": "com_honeydew",
+    "week": "2026-03-30",
+    "contract_rate_cad": 26.21,
+    "market_rate_cad": 28.0,
+    "yield_pct": 54.6,
+    "effective_cost_cad": 48.0
+  },
+  {
+    "id": "cst_0198",
+    "commodity_id": "com_honeydew",
+    "week": "2026-04-06",
+    "contract_rate_cad": 28.37,
+    "market_rate_cad": 28.34,
+    "yield_pct": 49.2,
+    "effective_cost_cad": 57.66
+  },
+  {
+    "id": "cst_0199",
+    "commodity_id": "com_honeydew",
+    "week": "2026-04-13",
+    "contract_rate_cad": 27.65,
+    "market_rate_cad": 29.18,
+    "yield_pct": 53.9,
+    "effective_cost_cad": 51.3
+  },
+  {
+    "id": "cst_0200",
+    "commodity_id": "com_honeydew",
+    "week": "2026-04-20",
+    "contract_rate_cad": 28.45,
+    "market_rate_cad": 29.35,
+    "yield_pct": 53.8,
+    "effective_cost_cad": 52.88
+  },
+  {
+    "id": "cst_0201",
+    "commodity_id": "com_honeydew",
+    "week": "2026-04-27",
+    "contract_rate_cad": 28.32,
+    "market_rate_cad": 29.71,
+    "yield_pct": 55.3,
+    "effective_cost_cad": 51.21
+  },
+  {
+    "id": "cst_0202",
+    "commodity_id": "com_honeydew",
+    "week": "2026-05-04",
+    "contract_rate_cad": 27.02,
+    "market_rate_cad": 29.05,
+    "yield_pct": 55.2,
+    "effective_cost_cad": 48.95
+  },
+  {
+    "id": "cst_0203",
+    "commodity_id": "com_honeydew",
+    "week": "2026-05-11",
+    "contract_rate_cad": 26.25,
+    "market_rate_cad": 28.33,
+    "yield_pct": 48.6,
+    "effective_cost_cad": 54.01
+  },
+  {
+    "id": "cst_0204",
+    "commodity_id": "com_honeydew",
+    "week": "2026-05-18",
+    "contract_rate_cad": 27.31,
+    "market_rate_cad": 28.02,
+    "yield_pct": 53.3,
+    "effective_cost_cad": 51.24
+  },
+  {
+    "id": "cst_0205",
+    "commodity_id": "com_honeydew",
+    "week": "2026-05-25",
+    "contract_rate_cad": 27.05,
+    "market_rate_cad": 27.15,
+    "yield_pct": 53.0,
+    "effective_cost_cad": 51.04
+  },
+  {
+    "id": "cst_0206",
+    "commodity_id": "com_honeydew",
+    "week": "2026-06-01",
+    "contract_rate_cad": 25.56,
+    "market_rate_cad": 26.51,
+    "yield_pct": 47.8,
+    "effective_cost_cad": 53.47
+  },
+  {
+    "id": "cst_0207",
+    "commodity_id": "com_honeydew",
+    "week": "2026-06-08",
+    "contract_rate_cad": 24.4,
+    "market_rate_cad": 25.96,
+    "yield_pct": 46.0,
+    "effective_cost_cad": 53.04
+  },
+  {
+    "id": "cst_0208",
+    "commodity_id": "com_honeydew",
+    "week": "2026-06-15",
+    "contract_rate_cad": 26.32,
+    "market_rate_cad": 28.27,
+    "yield_pct": 51.8,
+    "effective_cost_cad": 50.81
+  },
+  {
+    "id": "cst_0209",
+    "commodity_id": "com_honeydew",
+    "week": "2026-06-22",
+    "contract_rate_cad": 26.82,
+    "market_rate_cad": 26.91,
+    "yield_pct": 53.1,
+    "effective_cost_cad": 50.51
+  },
+  {
+    "id": "cst_0210",
+    "commodity_id": "com_honeydew",
+    "week": "2026-06-29",
+    "contract_rate_cad": 27.58,
+    "market_rate_cad": 28.16,
+    "yield_pct": 47.3,
+    "effective_cost_cad": 58.31
+  },
+  {
+    "id": "cst_0211",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-03-30",
+    "contract_rate_cad": 24.13,
+    "market_rate_cad": 25.0,
+    "yield_pct": 53.4,
+    "effective_cost_cad": 45.19
+  },
+  {
+    "id": "cst_0212",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-04-06",
+    "contract_rate_cad": 23.86,
+    "market_rate_cad": 25.46,
+    "yield_pct": 45.3,
+    "effective_cost_cad": 52.67
+  },
+  {
+    "id": "cst_0213",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-04-13",
+    "contract_rate_cad": 24.68,
+    "market_rate_cad": 26.03,
+    "yield_pct": 47.3,
+    "effective_cost_cad": 52.18
+  },
+  {
+    "id": "cst_0214",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-04-20",
+    "contract_rate_cad": 25.48,
+    "market_rate_cad": 26.56,
+    "yield_pct": 47.7,
+    "effective_cost_cad": 53.42
+  },
+  {
+    "id": "cst_0215",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-04-27",
+    "contract_rate_cad": 25.76,
+    "market_rate_cad": 26.37,
+    "yield_pct": 52.3,
+    "effective_cost_cad": 49.25
+  },
+  {
+    "id": "cst_0216",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-05-04",
+    "contract_rate_cad": 25.51,
+    "market_rate_cad": 26.14,
+    "yield_pct": 44.2,
+    "effective_cost_cad": 57.71
+  },
+  {
+    "id": "cst_0217",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-05-11",
+    "contract_rate_cad": 23.35,
+    "market_rate_cad": 25.14,
+    "yield_pct": 46.3,
+    "effective_cost_cad": 50.43
+  },
+  {
+    "id": "cst_0218",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-05-18",
+    "contract_rate_cad": 25.29,
+    "market_rate_cad": 25.16,
+    "yield_pct": 46.6,
+    "effective_cost_cad": 54.27
+  },
+  {
+    "id": "cst_0219",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-05-25",
+    "contract_rate_cad": 23.85,
+    "market_rate_cad": 24.34,
+    "yield_pct": 50.2,
+    "effective_cost_cad": 47.51
+  },
+  {
+    "id": "cst_0220",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-06-01",
+    "contract_rate_cad": 22.02,
+    "market_rate_cad": 23.5,
+    "yield_pct": 53.6,
+    "effective_cost_cad": 41.08
+  },
+  {
+    "id": "cst_0221",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-06-08",
+    "contract_rate_cad": 22.81,
+    "market_rate_cad": 23.45,
+    "yield_pct": 44.1,
+    "effective_cost_cad": 51.72
+  },
+  {
+    "id": "cst_0222",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-06-15",
+    "contract_rate_cad": 23.97,
+    "market_rate_cad": 23.9,
+    "yield_pct": 53.3,
+    "effective_cost_cad": 44.97
+  },
+  {
+    "id": "cst_0223",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-06-22",
+    "contract_rate_cad": 22.71,
+    "market_rate_cad": 24.15,
+    "yield_pct": 46.2,
+    "effective_cost_cad": 49.16
+  },
+  {
+    "id": "cst_0224",
+    "commodity_id": "com_cantaloupe",
+    "week": "2026-06-29",
+    "contract_rate_cad": 23.53,
+    "market_rate_cad": 24.86,
+    "yield_pct": 52.1,
+    "effective_cost_cad": 45.16
+  },
+  {
+    "id": "cst_0225",
+    "commodity_id": "com_watermelon",
+    "week": "2026-03-30",
+    "contract_rate_cad": 202.26,
+    "market_rate_cad": 210.0,
+    "yield_pct": 43.8,
+    "effective_cost_cad": 461.78
+  },
+  {
+    "id": "cst_0226",
+    "commodity_id": "com_watermelon",
+    "week": "2026-04-06",
+    "contract_rate_cad": 211.87,
+    "market_rate_cad": 211.36,
+    "yield_pct": 42.2,
+    "effective_cost_cad": 502.06
+  },
+  {
+    "id": "cst_0227",
+    "commodity_id": "com_watermelon",
+    "week": "2026-04-13",
+    "contract_rate_cad": 204.45,
+    "market_rate_cad": 217.95,
+    "yield_pct": 41.9,
+    "effective_cost_cad": 487.95
+  },
+  {
+    "id": "cst_0228",
+    "commodity_id": "com_watermelon",
+    "week": "2026-04-20",
+    "contract_rate_cad": 223.4,
+    "market_rate_cad": 219.53,
+    "yield_pct": 40.3,
+    "effective_cost_cad": 554.34
+  },
+  {
+    "id": "cst_0229",
+    "commodity_id": "com_watermelon",
+    "week": "2026-04-27",
+    "contract_rate_cad": 214.41,
+    "market_rate_cad": 226.93,
+    "yield_pct": 44.5,
+    "effective_cost_cad": 481.82
+  },
+  {
+    "id": "cst_0230",
+    "commodity_id": "com_watermelon",
+    "week": "2026-05-04",
+    "contract_rate_cad": 204.22,
+    "market_rate_cad": 219.93,
+    "yield_pct": 46.5,
+    "effective_cost_cad": 439.18
+  },
+  {
+    "id": "cst_0231",
+    "commodity_id": "com_watermelon",
+    "week": "2026-05-11",
+    "contract_rate_cad": 217.5,
+    "market_rate_cad": 213.77,
+    "yield_pct": 48.7,
+    "effective_cost_cad": 446.61
+  },
+  {
+    "id": "cst_0232",
+    "commodity_id": "com_watermelon",
+    "week": "2026-05-18",
+    "contract_rate_cad": 195.64,
+    "market_rate_cad": 204.14,
+    "yield_pct": 42.1,
+    "effective_cost_cad": 464.7
+  },
+  {
+    "id": "cst_0233",
+    "commodity_id": "com_watermelon",
+    "week": "2026-05-25",
+    "contract_rate_cad": 184.69,
+    "market_rate_cad": 199.17,
+    "yield_pct": 46.0,
+    "effective_cost_cad": 401.5
+  },
+  {
+    "id": "cst_0234",
+    "commodity_id": "com_watermelon",
+    "week": "2026-06-01",
+    "contract_rate_cad": 201.04,
+    "market_rate_cad": 198.44,
+    "yield_pct": 40.5,
+    "effective_cost_cad": 496.4
+  },
+  {
+    "id": "cst_0235",
+    "commodity_id": "com_watermelon",
+    "week": "2026-06-08",
+    "contract_rate_cad": 193.52,
+    "market_rate_cad": 197.34,
+    "yield_pct": 43.5,
+    "effective_cost_cad": 444.87
+  },
+  {
+    "id": "cst_0236",
+    "commodity_id": "com_watermelon",
+    "week": "2026-06-15",
+    "contract_rate_cad": 196.32,
+    "market_rate_cad": 198.11,
+    "yield_pct": 48.0,
+    "effective_cost_cad": 409.0
+  },
+  {
+    "id": "cst_0237",
+    "commodity_id": "com_watermelon",
+    "week": "2026-06-22",
+    "contract_rate_cad": 198.23,
+    "market_rate_cad": 204.27,
+    "yield_pct": 40.1,
+    "effective_cost_cad": 494.34
+  },
+  {
+    "id": "cst_0238",
+    "commodity_id": "com_watermelon",
+    "week": "2026-06-29",
+    "contract_rate_cad": 204.64,
+    "market_rate_cad": 207.31,
+    "yield_pct": 49.8,
+    "effective_cost_cad": 410.92
+  },
+  {
+    "id": "cst_0239",
+    "commodity_id": "com_cucumber",
+    "week": "2026-03-30",
+    "contract_rate_cad": 20.33,
+    "market_rate_cad": 22.0,
+    "yield_pct": 78.9,
+    "effective_cost_cad": 25.77
+  },
+  {
+    "id": "cst_0240",
+    "commodity_id": "com_cucumber",
+    "week": "2026-04-06",
+    "contract_rate_cad": 21.7,
+    "market_rate_cad": 22.39,
+    "yield_pct": 71.7,
+    "effective_cost_cad": 30.26
+  },
+  {
+    "id": "cst_0241",
+    "commodity_id": "com_cucumber",
+    "week": "2026-04-13",
+    "contract_rate_cad": 21.15,
+    "market_rate_cad": 22.77,
+    "yield_pct": 74.7,
+    "effective_cost_cad": 28.31
+  },
+  {
+    "id": "cst_0242",
+    "commodity_id": "com_cucumber",
+    "week": "2026-04-20",
+    "contract_rate_cad": 22.14,
+    "market_rate_cad": 23.4,
+    "yield_pct": 74.3,
+    "effective_cost_cad": 29.8
+  },
+  {
+    "id": "cst_0243",
+    "commodity_id": "com_cucumber",
+    "week": "2026-04-27",
+    "contract_rate_cad": 22.39,
+    "market_rate_cad": 23.08,
+    "yield_pct": 79.8,
+    "effective_cost_cad": 28.06
+  },
+  {
+    "id": "cst_0244",
+    "commodity_id": "com_cucumber",
+    "week": "2026-05-04",
+    "contract_rate_cad": 22.33,
+    "market_rate_cad": 23.36,
+    "yield_pct": 72.8,
+    "effective_cost_cad": 30.67
+  },
+  {
+    "id": "cst_0245",
+    "commodity_id": "com_cucumber",
+    "week": "2026-05-11",
+    "contract_rate_cad": 21.6,
+    "market_rate_cad": 22.82,
+    "yield_pct": 79.0,
+    "effective_cost_cad": 27.34
+  },
+  {
+    "id": "cst_0246",
+    "commodity_id": "com_cucumber",
+    "week": "2026-05-18",
+    "contract_rate_cad": 21.66,
+    "market_rate_cad": 22.29,
+    "yield_pct": 79.3,
+    "effective_cost_cad": 27.31
+  },
+  {
+    "id": "cst_0247",
+    "commodity_id": "com_cucumber",
+    "week": "2026-05-25",
+    "contract_rate_cad": 21.51,
+    "market_rate_cad": 21.65,
+    "yield_pct": 71.6,
+    "effective_cost_cad": 30.04
+  },
+  {
+    "id": "cst_0248",
+    "commodity_id": "com_cucumber",
+    "week": "2026-06-01",
+    "contract_rate_cad": 20.51,
+    "market_rate_cad": 21.02,
+    "yield_pct": 79.5,
+    "effective_cost_cad": 25.8
+  },
+  {
+    "id": "cst_0249",
+    "commodity_id": "com_cucumber",
+    "week": "2026-06-08",
+    "contract_rate_cad": 19.85,
+    "market_rate_cad": 20.59,
+    "yield_pct": 76.4,
+    "effective_cost_cad": 25.98
+  },
+  {
+    "id": "cst_0250",
+    "commodity_id": "com_cucumber",
+    "week": "2026-06-15",
+    "contract_rate_cad": 19.82,
+    "market_rate_cad": 21.12,
+    "yield_pct": 70.5,
+    "effective_cost_cad": 28.11
+  },
+  {
+    "id": "cst_0251",
+    "commodity_id": "com_cucumber",
+    "week": "2026-06-22",
+    "contract_rate_cad": 20.21,
+    "market_rate_cad": 20.91,
+    "yield_pct": 71.6,
+    "effective_cost_cad": 28.23
+  },
+  {
+    "id": "cst_0252",
+    "commodity_id": "com_cucumber",
+    "week": "2026-06-29",
+    "contract_rate_cad": 21.08,
+    "market_rate_cad": 21.74,
+    "yield_pct": 79.0,
+    "effective_cost_cad": 26.68
+  },
+  {
+    "id": "cst_0253",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-03-30",
+    "contract_rate_cad": 23.43,
+    "market_rate_cad": 24.0,
+    "yield_pct": 73.9,
+    "effective_cost_cad": 31.71
+  },
+  {
+    "id": "cst_0254",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-04-06",
+    "contract_rate_cad": 24.36,
+    "market_rate_cad": 24.56,
+    "yield_pct": 65.1,
+    "effective_cost_cad": 37.42
+  },
+  {
+    "id": "cst_0255",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-04-13",
+    "contract_rate_cad": 23.43,
+    "market_rate_cad": 24.92,
+    "yield_pct": 67.5,
+    "effective_cost_cad": 34.71
+  },
+  {
+    "id": "cst_0256",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-04-20",
+    "contract_rate_cad": 25.4,
+    "market_rate_cad": 25.53,
+    "yield_pct": 72.3,
+    "effective_cost_cad": 35.13
+  },
+  {
+    "id": "cst_0257",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-04-27",
+    "contract_rate_cad": 25.39,
+    "market_rate_cad": 25.74,
+    "yield_pct": 69.6,
+    "effective_cost_cad": 36.48
+  },
+  {
+    "id": "cst_0258",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-05-04",
+    "contract_rate_cad": 22.96,
+    "market_rate_cad": 24.94,
+    "yield_pct": 74.0,
+    "effective_cost_cad": 31.03
+  },
+  {
+    "id": "cst_0259",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-05-11",
+    "contract_rate_cad": 24.99,
+    "market_rate_cad": 24.69,
+    "yield_pct": 65.8,
+    "effective_cost_cad": 37.98
+  },
+  {
+    "id": "cst_0260",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-05-18",
+    "contract_rate_cad": 22.07,
+    "market_rate_cad": 23.75,
+    "yield_pct": 69.0,
+    "effective_cost_cad": 31.99
+  },
+  {
+    "id": "cst_0261",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-05-25",
+    "contract_rate_cad": 23.57,
+    "market_rate_cad": 23.15,
+    "yield_pct": 66.8,
+    "effective_cost_cad": 35.28
+  },
+  {
+    "id": "cst_0262",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-06-01",
+    "contract_rate_cad": 22.96,
+    "market_rate_cad": 22.67,
+    "yield_pct": 67.7,
+    "effective_cost_cad": 33.91
+  },
+  {
+    "id": "cst_0263",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-06-08",
+    "contract_rate_cad": 20.64,
+    "market_rate_cad": 22.36,
+    "yield_pct": 67.2,
+    "effective_cost_cad": 30.71
+  },
+  {
+    "id": "cst_0264",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-06-15",
+    "contract_rate_cad": 22.19,
+    "market_rate_cad": 22.92,
+    "yield_pct": 71.1,
+    "effective_cost_cad": 31.21
+  },
+  {
+    "id": "cst_0265",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-06-22",
+    "contract_rate_cad": 23.26,
+    "market_rate_cad": 23.59,
+    "yield_pct": 66.7,
+    "effective_cost_cad": 34.87
+  },
+  {
+    "id": "cst_0266",
+    "commodity_id": "com_tomato_rom",
+    "week": "2026-06-29",
+    "contract_rate_cad": 23.87,
+    "market_rate_cad": 24.3,
+    "yield_pct": 64.4,
+    "effective_cost_cad": 37.07
+  },
+  {
+    "id": "cst_0267",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-03-30",
+    "contract_rate_cad": 26.52,
+    "market_rate_cad": 26.0,
+    "yield_pct": 91.5,
+    "effective_cost_cad": 28.98
+  },
+  {
+    "id": "cst_0268",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-04-06",
+    "contract_rate_cad": 25.08,
+    "market_rate_cad": 26.88,
+    "yield_pct": 90.0,
+    "effective_cost_cad": 27.87
+  },
+  {
+    "id": "cst_0269",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-04-13",
+    "contract_rate_cad": 25.75,
+    "market_rate_cad": 27.15,
+    "yield_pct": 90.0,
+    "effective_cost_cad": 28.61
+  },
+  {
+    "id": "cst_0270",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-04-20",
+    "contract_rate_cad": 26.9,
+    "market_rate_cad": 27.6,
+    "yield_pct": 89.4,
+    "effective_cost_cad": 30.09
+  },
+  {
+    "id": "cst_0271",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-04-27",
+    "contract_rate_cad": 25.87,
+    "market_rate_cad": 27.36,
+    "yield_pct": 82.9,
+    "effective_cost_cad": 31.21
+  },
+  {
+    "id": "cst_0272",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-05-04",
+    "contract_rate_cad": 25.42,
+    "market_rate_cad": 26.48,
+    "yield_pct": 89.7,
+    "effective_cost_cad": 28.34
+  },
+  {
+    "id": "cst_0273",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-05-11",
+    "contract_rate_cad": 25.75,
+    "market_rate_cad": 26.86,
+    "yield_pct": 84.1,
+    "effective_cost_cad": 30.62
+  },
+  {
+    "id": "cst_0274",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-05-18",
+    "contract_rate_cad": 26.21,
+    "market_rate_cad": 25.81,
+    "yield_pct": 88.5,
+    "effective_cost_cad": 29.62
+  },
+  {
+    "id": "cst_0275",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-05-25",
+    "contract_rate_cad": 25.54,
+    "market_rate_cad": 25.54,
+    "yield_pct": 85.0,
+    "effective_cost_cad": 30.05
+  },
+  {
+    "id": "cst_0276",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-06-01",
+    "contract_rate_cad": 24.94,
+    "market_rate_cad": 24.68,
+    "yield_pct": 91.2,
+    "effective_cost_cad": 27.35
+  },
+  {
+    "id": "cst_0277",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-06-08",
+    "contract_rate_cad": 23.07,
+    "market_rate_cad": 24.82,
+    "yield_pct": 85.6,
+    "effective_cost_cad": 26.95
+  },
+  {
+    "id": "cst_0278",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-06-15",
+    "contract_rate_cad": 23.51,
+    "market_rate_cad": 24.37,
+    "yield_pct": 84.0,
+    "effective_cost_cad": 27.99
+  },
+  {
+    "id": "cst_0279",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-06-22",
+    "contract_rate_cad": 24.84,
+    "market_rate_cad": 25.35,
+    "yield_pct": 84.7,
+    "effective_cost_cad": 29.33
+  },
+  {
+    "id": "cst_0280",
+    "commodity_id": "com_tomato_chy",
+    "week": "2026-06-29",
+    "contract_rate_cad": 24.69,
+    "market_rate_cad": 25.8,
+    "yield_pct": 86.2,
+    "effective_cost_cad": 28.64
+  },
+  {
+    "id": "cst_0281",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-03-30",
+    "contract_rate_cad": 27.88,
+    "market_rate_cad": 30.0,
+    "yield_pct": 72.3,
+    "effective_cost_cad": 38.56
+  },
+  {
+    "id": "cst_0282",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-04-06",
+    "contract_rate_cad": 30.38,
+    "market_rate_cad": 30.76,
+    "yield_pct": 75.7,
+    "effective_cost_cad": 40.13
+  },
+  {
+    "id": "cst_0283",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-04-13",
+    "contract_rate_cad": 32.15,
+    "market_rate_cad": 31.74,
+    "yield_pct": 73.1,
+    "effective_cost_cad": 43.98
+  },
+  {
+    "id": "cst_0284",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-04-20",
+    "contract_rate_cad": 29.37,
+    "market_rate_cad": 31.64,
+    "yield_pct": 72.5,
+    "effective_cost_cad": 40.51
+  },
+  {
+    "id": "cst_0285",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-04-27",
+    "contract_rate_cad": 31.62,
+    "market_rate_cad": 31.62,
+    "yield_pct": 66.8,
+    "effective_cost_cad": 47.34
+  },
+  {
+    "id": "cst_0286",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-05-04",
+    "contract_rate_cad": 30.73,
+    "market_rate_cad": 31.09,
+    "yield_pct": 75.8,
+    "effective_cost_cad": 40.54
+  },
+  {
+    "id": "cst_0287",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-05-11",
+    "contract_rate_cad": 29.13,
+    "market_rate_cad": 30.26,
+    "yield_pct": 68.5,
+    "effective_cost_cad": 42.53
+  },
+  {
+    "id": "cst_0288",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-05-18",
+    "contract_rate_cad": 29.94,
+    "market_rate_cad": 29.59,
+    "yield_pct": 71.5,
+    "effective_cost_cad": 41.87
+  },
+  {
+    "id": "cst_0289",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-05-25",
+    "contract_rate_cad": 27.52,
+    "market_rate_cad": 28.63,
+    "yield_pct": 71.1,
+    "effective_cost_cad": 38.71
+  },
+  {
+    "id": "cst_0290",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-06-01",
+    "contract_rate_cad": 28.45,
+    "market_rate_cad": 28.41,
+    "yield_pct": 73.2,
+    "effective_cost_cad": 38.87
+  },
+  {
+    "id": "cst_0291",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-06-08",
+    "contract_rate_cad": 28.63,
+    "market_rate_cad": 28.72,
+    "yield_pct": 71.9,
+    "effective_cost_cad": 39.82
+  },
+  {
+    "id": "cst_0292",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-06-15",
+    "contract_rate_cad": 27.15,
+    "market_rate_cad": 28.1,
+    "yield_pct": 73.4,
+    "effective_cost_cad": 36.99
+  },
+  {
+    "id": "cst_0293",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-06-22",
+    "contract_rate_cad": 27.16,
+    "market_rate_cad": 29.38,
+    "yield_pct": 74.4,
+    "effective_cost_cad": 36.51
+  },
+  {
+    "id": "cst_0294",
+    "commodity_id": "com_pepper_bel",
+    "week": "2026-06-29",
+    "contract_rate_cad": 28.11,
+    "market_rate_cad": 29.55,
+    "yield_pct": 73.0,
+    "effective_cost_cad": 38.51
+  },
+  {
+    "id": "cst_0295",
+    "commodity_id": "com_cilantro",
+    "week": "2026-03-30",
+    "contract_rate_cad": 17.37,
+    "market_rate_cad": 18.0,
+    "yield_pct": 65.6,
+    "effective_cost_cad": 26.48
+  },
+  {
+    "id": "cst_0296",
+    "commodity_id": "com_cilantro",
+    "week": "2026-04-06",
+    "contract_rate_cad": 18.26,
+    "market_rate_cad": 18.05,
+    "yield_pct": 61.4,
+    "effective_cost_cad": 29.74
+  },
+  {
+    "id": "cst_0297",
+    "commodity_id": "com_cilantro",
+    "week": "2026-04-13",
+    "contract_rate_cad": 17.61,
+    "market_rate_cad": 18.98,
+    "yield_pct": 60.1,
+    "effective_cost_cad": 29.3
+  },
+  {
+    "id": "cst_0298",
+    "commodity_id": "com_cilantro",
+    "week": "2026-04-20",
+    "contract_rate_cad": 18.71,
+    "market_rate_cad": 18.95,
+    "yield_pct": 60.6,
+    "effective_cost_cad": 30.87
+  },
+  {
+    "id": "cst_0299",
+    "commodity_id": "com_cilantro",
+    "week": "2026-04-27",
+    "contract_rate_cad": 18.48,
+    "market_rate_cad": 19.26,
+    "yield_pct": 58.2,
+    "effective_cost_cad": 31.75
+  },
+  {
+    "id": "cst_0300",
+    "commodity_id": "com_cilantro",
+    "week": "2026-05-04",
+    "contract_rate_cad": 17.74,
+    "market_rate_cad": 18.36,
+    "yield_pct": 64.6,
+    "effective_cost_cad": 27.46
+  },
+  {
+    "id": "cst_0301",
+    "commodity_id": "com_cilantro",
+    "week": "2026-05-11",
+    "contract_rate_cad": 18.41,
+    "market_rate_cad": 18.51,
+    "yield_pct": 64.6,
+    "effective_cost_cad": 28.5
+  },
+  {
+    "id": "cst_0302",
+    "commodity_id": "com_cilantro",
+    "week": "2026-05-18",
+    "contract_rate_cad": 17.86,
+    "market_rate_cad": 17.84,
+    "yield_pct": 61.0,
+    "effective_cost_cad": 29.28
+  },
+  {
+    "id": "cst_0303",
+    "commodity_id": "com_cilantro",
+    "week": "2026-05-25",
+    "contract_rate_cad": 17.8,
+    "market_rate_cad": 17.51,
+    "yield_pct": 64.9,
+    "effective_cost_cad": 27.43
+  },
+  {
+    "id": "cst_0304",
+    "commodity_id": "com_cilantro",
+    "week": "2026-06-01",
+    "contract_rate_cad": 19.84,
+    "market_rate_cad": 21.36,
+    "yield_pct": 66.0,
+    "effective_cost_cad": 30.06
+  },
+  {
+    "id": "cst_0305",
+    "commodity_id": "com_cilantro",
+    "week": "2026-06-08",
+    "contract_rate_cad": 16.98,
+    "market_rate_cad": 16.95,
+    "yield_pct": 59.9,
+    "effective_cost_cad": 28.35
+  },
+  {
+    "id": "cst_0306",
+    "commodity_id": "com_cilantro",
+    "week": "2026-06-15",
+    "contract_rate_cad": 15.75,
+    "market_rate_cad": 17.07,
+    "yield_pct": 59.9,
+    "effective_cost_cad": 26.29
+  },
+  {
+    "id": "cst_0307",
+    "commodity_id": "com_cilantro",
+    "week": "2026-06-22",
+    "contract_rate_cad": 16.8,
+    "market_rate_cad": 17.79,
+    "yield_pct": 59.5,
+    "effective_cost_cad": 28.24
+  },
+  {
+    "id": "cst_0308",
+    "commodity_id": "com_cilantro",
+    "week": "2026-06-29",
+    "contract_rate_cad": 17.67,
+    "market_rate_cad": 18.14,
+    "yield_pct": 66.6,
+    "effective_cost_cad": 26.53
+  },
+  {
+    "id": "cst_0309",
+    "commodity_id": "com_parsley",
+    "week": "2026-03-30",
+    "contract_rate_cad": 17.76,
+    "market_rate_cad": 19.0,
+    "yield_pct": 67.7,
+    "effective_cost_cad": 26.23
+  },
+  {
+    "id": "cst_0310",
+    "commodity_id": "com_parsley",
+    "week": "2026-04-06",
+    "contract_rate_cad": 19.18,
+    "market_rate_cad": 18.99,
+    "yield_pct": 61.2,
+    "effective_cost_cad": 31.34
+  },
+  {
+    "id": "cst_0311",
+    "commodity_id": "com_parsley",
+    "week": "2026-04-13",
+    "contract_rate_cad": 19.49,
+    "market_rate_cad": 20.12,
+    "yield_pct": 64.5,
+    "effective_cost_cad": 30.22
+  },
+  {
+    "id": "cst_0312",
+    "commodity_id": "com_parsley",
+    "week": "2026-04-20",
+    "contract_rate_cad": 19.05,
+    "market_rate_cad": 20.17,
+    "yield_pct": 64.5,
+    "effective_cost_cad": 29.53
+  },
+  {
+    "id": "cst_0313",
+    "commodity_id": "com_parsley",
+    "week": "2026-04-27",
+    "contract_rate_cad": 19.08,
+    "market_rate_cad": 19.89,
+    "yield_pct": 68.3,
+    "effective_cost_cad": 27.94
+  },
+  {
+    "id": "cst_0314",
+    "commodity_id": "com_parsley",
+    "week": "2026-05-04",
+    "contract_rate_cad": 20.14,
+    "market_rate_cad": 20.04,
+    "yield_pct": 61.0,
+    "effective_cost_cad": 33.02
+  },
+  {
+    "id": "cst_0315",
+    "commodity_id": "com_parsley",
+    "week": "2026-05-11",
+    "contract_rate_cad": 18.78,
+    "market_rate_cad": 19.37,
+    "yield_pct": 64.2,
+    "effective_cost_cad": 29.25
+  },
+  {
+    "id": "cst_0316",
+    "commodity_id": "com_parsley",
+    "week": "2026-05-18",
+    "contract_rate_cad": 18.96,
+    "market_rate_cad": 18.59,
+    "yield_pct": 67.3,
+    "effective_cost_cad": 28.17
+  },
+  {
+    "id": "cst_0317",
+    "commodity_id": "com_parsley",
+    "week": "2026-05-25",
+    "contract_rate_cad": 17.68,
+    "market_rate_cad": 18.2,
+    "yield_pct": 64.0,
+    "effective_cost_cad": 27.62
+  },
+  {
+    "id": "cst_0318",
+    "commodity_id": "com_parsley",
+    "week": "2026-06-01",
+    "contract_rate_cad": 18.03,
+    "market_rate_cad": 17.84,
+    "yield_pct": 69.4,
+    "effective_cost_cad": 25.98
+  },
+  {
+    "id": "cst_0319",
+    "commodity_id": "com_parsley",
+    "week": "2026-06-08",
+    "contract_rate_cad": 16.7,
+    "market_rate_cad": 18.03,
+    "yield_pct": 62.3,
+    "effective_cost_cad": 26.81
+  },
+  {
+    "id": "cst_0320",
+    "commodity_id": "com_parsley",
+    "week": "2026-06-15",
+    "contract_rate_cad": 17.48,
+    "market_rate_cad": 17.92,
+    "yield_pct": 65.8,
+    "effective_cost_cad": 26.57
+  },
+  {
+    "id": "cst_0321",
+    "commodity_id": "com_parsley",
+    "week": "2026-06-22",
+    "contract_rate_cad": 18.42,
+    "market_rate_cad": 18.26,
+    "yield_pct": 66.5,
+    "effective_cost_cad": 27.7
+  },
+  {
+    "id": "cst_0322",
+    "commodity_id": "com_parsley",
+    "week": "2026-06-29",
+    "contract_rate_cad": 18.45,
+    "market_rate_cad": 18.74,
+    "yield_pct": 66.2,
+    "effective_cost_cad": 27.87
+  },
+  {
+    "id": "cst_0323",
+    "commodity_id": "com_mango",
+    "week": "2026-03-30",
+    "contract_rate_cad": 14.51,
+    "market_rate_cad": 15.5,
+    "yield_pct": 56.4,
+    "effective_cost_cad": 25.73
+  },
+  {
+    "id": "cst_0324",
+    "commodity_id": "com_mango",
+    "week": "2026-04-06",
+    "contract_rate_cad": 15.32,
+    "market_rate_cad": 15.9,
+    "yield_pct": 56.7,
+    "effective_cost_cad": 27.02
+  },
+  {
+    "id": "cst_0325",
+    "commodity_id": "com_mango",
+    "week": "2026-04-13",
+    "contract_rate_cad": 15.86,
+    "market_rate_cad": 16.04,
+    "yield_pct": 57.9,
+    "effective_cost_cad": 27.39
+  },
+  {
+    "id": "cst_0326",
+    "commodity_id": "com_mango",
+    "week": "2026-04-20",
+    "contract_rate_cad": 16.35,
+    "market_rate_cad": 16.49,
+    "yield_pct": 60.5,
+    "effective_cost_cad": 27.02
+  },
+  {
+    "id": "cst_0327",
+    "commodity_id": "com_mango",
+    "week": "2026-04-27",
+    "contract_rate_cad": 16.45,
+    "market_rate_cad": 16.58,
+    "yield_pct": 60.8,
+    "effective_cost_cad": 27.06
+  },
+  {
+    "id": "cst_0328",
+    "commodity_id": "com_mango",
+    "week": "2026-05-04",
+    "contract_rate_cad": 16.49,
+    "market_rate_cad": 16.26,
+    "yield_pct": 56.2,
+    "effective_cost_cad": 29.34
+  },
+  {
+    "id": "cst_0329",
+    "commodity_id": "com_mango",
+    "week": "2026-05-11",
+    "contract_rate_cad": 15.29,
+    "market_rate_cad": 15.81,
+    "yield_pct": 55.6,
+    "effective_cost_cad": 27.5
+  },
+  {
+    "id": "cst_0330",
+    "commodity_id": "com_mango",
+    "week": "2026-05-18",
+    "contract_rate_cad": 14.59,
+    "market_rate_cad": 15.51,
+    "yield_pct": 53.6,
+    "effective_cost_cad": 27.22
+  },
+  {
+    "id": "cst_0331",
+    "commodity_id": "com_mango",
+    "week": "2026-05-25",
+    "contract_rate_cad": 15.57,
+    "market_rate_cad": 16.08,
+    "yield_pct": 52.9,
+    "effective_cost_cad": 29.43
+  },
+  {
+    "id": "cst_0332",
+    "commodity_id": "com_mango",
+    "week": "2026-06-01",
+    "contract_rate_cad": 14.19,
+    "market_rate_cad": 14.64,
+    "yield_pct": 53.6,
+    "effective_cost_cad": 26.47
+  },
+  {
+    "id": "cst_0333",
+    "commodity_id": "com_mango",
+    "week": "2026-06-08",
+    "contract_rate_cad": 14.15,
+    "market_rate_cad": 14.6,
+    "yield_pct": 61.4,
+    "effective_cost_cad": 23.05
+  },
+  {
+    "id": "cst_0334",
+    "commodity_id": "com_mango",
+    "week": "2026-06-15",
+    "contract_rate_cad": 14.93,
+    "market_rate_cad": 14.64,
+    "yield_pct": 57.6,
+    "effective_cost_cad": 25.92
+  },
+  {
+    "id": "cst_0335",
+    "commodity_id": "com_mango",
+    "week": "2026-06-22",
+    "contract_rate_cad": 14.97,
+    "market_rate_cad": 15.16,
+    "yield_pct": 54.6,
+    "effective_cost_cad": 27.42
+  },
+  {
+    "id": "cst_0336",
+    "commodity_id": "com_mango",
+    "week": "2026-06-29",
+    "contract_rate_cad": 15.01,
+    "market_rate_cad": 15.47,
+    "yield_pct": 60.6,
+    "effective_cost_cad": 24.77
+  }
+]

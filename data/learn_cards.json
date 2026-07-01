@@ -1,0 +1,66 @@
+[
+  {
+    "id": "learn_001",
+    "title": "Why cut lettuce browns",
+    "body": "Cutting ruptures cells, releasing enzymes that oxidize phenols into brown pigments. Cold + low O2 slows it.",
+    "category": "science",
+    "commodity_id": "com_iceberg",
+    "source_ref": "Produce Intel science library"
+  },
+  {
+    "id": "learn_002",
+    "title": "Climacteric vs non-climacteric",
+    "body": "Climacteric fruit (melon, tomato, mango) ripen after harvest via ethylene. Lettuce and most veg do not.",
+    "category": "science",
+    "commodity_id": null,
+    "source_ref": "Produce Intel science library"
+  },
+  {
+    "id": "learn_003",
+    "title": "What 'effective cost' really means",
+    "body": "For a processor, cost = raw price \u00f7 yield. A 55% yield doubles your paper price into real cost.",
+    "category": "market",
+    "commodity_id": "com_broccoli",
+    "source_ref": "Produce Intel science library"
+  },
+  {
+    "id": "learn_004",
+    "title": "Reading a terminal market report",
+    "body": "USDA MMN quotes are FOB shipping-point ranges, not delivered \u2014 add freight to compare to contracts.",
+    "category": "market",
+    "commodity_id": null,
+    "source_ref": "Produce Intel science library"
+  },
+  {
+    "id": "learn_005",
+    "title": "The cold chain's weakest link",
+    "body": "Most temperature abuse happens at dock transfers, not in transit. Watch receiving, not just the reefer.",
+    "category": "logistics",
+    "commodity_id": null,
+    "source_ref": "Produce Intel science library"
+  },
+  {
+    "id": "learn_006",
+    "title": "Why yield variance predicts margin",
+    "body": "A 5-point yield drop can erase more margin than a 5% price rise \u2014 it hits the denominator.",
+    "category": "ops",
+    "commodity_id": "com_cauliflower",
+    "source_ref": "Produce Intel science library"
+  },
+  {
+    "id": "learn_007",
+    "title": "Chilling injury isn't freezing",
+    "body": "Some crops (cucumber, mango) suffer damage above 0\u00b0C \u2014 pitting and decay from holding too cold.",
+    "category": "science",
+    "commodity_id": "com_cucumber",
+    "source_ref": "Produce Intel science library"
+  },
+  {
+    "id": "learn_008",
+    "title": "Why Mexican volume moves your price",
+    "body": "Nogales crossings set the floor for many winter items; delays there ripple to your contracts.",
+    "category": "market",
+    "commodity_id": "com_mango",
+    "source_ref": "Produce Intel science library"
+  }
+]

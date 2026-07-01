@@ -1,0 +1,194 @@
+[
+  {
+    "id": "acc_romaine",
+    "commodity_id": "com_romaine",
+    "accuracy_pct": 74,
+    "cycles": 8,
+    "mape_pts": 2.6,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b12.6 pts."
+  },
+  {
+    "id": "acc_iceberg",
+    "commodity_id": "com_iceberg",
+    "accuracy_pct": 83,
+    "cycles": 8,
+    "mape_pts": 1.7,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.7 pts."
+  },
+  {
+    "id": "acc_spinach",
+    "commodity_id": "com_spinach",
+    "accuracy_pct": 86,
+    "cycles": 8,
+    "mape_pts": 1.4,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.4 pts."
+  },
+  {
+    "id": "acc_kale",
+    "commodity_id": "com_kale",
+    "accuracy_pct": 85,
+    "cycles": 8,
+    "mape_pts": 1.5,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.5 pts."
+  },
+  {
+    "id": "acc_springmix",
+    "commodity_id": "com_springmix",
+    "accuracy_pct": 92,
+    "cycles": 8,
+    "mape_pts": 0.8,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b10.8 pts."
+  },
+  {
+    "id": "acc_broccoli",
+    "commodity_id": "com_broccoli",
+    "accuracy_pct": 86,
+    "cycles": 8,
+    "mape_pts": 1.4,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.4 pts."
+  },
+  {
+    "id": "acc_cauliflower",
+    "commodity_id": "com_cauliflower",
+    "accuracy_pct": 85,
+    "cycles": 8,
+    "mape_pts": 1.5,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.5 pts."
+  },
+  {
+    "id": "acc_brussels",
+    "commodity_id": "com_brussels",
+    "accuracy_pct": 81,
+    "cycles": 8,
+    "mape_pts": 1.9,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.9 pts."
+  },
+  {
+    "id": "acc_onion_yel",
+    "commodity_id": "com_onion_yel",
+    "accuracy_pct": 87,
+    "cycles": 8,
+    "mape_pts": 1.3,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.3 pts."
+  },
+  {
+    "id": "acc_onion_red",
+    "commodity_id": "com_onion_red",
+    "accuracy_pct": 76,
+    "cycles": 8,
+    "mape_pts": 2.4,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b12.4 pts."
+  },
+  {
+    "id": "acc_garlic",
+    "commodity_id": "com_garlic",
+    "accuracy_pct": 77,
+    "cycles": 8,
+    "mape_pts": 2.3,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b12.3 pts."
+  },
+  {
+    "id": "acc_carrot",
+    "commodity_id": "com_carrot",
+    "accuracy_pct": 90,
+    "cycles": 8,
+    "mape_pts": 1.0,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.0 pts."
+  },
+  {
+    "id": "acc_beet",
+    "commodity_id": "com_beet",
+    "accuracy_pct": 88,
+    "cycles": 8,
+    "mape_pts": 1.2,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.2 pts."
+  },
+  {
+    "id": "acc_radish",
+    "commodity_id": "com_radish",
+    "accuracy_pct": 74,
+    "cycles": 8,
+    "mape_pts": 2.6,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b12.6 pts."
+  },
+  {
+    "id": "acc_honeydew",
+    "commodity_id": "com_honeydew",
+    "accuracy_pct": 76,
+    "cycles": 8,
+    "mape_pts": 2.4,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b12.4 pts."
+  },
+  {
+    "id": "acc_cantaloupe",
+    "commodity_id": "com_cantaloupe",
+    "accuracy_pct": 72,
+    "cycles": 8,
+    "mape_pts": 2.8,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b12.8 pts."
+  },
+  {
+    "id": "acc_watermelon",
+    "commodity_id": "com_watermelon",
+    "accuracy_pct": 90,
+    "cycles": 8,
+    "mape_pts": 1.0,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.0 pts."
+  },
+  {
+    "id": "acc_cucumber",
+    "commodity_id": "com_cucumber",
+    "accuracy_pct": 90,
+    "cycles": 8,
+    "mape_pts": 1.0,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.0 pts."
+  },
+  {
+    "id": "acc_tomato_rom",
+    "commodity_id": "com_tomato_rom",
+    "accuracy_pct": 83,
+    "cycles": 8,
+    "mape_pts": 1.7,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.7 pts."
+  },
+  {
+    "id": "acc_tomato_chy",
+    "commodity_id": "com_tomato_chy",
+    "accuracy_pct": 93,
+    "cycles": 8,
+    "mape_pts": 0.7,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b10.7 pts."
+  },
+  {
+    "id": "acc_pepper_bel",
+    "commodity_id": "com_pepper_bel",
+    "accuracy_pct": 92,
+    "cycles": 8,
+    "mape_pts": 0.8,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b10.8 pts."
+  },
+  {
+    "id": "acc_cilantro",
+    "commodity_id": "com_cilantro",
+    "accuracy_pct": 86,
+    "cycles": 8,
+    "mape_pts": 1.4,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.4 pts."
+  },
+  {
+    "id": "acc_parsley",
+    "commodity_id": "com_parsley",
+    "accuracy_pct": 84,
+    "cycles": 8,
+    "mape_pts": 1.6,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.6 pts."
+  },
+  {
+    "id": "acc_mango",
+    "commodity_id": "com_mango",
+    "accuracy_pct": 82,
+    "cycles": 8,
+    "mape_pts": 1.8,
+    "note": "Predicted vs actual over 8 cycles. Trust the forward numbers to ~\u00b11.8 pts."
+  }
+]

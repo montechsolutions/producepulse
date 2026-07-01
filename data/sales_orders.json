@@ -1,0 +1,5322 @@
+[
+  {
+    "id": "so_00001",
+    "commodity_id": "com_romaine",
+    "date": "2026-06-29",
+    "qty": 240,
+    "unit": "case (24ct)",
+    "revenue_cad": 2201.46,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00002",
+    "commodity_id": "com_romaine",
+    "date": "2026-06-25",
+    "qty": 307,
+    "unit": "case (24ct)",
+    "revenue_cad": 3683.1,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00003",
+    "commodity_id": "com_romaine",
+    "date": "2026-06-21",
+    "qty": 421,
+    "unit": "case (24ct)",
+    "revenue_cad": 5844.62,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00004",
+    "commodity_id": "com_romaine",
+    "date": "2026-06-17",
+    "qty": 156,
+    "unit": "case (24ct)",
+    "revenue_cad": 12236.98,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00005",
+    "commodity_id": "com_romaine",
+    "date": "2026-06-13",
+    "qty": 467,
+    "unit": "case (24ct)",
+    "revenue_cad": 7966.2,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00006",
+    "commodity_id": "com_romaine",
+    "date": "2026-06-09",
+    "qty": 381,
+    "unit": "case (24ct)",
+    "revenue_cad": 1348.3,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00007",
+    "commodity_id": "com_romaine",
+    "date": "2026-06-05",
+    "qty": 429,
+    "unit": "case (24ct)",
+    "revenue_cad": 7661.88,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00008",
+    "commodity_id": "com_romaine",
+    "date": "2026-06-01",
+    "qty": 74,
+    "unit": "case (24ct)",
+    "revenue_cad": 11837.48,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00009",
+    "commodity_id": "com_romaine",
+    "date": "2026-05-28",
+    "qty": 441,
+    "unit": "case (24ct)",
+    "revenue_cad": 7670.73,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00010",
+    "commodity_id": "com_romaine",
+    "date": "2026-05-24",
+    "qty": 105,
+    "unit": "case (24ct)",
+    "revenue_cad": 8691.62,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00011",
+    "commodity_id": "com_romaine",
+    "date": "2026-05-20",
+    "qty": 205,
+    "unit": "case (24ct)",
+    "revenue_cad": 2884.7,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00012",
+    "commodity_id": "com_romaine",
+    "date": "2026-05-16",
+    "qty": 246,
+    "unit": "case (24ct)",
+    "revenue_cad": 11314.22,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00013",
+    "commodity_id": "com_romaine",
+    "date": "2026-05-12",
+    "qty": 465,
+    "unit": "case (24ct)",
+    "revenue_cad": 1793.25,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00014",
+    "commodity_id": "com_romaine",
+    "date": "2026-05-08",
+    "qty": 191,
+    "unit": "case (24ct)",
+    "revenue_cad": 11205.46,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00015",
+    "commodity_id": "com_romaine",
+    "date": "2026-05-04",
+    "qty": 244,
+    "unit": "case (24ct)",
+    "revenue_cad": 6745.83,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00016",
+    "commodity_id": "com_romaine",
+    "date": "2026-04-30",
+    "qty": 145,
+    "unit": "case (24ct)",
+    "revenue_cad": 13097.74,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00017",
+    "commodity_id": "com_romaine",
+    "date": "2026-04-26",
+    "qty": 166,
+    "unit": "case (24ct)",
+    "revenue_cad": 7148.31,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00018",
+    "commodity_id": "com_romaine",
+    "date": "2026-04-22",
+    "qty": 210,
+    "unit": "case (24ct)",
+    "revenue_cad": 11192.46,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00019",
+    "commodity_id": "com_romaine",
+    "date": "2026-04-18",
+    "qty": 342,
+    "unit": "case (24ct)",
+    "revenue_cad": 9407.04,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00020",
+    "commodity_id": "com_romaine",
+    "date": "2026-04-14",
+    "qty": 235,
+    "unit": "case (24ct)",
+    "revenue_cad": 11012.18,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00021",
+    "commodity_id": "com_romaine",
+    "date": "2026-04-10",
+    "qty": 231,
+    "unit": "case (24ct)",
+    "revenue_cad": 6824.57,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00022",
+    "commodity_id": "com_romaine",
+    "date": "2026-04-06",
+    "qty": 426,
+    "unit": "case (24ct)",
+    "revenue_cad": 9883.66,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00023",
+    "commodity_id": "com_romaine",
+    "date": "2026-04-02",
+    "qty": 246,
+    "unit": "case (24ct)",
+    "revenue_cad": 2733.72,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00024",
+    "commodity_id": "com_iceberg",
+    "date": "2026-06-29",
+    "qty": 55,
+    "unit": "case (24ct)",
+    "revenue_cad": 1343.31,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00025",
+    "commodity_id": "com_iceberg",
+    "date": "2026-06-24",
+    "qty": 415,
+    "unit": "case (24ct)",
+    "revenue_cad": 2262.35,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00026",
+    "commodity_id": "com_iceberg",
+    "date": "2026-06-19",
+    "qty": 408,
+    "unit": "case (24ct)",
+    "revenue_cad": 865.29,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00027",
+    "commodity_id": "com_iceberg",
+    "date": "2026-06-14",
+    "qty": 97,
+    "unit": "case (24ct)",
+    "revenue_cad": 6298.89,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00028",
+    "commodity_id": "com_iceberg",
+    "date": "2026-06-09",
+    "qty": 385,
+    "unit": "case (24ct)",
+    "revenue_cad": 9769.03,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00029",
+    "commodity_id": "com_iceberg",
+    "date": "2026-06-04",
+    "qty": 171,
+    "unit": "case (24ct)",
+    "revenue_cad": 5056.51,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00030",
+    "commodity_id": "com_iceberg",
+    "date": "2026-05-30",
+    "qty": 378,
+    "unit": "case (24ct)",
+    "revenue_cad": 7190.48,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00031",
+    "commodity_id": "com_iceberg",
+    "date": "2026-05-25",
+    "qty": 400,
+    "unit": "case (24ct)",
+    "revenue_cad": 4300.48,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00032",
+    "commodity_id": "com_iceberg",
+    "date": "2026-05-20",
+    "qty": 443,
+    "unit": "case (24ct)",
+    "revenue_cad": 3887.7,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00033",
+    "commodity_id": "com_iceberg",
+    "date": "2026-05-15",
+    "qty": 95,
+    "unit": "case (24ct)",
+    "revenue_cad": 8171.5,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00034",
+    "commodity_id": "com_iceberg",
+    "date": "2026-05-10",
+    "qty": 125,
+    "unit": "case (24ct)",
+    "revenue_cad": 10546.46,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00035",
+    "commodity_id": "com_iceberg",
+    "date": "2026-05-05",
+    "qty": 353,
+    "unit": "case (24ct)",
+    "revenue_cad": 5642.9,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00036",
+    "commodity_id": "com_iceberg",
+    "date": "2026-04-30",
+    "qty": 227,
+    "unit": "case (24ct)",
+    "revenue_cad": 8626.83,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00037",
+    "commodity_id": "com_iceberg",
+    "date": "2026-04-25",
+    "qty": 63,
+    "unit": "case (24ct)",
+    "revenue_cad": 844.3,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00038",
+    "commodity_id": "com_iceberg",
+    "date": "2026-04-20",
+    "qty": 391,
+    "unit": "case (24ct)",
+    "revenue_cad": 8974.53,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00039",
+    "commodity_id": "com_iceberg",
+    "date": "2026-04-15",
+    "qty": 286,
+    "unit": "case (24ct)",
+    "revenue_cad": 6238.99,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00040",
+    "commodity_id": "com_iceberg",
+    "date": "2026-04-10",
+    "qty": 281,
+    "unit": "case (24ct)",
+    "revenue_cad": 6403.95,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00041",
+    "commodity_id": "com_iceberg",
+    "date": "2026-04-05",
+    "qty": 407,
+    "unit": "case (24ct)",
+    "revenue_cad": 7079.44,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00042",
+    "commodity_id": "com_spinach",
+    "date": "2026-06-29",
+    "qty": 323,
+    "unit": "lb",
+    "revenue_cad": 546.75,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00043",
+    "commodity_id": "com_spinach",
+    "date": "2026-06-24",
+    "qty": 391,
+    "unit": "lb",
+    "revenue_cad": 985.27,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00044",
+    "commodity_id": "com_spinach",
+    "date": "2026-06-19",
+    "qty": 394,
+    "unit": "lb",
+    "revenue_cad": 203.11,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00045",
+    "commodity_id": "com_spinach",
+    "date": "2026-06-14",
+    "qty": 341,
+    "unit": "lb",
+    "revenue_cad": 1028.04,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00046",
+    "commodity_id": "com_spinach",
+    "date": "2026-06-09",
+    "qty": 407,
+    "unit": "lb",
+    "revenue_cad": 1461.26,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00047",
+    "commodity_id": "com_spinach",
+    "date": "2026-06-04",
+    "qty": 172,
+    "unit": "lb",
+    "revenue_cad": 1246.07,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00048",
+    "commodity_id": "com_spinach",
+    "date": "2026-05-30",
+    "qty": 193,
+    "unit": "lb",
+    "revenue_cad": 564.78,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00049",
+    "commodity_id": "com_spinach",
+    "date": "2026-05-25",
+    "qty": 309,
+    "unit": "lb",
+    "revenue_cad": 1579.7,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00050",
+    "commodity_id": "com_spinach",
+    "date": "2026-05-20",
+    "qty": 360,
+    "unit": "lb",
+    "revenue_cad": 1190.89,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00051",
+    "commodity_id": "com_spinach",
+    "date": "2026-05-15",
+    "qty": 199,
+    "unit": "lb",
+    "revenue_cad": 628.08,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00052",
+    "commodity_id": "com_spinach",
+    "date": "2026-05-10",
+    "qty": 313,
+    "unit": "lb",
+    "revenue_cad": 1280.73,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00053",
+    "commodity_id": "com_spinach",
+    "date": "2026-05-05",
+    "qty": 286,
+    "unit": "lb",
+    "revenue_cad": 1429.96,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00054",
+    "commodity_id": "com_spinach",
+    "date": "2026-04-30",
+    "qty": 284,
+    "unit": "lb",
+    "revenue_cad": 1131.84,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00055",
+    "commodity_id": "com_spinach",
+    "date": "2026-04-25",
+    "qty": 252,
+    "unit": "lb",
+    "revenue_cad": 246.65,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00056",
+    "commodity_id": "com_spinach",
+    "date": "2026-04-20",
+    "qty": 444,
+    "unit": "lb",
+    "revenue_cad": 798.91,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00057",
+    "commodity_id": "com_spinach",
+    "date": "2026-04-15",
+    "qty": 237,
+    "unit": "lb",
+    "revenue_cad": 1664.12,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00058",
+    "commodity_id": "com_spinach",
+    "date": "2026-04-10",
+    "qty": 248,
+    "unit": "lb",
+    "revenue_cad": 218.08,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00059",
+    "commodity_id": "com_spinach",
+    "date": "2026-04-05",
+    "qty": 226,
+    "unit": "lb",
+    "revenue_cad": 1233.67,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00060",
+    "commodity_id": "com_kale",
+    "date": "2026-06-29",
+    "qty": 319,
+    "unit": "case (24ct)",
+    "revenue_cad": 7271.39,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00061",
+    "commodity_id": "com_kale",
+    "date": "2026-06-25",
+    "qty": 372,
+    "unit": "case (24ct)",
+    "revenue_cad": 7274.21,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00062",
+    "commodity_id": "com_kale",
+    "date": "2026-06-21",
+    "qty": 441,
+    "unit": "case (24ct)",
+    "revenue_cad": 2457.36,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00063",
+    "commodity_id": "com_kale",
+    "date": "2026-06-17",
+    "qty": 268,
+    "unit": "case (24ct)",
+    "revenue_cad": 9793.15,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00064",
+    "commodity_id": "com_kale",
+    "date": "2026-06-13",
+    "qty": 282,
+    "unit": "case (24ct)",
+    "revenue_cad": 11929.75,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00065",
+    "commodity_id": "com_kale",
+    "date": "2026-06-09",
+    "qty": 128,
+    "unit": "case (24ct)",
+    "revenue_cad": 6473.03,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00066",
+    "commodity_id": "com_kale",
+    "date": "2026-06-05",
+    "qty": 100,
+    "unit": "case (24ct)",
+    "revenue_cad": 7661.93,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00067",
+    "commodity_id": "com_kale",
+    "date": "2026-06-01",
+    "qty": 328,
+    "unit": "case (24ct)",
+    "revenue_cad": 11511.84,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00068",
+    "commodity_id": "com_kale",
+    "date": "2026-05-28",
+    "qty": 209,
+    "unit": "case (24ct)",
+    "revenue_cad": 7681.55,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00069",
+    "commodity_id": "com_kale",
+    "date": "2026-05-24",
+    "qty": 98,
+    "unit": "case (24ct)",
+    "revenue_cad": 2004.02,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00070",
+    "commodity_id": "com_kale",
+    "date": "2026-05-20",
+    "qty": 175,
+    "unit": "case (24ct)",
+    "revenue_cad": 4360.69,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00071",
+    "commodity_id": "com_kale",
+    "date": "2026-05-16",
+    "qty": 92,
+    "unit": "case (24ct)",
+    "revenue_cad": 11028.32,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00072",
+    "commodity_id": "com_kale",
+    "date": "2026-05-12",
+    "qty": 477,
+    "unit": "case (24ct)",
+    "revenue_cad": 4887.09,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00073",
+    "commodity_id": "com_kale",
+    "date": "2026-05-08",
+    "qty": 113,
+    "unit": "case (24ct)",
+    "revenue_cad": 11845.63,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00074",
+    "commodity_id": "com_kale",
+    "date": "2026-05-04",
+    "qty": 82,
+    "unit": "case (24ct)",
+    "revenue_cad": 7479.12,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00075",
+    "commodity_id": "com_kale",
+    "date": "2026-04-30",
+    "qty": 233,
+    "unit": "case (24ct)",
+    "revenue_cad": 6944.88,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00076",
+    "commodity_id": "com_kale",
+    "date": "2026-04-26",
+    "qty": 251,
+    "unit": "case (24ct)",
+    "revenue_cad": 11939.31,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00077",
+    "commodity_id": "com_kale",
+    "date": "2026-04-22",
+    "qty": 263,
+    "unit": "case (24ct)",
+    "revenue_cad": 12015.44,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00078",
+    "commodity_id": "com_kale",
+    "date": "2026-04-18",
+    "qty": 87,
+    "unit": "case (24ct)",
+    "revenue_cad": 9769.17,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00079",
+    "commodity_id": "com_kale",
+    "date": "2026-04-14",
+    "qty": 255,
+    "unit": "case (24ct)",
+    "revenue_cad": 10414.01,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00080",
+    "commodity_id": "com_kale",
+    "date": "2026-04-10",
+    "qty": 96,
+    "unit": "case (24ct)",
+    "revenue_cad": 12464.56,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00081",
+    "commodity_id": "com_kale",
+    "date": "2026-04-06",
+    "qty": 429,
+    "unit": "case (24ct)",
+    "revenue_cad": 9013.55,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00082",
+    "commodity_id": "com_kale",
+    "date": "2026-04-02",
+    "qty": 218,
+    "unit": "case (24ct)",
+    "revenue_cad": 3867.85,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00083",
+    "commodity_id": "com_springmix",
+    "date": "2026-06-29",
+    "qty": 43,
+    "unit": "lb",
+    "revenue_cad": 2040.3,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00084",
+    "commodity_id": "com_springmix",
+    "date": "2026-06-24",
+    "qty": 162,
+    "unit": "lb",
+    "revenue_cad": 1669.17,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00085",
+    "commodity_id": "com_springmix",
+    "date": "2026-06-19",
+    "qty": 382,
+    "unit": "lb",
+    "revenue_cad": 169.05,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00086",
+    "commodity_id": "com_springmix",
+    "date": "2026-06-14",
+    "qty": 178,
+    "unit": "lb",
+    "revenue_cad": 1645.67,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00087",
+    "commodity_id": "com_springmix",
+    "date": "2026-06-09",
+    "qty": 306,
+    "unit": "lb",
+    "revenue_cad": 307.41,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00088",
+    "commodity_id": "com_springmix",
+    "date": "2026-06-04",
+    "qty": 297,
+    "unit": "lb",
+    "revenue_cad": 1726.19,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00089",
+    "commodity_id": "com_springmix",
+    "date": "2026-05-30",
+    "qty": 287,
+    "unit": "lb",
+    "revenue_cad": 634.81,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00090",
+    "commodity_id": "com_springmix",
+    "date": "2026-05-25",
+    "qty": 479,
+    "unit": "lb",
+    "revenue_cad": 139.28,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00091",
+    "commodity_id": "com_springmix",
+    "date": "2026-05-20",
+    "qty": 112,
+    "unit": "lb",
+    "revenue_cad": 144.05,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00092",
+    "commodity_id": "com_springmix",
+    "date": "2026-05-15",
+    "qty": 145,
+    "unit": "lb",
+    "revenue_cad": 2408.58,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00093",
+    "commodity_id": "com_springmix",
+    "date": "2026-05-10",
+    "qty": 247,
+    "unit": "lb",
+    "revenue_cad": 348.54,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00094",
+    "commodity_id": "com_springmix",
+    "date": "2026-05-05",
+    "qty": 184,
+    "unit": "lb",
+    "revenue_cad": 1192.66,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00095",
+    "commodity_id": "com_springmix",
+    "date": "2026-04-30",
+    "qty": 461,
+    "unit": "lb",
+    "revenue_cad": 156.12,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00096",
+    "commodity_id": "com_springmix",
+    "date": "2026-04-25",
+    "qty": 232,
+    "unit": "lb",
+    "revenue_cad": 178.83,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00097",
+    "commodity_id": "com_springmix",
+    "date": "2026-04-20",
+    "qty": 215,
+    "unit": "lb",
+    "revenue_cad": 720.53,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00098",
+    "commodity_id": "com_springmix",
+    "date": "2026-04-15",
+    "qty": 297,
+    "unit": "lb",
+    "revenue_cad": 527.69,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00099",
+    "commodity_id": "com_springmix",
+    "date": "2026-04-10",
+    "qty": 150,
+    "unit": "lb",
+    "revenue_cad": 1970.11,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00100",
+    "commodity_id": "com_springmix",
+    "date": "2026-04-05",
+    "qty": 228,
+    "unit": "lb",
+    "revenue_cad": 1781.7,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00101",
+    "commodity_id": "com_broccoli",
+    "date": "2026-06-29",
+    "qty": 112,
+    "unit": "case (14ct)",
+    "revenue_cad": 1012.43,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00102",
+    "commodity_id": "com_broccoli",
+    "date": "2026-06-25",
+    "qty": 219,
+    "unit": "case (14ct)",
+    "revenue_cad": 1982.42,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00103",
+    "commodity_id": "com_broccoli",
+    "date": "2026-06-21",
+    "qty": 477,
+    "unit": "case (14ct)",
+    "revenue_cad": 5170.31,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00104",
+    "commodity_id": "com_broccoli",
+    "date": "2026-06-17",
+    "qty": 46,
+    "unit": "case (14ct)",
+    "revenue_cad": 3424.04,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00105",
+    "commodity_id": "com_broccoli",
+    "date": "2026-06-13",
+    "qty": 320,
+    "unit": "case (14ct)",
+    "revenue_cad": 4139.46,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00106",
+    "commodity_id": "com_broccoli",
+    "date": "2026-06-09",
+    "qty": 217,
+    "unit": "case (14ct)",
+    "revenue_cad": 2185.23,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00107",
+    "commodity_id": "com_broccoli",
+    "date": "2026-06-05",
+    "qty": 257,
+    "unit": "case (14ct)",
+    "revenue_cad": 8739.27,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00108",
+    "commodity_id": "com_broccoli",
+    "date": "2026-06-01",
+    "qty": 34,
+    "unit": "case (14ct)",
+    "revenue_cad": 6885.88,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00109",
+    "commodity_id": "com_broccoli",
+    "date": "2026-05-28",
+    "qty": 157,
+    "unit": "case (14ct)",
+    "revenue_cad": 9750.8,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00110",
+    "commodity_id": "com_broccoli",
+    "date": "2026-05-24",
+    "qty": 71,
+    "unit": "case (14ct)",
+    "revenue_cad": 4522.77,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00111",
+    "commodity_id": "com_broccoli",
+    "date": "2026-05-20",
+    "qty": 422,
+    "unit": "case (14ct)",
+    "revenue_cad": 2371.12,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00112",
+    "commodity_id": "com_broccoli",
+    "date": "2026-05-16",
+    "qty": 248,
+    "unit": "case (14ct)",
+    "revenue_cad": 1951.62,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00113",
+    "commodity_id": "com_broccoli",
+    "date": "2026-05-12",
+    "qty": 124,
+    "unit": "case (14ct)",
+    "revenue_cad": 13527.14,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00114",
+    "commodity_id": "com_broccoli",
+    "date": "2026-05-08",
+    "qty": 296,
+    "unit": "case (14ct)",
+    "revenue_cad": 3295.77,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00115",
+    "commodity_id": "com_broccoli",
+    "date": "2026-05-04",
+    "qty": 236,
+    "unit": "case (14ct)",
+    "revenue_cad": 8849.58,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00116",
+    "commodity_id": "com_broccoli",
+    "date": "2026-04-30",
+    "qty": 436,
+    "unit": "case (14ct)",
+    "revenue_cad": 8266.84,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00117",
+    "commodity_id": "com_broccoli",
+    "date": "2026-04-26",
+    "qty": 168,
+    "unit": "case (14ct)",
+    "revenue_cad": 11410.3,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00118",
+    "commodity_id": "com_broccoli",
+    "date": "2026-04-22",
+    "qty": 50,
+    "unit": "case (14ct)",
+    "revenue_cad": 7458.59,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00119",
+    "commodity_id": "com_broccoli",
+    "date": "2026-04-18",
+    "qty": 449,
+    "unit": "case (14ct)",
+    "revenue_cad": 10554.58,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00120",
+    "commodity_id": "com_broccoli",
+    "date": "2026-04-14",
+    "qty": 451,
+    "unit": "case (14ct)",
+    "revenue_cad": 9493.05,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00121",
+    "commodity_id": "com_broccoli",
+    "date": "2026-04-10",
+    "qty": 164,
+    "unit": "case (14ct)",
+    "revenue_cad": 1176.85,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00122",
+    "commodity_id": "com_broccoli",
+    "date": "2026-04-06",
+    "qty": 308,
+    "unit": "case (14ct)",
+    "revenue_cad": 1551.21,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00123",
+    "commodity_id": "com_broccoli",
+    "date": "2026-04-02",
+    "qty": 377,
+    "unit": "case (14ct)",
+    "revenue_cad": 2573.41,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00124",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-06-29",
+    "qty": 163,
+    "unit": "case (12ct)",
+    "revenue_cad": 15013.51,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00125",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-06-24",
+    "qty": 278,
+    "unit": "case (12ct)",
+    "revenue_cad": 13441.27,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00126",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-06-19",
+    "qty": 195,
+    "unit": "case (12ct)",
+    "revenue_cad": 10654.12,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00127",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-06-14",
+    "qty": 251,
+    "unit": "case (12ct)",
+    "revenue_cad": 4893.9,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00128",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-06-09",
+    "qty": 194,
+    "unit": "case (12ct)",
+    "revenue_cad": 4088.91,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00129",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-06-04",
+    "qty": 188,
+    "unit": "case (12ct)",
+    "revenue_cad": 985.75,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00130",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-05-30",
+    "qty": 350,
+    "unit": "case (12ct)",
+    "revenue_cad": 696.85,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00131",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-05-25",
+    "qty": 24,
+    "unit": "case (12ct)",
+    "revenue_cad": 11029.08,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00132",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-05-20",
+    "qty": 478,
+    "unit": "case (12ct)",
+    "revenue_cad": 12712.32,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00133",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-05-15",
+    "qty": 295,
+    "unit": "case (12ct)",
+    "revenue_cad": 2096.32,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00134",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-05-10",
+    "qty": 353,
+    "unit": "case (12ct)",
+    "revenue_cad": 1930.39,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00135",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-05-05",
+    "qty": 247,
+    "unit": "case (12ct)",
+    "revenue_cad": 10908.22,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00136",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-04-30",
+    "qty": 443,
+    "unit": "case (12ct)",
+    "revenue_cad": 10307.54,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00137",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-04-25",
+    "qty": 449,
+    "unit": "case (12ct)",
+    "revenue_cad": 14260.33,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00138",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-04-20",
+    "qty": 83,
+    "unit": "case (12ct)",
+    "revenue_cad": 8090.74,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00139",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-04-15",
+    "qty": 247,
+    "unit": "case (12ct)",
+    "revenue_cad": 734.82,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00140",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-04-10",
+    "qty": 408,
+    "unit": "case (12ct)",
+    "revenue_cad": 5486.36,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00141",
+    "commodity_id": "com_cauliflower",
+    "date": "2026-04-05",
+    "qty": 203,
+    "unit": "case (12ct)",
+    "revenue_cad": 3510.03,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00142",
+    "commodity_id": "com_brussels",
+    "date": "2026-06-29",
+    "qty": 175,
+    "unit": "case (25lb)",
+    "revenue_cad": 23268.12,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00143",
+    "commodity_id": "com_brussels",
+    "date": "2026-06-24",
+    "qty": 272,
+    "unit": "case (25lb)",
+    "revenue_cad": 9550.2,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00144",
+    "commodity_id": "com_brussels",
+    "date": "2026-06-19",
+    "qty": 380,
+    "unit": "case (25lb)",
+    "revenue_cad": 20026.61,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00145",
+    "commodity_id": "com_brussels",
+    "date": "2026-06-14",
+    "qty": 120,
+    "unit": "case (25lb)",
+    "revenue_cad": 23277.57,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00146",
+    "commodity_id": "com_brussels",
+    "date": "2026-06-09",
+    "qty": 465,
+    "unit": "case (25lb)",
+    "revenue_cad": 8452.44,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00147",
+    "commodity_id": "com_brussels",
+    "date": "2026-06-04",
+    "qty": 107,
+    "unit": "case (25lb)",
+    "revenue_cad": 14566.85,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00148",
+    "commodity_id": "com_brussels",
+    "date": "2026-05-30",
+    "qty": 309,
+    "unit": "case (25lb)",
+    "revenue_cad": 19424.87,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00149",
+    "commodity_id": "com_brussels",
+    "date": "2026-05-25",
+    "qty": 109,
+    "unit": "case (25lb)",
+    "revenue_cad": 2775.91,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00150",
+    "commodity_id": "com_brussels",
+    "date": "2026-05-20",
+    "qty": 53,
+    "unit": "case (25lb)",
+    "revenue_cad": 4158.71,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00151",
+    "commodity_id": "com_brussels",
+    "date": "2026-05-15",
+    "qty": 458,
+    "unit": "case (25lb)",
+    "revenue_cad": 7541.27,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00152",
+    "commodity_id": "com_brussels",
+    "date": "2026-05-10",
+    "qty": 420,
+    "unit": "case (25lb)",
+    "revenue_cad": 7714.31,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00153",
+    "commodity_id": "com_brussels",
+    "date": "2026-05-05",
+    "qty": 31,
+    "unit": "case (25lb)",
+    "revenue_cad": 19940.26,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00154",
+    "commodity_id": "com_brussels",
+    "date": "2026-04-30",
+    "qty": 149,
+    "unit": "case (25lb)",
+    "revenue_cad": 19165.89,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00155",
+    "commodity_id": "com_brussels",
+    "date": "2026-04-25",
+    "qty": 21,
+    "unit": "case (25lb)",
+    "revenue_cad": 12597.37,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00156",
+    "commodity_id": "com_brussels",
+    "date": "2026-04-20",
+    "qty": 46,
+    "unit": "case (25lb)",
+    "revenue_cad": 25618.04,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00157",
+    "commodity_id": "com_brussels",
+    "date": "2026-04-15",
+    "qty": 452,
+    "unit": "case (25lb)",
+    "revenue_cad": 11189.64,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00158",
+    "commodity_id": "com_brussels",
+    "date": "2026-04-10",
+    "qty": 285,
+    "unit": "case (25lb)",
+    "revenue_cad": 13262.11,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00159",
+    "commodity_id": "com_brussels",
+    "date": "2026-04-05",
+    "qty": 408,
+    "unit": "case (25lb)",
+    "revenue_cad": 2330.16,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00160",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-06-29",
+    "qty": 162,
+    "unit": "sack (50lb)",
+    "revenue_cad": 5650.69,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00161",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-06-26",
+    "qty": 22,
+    "unit": "sack (50lb)",
+    "revenue_cad": 4927.72,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00162",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-06-23",
+    "qty": 470,
+    "unit": "sack (50lb)",
+    "revenue_cad": 7920.87,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00163",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-06-20",
+    "qty": 135,
+    "unit": "sack (50lb)",
+    "revenue_cad": 8771.51,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00164",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-06-17",
+    "qty": 147,
+    "unit": "sack (50lb)",
+    "revenue_cad": 2670.22,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00165",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-06-14",
+    "qty": 52,
+    "unit": "sack (50lb)",
+    "revenue_cad": 8329.43,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00166",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-06-11",
+    "qty": 265,
+    "unit": "sack (50lb)",
+    "revenue_cad": 6118.82,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00167",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-06-08",
+    "qty": 428,
+    "unit": "sack (50lb)",
+    "revenue_cad": 8842.86,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00168",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-06-05",
+    "qty": 146,
+    "unit": "sack (50lb)",
+    "revenue_cad": 1781.9,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00169",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-06-02",
+    "qty": 446,
+    "unit": "sack (50lb)",
+    "revenue_cad": 1196.41,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00170",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-30",
+    "qty": 426,
+    "unit": "sack (50lb)",
+    "revenue_cad": 3673.02,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00171",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-27",
+    "qty": 337,
+    "unit": "sack (50lb)",
+    "revenue_cad": 6142.7,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00172",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-24",
+    "qty": 248,
+    "unit": "sack (50lb)",
+    "revenue_cad": 6970.5,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00173",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-21",
+    "qty": 37,
+    "unit": "sack (50lb)",
+    "revenue_cad": 4894.15,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00174",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-18",
+    "qty": 53,
+    "unit": "sack (50lb)",
+    "revenue_cad": 9270.13,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00175",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-15",
+    "qty": 48,
+    "unit": "sack (50lb)",
+    "revenue_cad": 4250.36,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00176",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-12",
+    "qty": 53,
+    "unit": "sack (50lb)",
+    "revenue_cad": 1782.23,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00177",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-09",
+    "qty": 46,
+    "unit": "sack (50lb)",
+    "revenue_cad": 4350.88,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00178",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-06",
+    "qty": 69,
+    "unit": "sack (50lb)",
+    "revenue_cad": 8438.92,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00179",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-05-03",
+    "qty": 462,
+    "unit": "sack (50lb)",
+    "revenue_cad": 8244.19,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00180",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-04-30",
+    "qty": 25,
+    "unit": "sack (50lb)",
+    "revenue_cad": 5877.05,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00181",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-04-27",
+    "qty": 470,
+    "unit": "sack (50lb)",
+    "revenue_cad": 8245.97,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00182",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-04-24",
+    "qty": 353,
+    "unit": "sack (50lb)",
+    "revenue_cad": 9222.37,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00183",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-04-21",
+    "qty": 284,
+    "unit": "sack (50lb)",
+    "revenue_cad": 4571.33,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00184",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-04-18",
+    "qty": 72,
+    "unit": "sack (50lb)",
+    "revenue_cad": 633.14,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00185",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-04-15",
+    "qty": 323,
+    "unit": "sack (50lb)",
+    "revenue_cad": 10832.69,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00186",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-04-12",
+    "qty": 84,
+    "unit": "sack (50lb)",
+    "revenue_cad": 8280.08,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00187",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-04-09",
+    "qty": 235,
+    "unit": "sack (50lb)",
+    "revenue_cad": 6645.35,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00188",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-04-06",
+    "qty": 115,
+    "unit": "sack (50lb)",
+    "revenue_cad": 3185.45,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00189",
+    "commodity_id": "com_onion_yel",
+    "date": "2026-04-03",
+    "qty": 50,
+    "unit": "sack (50lb)",
+    "revenue_cad": 1952.4,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00190",
+    "commodity_id": "com_onion_red",
+    "date": "2026-06-29",
+    "qty": 353,
+    "unit": "sack (25lb)",
+    "revenue_cad": 8209.49,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00191",
+    "commodity_id": "com_onion_red",
+    "date": "2026-06-24",
+    "qty": 473,
+    "unit": "sack (25lb)",
+    "revenue_cad": 6532.77,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00192",
+    "commodity_id": "com_onion_red",
+    "date": "2026-06-19",
+    "qty": 260,
+    "unit": "sack (25lb)",
+    "revenue_cad": 3785.02,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00193",
+    "commodity_id": "com_onion_red",
+    "date": "2026-06-14",
+    "qty": 208,
+    "unit": "sack (25lb)",
+    "revenue_cad": 501.6,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00194",
+    "commodity_id": "com_onion_red",
+    "date": "2026-06-09",
+    "qty": 367,
+    "unit": "sack (25lb)",
+    "revenue_cad": 1780.7,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00195",
+    "commodity_id": "com_onion_red",
+    "date": "2026-06-04",
+    "qty": 439,
+    "unit": "sack (25lb)",
+    "revenue_cad": 9421.71,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00196",
+    "commodity_id": "com_onion_red",
+    "date": "2026-05-30",
+    "qty": 236,
+    "unit": "sack (25lb)",
+    "revenue_cad": 3827.97,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00197",
+    "commodity_id": "com_onion_red",
+    "date": "2026-05-25",
+    "qty": 347,
+    "unit": "sack (25lb)",
+    "revenue_cad": 2710.6,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00198",
+    "commodity_id": "com_onion_red",
+    "date": "2026-05-20",
+    "qty": 116,
+    "unit": "sack (25lb)",
+    "revenue_cad": 7480.58,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00199",
+    "commodity_id": "com_onion_red",
+    "date": "2026-05-15",
+    "qty": 259,
+    "unit": "sack (25lb)",
+    "revenue_cad": 7077.18,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00200",
+    "commodity_id": "com_onion_red",
+    "date": "2026-05-10",
+    "qty": 309,
+    "unit": "sack (25lb)",
+    "revenue_cad": 4071.82,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00201",
+    "commodity_id": "com_onion_red",
+    "date": "2026-05-05",
+    "qty": 188,
+    "unit": "sack (25lb)",
+    "revenue_cad": 1972.0,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00202",
+    "commodity_id": "com_onion_red",
+    "date": "2026-04-30",
+    "qty": 273,
+    "unit": "sack (25lb)",
+    "revenue_cad": 2984.49,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00203",
+    "commodity_id": "com_onion_red",
+    "date": "2026-04-25",
+    "qty": 134,
+    "unit": "sack (25lb)",
+    "revenue_cad": 7359.82,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00204",
+    "commodity_id": "com_onion_red",
+    "date": "2026-04-20",
+    "qty": 129,
+    "unit": "sack (25lb)",
+    "revenue_cad": 2945.53,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00205",
+    "commodity_id": "com_onion_red",
+    "date": "2026-04-15",
+    "qty": 433,
+    "unit": "sack (25lb)",
+    "revenue_cad": 8078.45,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00206",
+    "commodity_id": "com_onion_red",
+    "date": "2026-04-10",
+    "qty": 114,
+    "unit": "sack (25lb)",
+    "revenue_cad": 10124.89,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00207",
+    "commodity_id": "com_onion_red",
+    "date": "2026-04-05",
+    "qty": 25,
+    "unit": "sack (25lb)",
+    "revenue_cad": 1152.6,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00208",
+    "commodity_id": "com_garlic",
+    "date": "2026-06-29",
+    "qty": 92,
+    "unit": "case (30lb)",
+    "revenue_cad": 15857.18,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00209",
+    "commodity_id": "com_garlic",
+    "date": "2026-06-26",
+    "qty": 319,
+    "unit": "case (30lb)",
+    "revenue_cad": 38148.29,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00210",
+    "commodity_id": "com_garlic",
+    "date": "2026-06-23",
+    "qty": 121,
+    "unit": "case (30lb)",
+    "revenue_cad": 11052.14,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00211",
+    "commodity_id": "com_garlic",
+    "date": "2026-06-20",
+    "qty": 473,
+    "unit": "case (30lb)",
+    "revenue_cad": 15371.87,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00212",
+    "commodity_id": "com_garlic",
+    "date": "2026-06-17",
+    "qty": 453,
+    "unit": "case (30lb)",
+    "revenue_cad": 27450.68,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00213",
+    "commodity_id": "com_garlic",
+    "date": "2026-06-14",
+    "qty": 31,
+    "unit": "case (30lb)",
+    "revenue_cad": 11245.98,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00214",
+    "commodity_id": "com_garlic",
+    "date": "2026-06-11",
+    "qty": 30,
+    "unit": "case (30lb)",
+    "revenue_cad": 44059.59,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00215",
+    "commodity_id": "com_garlic",
+    "date": "2026-06-08",
+    "qty": 355,
+    "unit": "case (30lb)",
+    "revenue_cad": 43593.42,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00216",
+    "commodity_id": "com_garlic",
+    "date": "2026-06-05",
+    "qty": 127,
+    "unit": "case (30lb)",
+    "revenue_cad": 16666.49,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00217",
+    "commodity_id": "com_garlic",
+    "date": "2026-06-02",
+    "qty": 434,
+    "unit": "case (30lb)",
+    "revenue_cad": 20724.42,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00218",
+    "commodity_id": "com_garlic",
+    "date": "2026-05-30",
+    "qty": 429,
+    "unit": "case (30lb)",
+    "revenue_cad": 34914.44,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00219",
+    "commodity_id": "com_garlic",
+    "date": "2026-05-27",
+    "qty": 53,
+    "unit": "case (30lb)",
+    "revenue_cad": 7089.31,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00220",
+    "commodity_id": "com_garlic",
+    "date": "2026-05-24",
+    "qty": 426,
+    "unit": "case (30lb)",
+    "revenue_cad": 10475.92,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00221",
+    "commodity_id": "com_garlic",
+    "date": "2026-05-21",
+    "qty": 375,
+    "unit": "case (30lb)",
+    "revenue_cad": 19412.01,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00222",
+    "commodity_id": "com_garlic",
+    "date": "2026-05-18",
+    "qty": 345,
+    "unit": "case (30lb)",
+    "revenue_cad": 15045.17,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00223",
+    "commodity_id": "com_garlic",
+    "date": "2026-05-15",
+    "qty": 320,
+    "unit": "case (30lb)",
+    "revenue_cad": 11885.53,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00224",
+    "commodity_id": "com_garlic",
+    "date": "2026-05-12",
+    "qty": 424,
+    "unit": "case (30lb)",
+    "revenue_cad": 8850.22,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00225",
+    "commodity_id": "com_garlic",
+    "date": "2026-05-09",
+    "qty": 342,
+    "unit": "case (30lb)",
+    "revenue_cad": 38968.63,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00226",
+    "commodity_id": "com_garlic",
+    "date": "2026-05-06",
+    "qty": 455,
+    "unit": "case (30lb)",
+    "revenue_cad": 29311.38,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00227",
+    "commodity_id": "com_garlic",
+    "date": "2026-05-03",
+    "qty": 127,
+    "unit": "case (30lb)",
+    "revenue_cad": 34255.88,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00228",
+    "commodity_id": "com_garlic",
+    "date": "2026-04-30",
+    "qty": 424,
+    "unit": "case (30lb)",
+    "revenue_cad": 35106.71,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00229",
+    "commodity_id": "com_garlic",
+    "date": "2026-04-27",
+    "qty": 280,
+    "unit": "case (30lb)",
+    "revenue_cad": 21898.21,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00230",
+    "commodity_id": "com_garlic",
+    "date": "2026-04-24",
+    "qty": 404,
+    "unit": "case (30lb)",
+    "revenue_cad": 26067.49,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00231",
+    "commodity_id": "com_garlic",
+    "date": "2026-04-21",
+    "qty": 257,
+    "unit": "case (30lb)",
+    "revenue_cad": 10220.39,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00232",
+    "commodity_id": "com_garlic",
+    "date": "2026-04-18",
+    "qty": 289,
+    "unit": "case (30lb)",
+    "revenue_cad": 35709.11,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00233",
+    "commodity_id": "com_garlic",
+    "date": "2026-04-15",
+    "qty": 262,
+    "unit": "case (30lb)",
+    "revenue_cad": 15249.9,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00234",
+    "commodity_id": "com_garlic",
+    "date": "2026-04-12",
+    "qty": 424,
+    "unit": "case (30lb)",
+    "revenue_cad": 31313.42,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00235",
+    "commodity_id": "com_garlic",
+    "date": "2026-04-09",
+    "qty": 132,
+    "unit": "case (30lb)",
+    "revenue_cad": 42904.57,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00236",
+    "commodity_id": "com_garlic",
+    "date": "2026-04-06",
+    "qty": 222,
+    "unit": "case (30lb)",
+    "revenue_cad": 12021.47,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00237",
+    "commodity_id": "com_garlic",
+    "date": "2026-04-03",
+    "qty": 312,
+    "unit": "case (30lb)",
+    "revenue_cad": 10404.22,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00238",
+    "commodity_id": "com_carrot",
+    "date": "2026-06-29",
+    "qty": 301,
+    "unit": "sack (50lb)",
+    "revenue_cad": 1642.56,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00239",
+    "commodity_id": "com_carrot",
+    "date": "2026-06-25",
+    "qty": 171,
+    "unit": "sack (50lb)",
+    "revenue_cad": 6985.96,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00240",
+    "commodity_id": "com_carrot",
+    "date": "2026-06-21",
+    "qty": 318,
+    "unit": "sack (50lb)",
+    "revenue_cad": 1146.98,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00241",
+    "commodity_id": "com_carrot",
+    "date": "2026-06-17",
+    "qty": 192,
+    "unit": "sack (50lb)",
+    "revenue_cad": 6638.8,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00242",
+    "commodity_id": "com_carrot",
+    "date": "2026-06-13",
+    "qty": 229,
+    "unit": "sack (50lb)",
+    "revenue_cad": 6224.59,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00243",
+    "commodity_id": "com_carrot",
+    "date": "2026-06-09",
+    "qty": 159,
+    "unit": "sack (50lb)",
+    "revenue_cad": 5470.06,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00244",
+    "commodity_id": "com_carrot",
+    "date": "2026-06-05",
+    "qty": 139,
+    "unit": "sack (50lb)",
+    "revenue_cad": 4496.67,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00245",
+    "commodity_id": "com_carrot",
+    "date": "2026-06-01",
+    "qty": 62,
+    "unit": "sack (50lb)",
+    "revenue_cad": 5124.64,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00246",
+    "commodity_id": "com_carrot",
+    "date": "2026-05-28",
+    "qty": 299,
+    "unit": "sack (50lb)",
+    "revenue_cad": 8986.55,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00247",
+    "commodity_id": "com_carrot",
+    "date": "2026-05-24",
+    "qty": 136,
+    "unit": "sack (50lb)",
+    "revenue_cad": 1818.73,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00248",
+    "commodity_id": "com_carrot",
+    "date": "2026-05-20",
+    "qty": 39,
+    "unit": "sack (50lb)",
+    "revenue_cad": 7909.08,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00249",
+    "commodity_id": "com_carrot",
+    "date": "2026-05-16",
+    "qty": 365,
+    "unit": "sack (50lb)",
+    "revenue_cad": 5026.68,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00250",
+    "commodity_id": "com_carrot",
+    "date": "2026-05-12",
+    "qty": 437,
+    "unit": "sack (50lb)",
+    "revenue_cad": 12072.14,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00251",
+    "commodity_id": "com_carrot",
+    "date": "2026-05-08",
+    "qty": 117,
+    "unit": "sack (50lb)",
+    "revenue_cad": 10962.59,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00252",
+    "commodity_id": "com_carrot",
+    "date": "2026-05-04",
+    "qty": 457,
+    "unit": "sack (50lb)",
+    "revenue_cad": 11914.32,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00253",
+    "commodity_id": "com_carrot",
+    "date": "2026-04-30",
+    "qty": 153,
+    "unit": "sack (50lb)",
+    "revenue_cad": 713.47,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00254",
+    "commodity_id": "com_carrot",
+    "date": "2026-04-26",
+    "qty": 441,
+    "unit": "sack (50lb)",
+    "revenue_cad": 5871.19,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00255",
+    "commodity_id": "com_carrot",
+    "date": "2026-04-22",
+    "qty": 227,
+    "unit": "sack (50lb)",
+    "revenue_cad": 12599.28,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00256",
+    "commodity_id": "com_carrot",
+    "date": "2026-04-18",
+    "qty": 26,
+    "unit": "sack (50lb)",
+    "revenue_cad": 7584.93,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00257",
+    "commodity_id": "com_carrot",
+    "date": "2026-04-14",
+    "qty": 463,
+    "unit": "sack (50lb)",
+    "revenue_cad": 5933.71,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00258",
+    "commodity_id": "com_carrot",
+    "date": "2026-04-10",
+    "qty": 403,
+    "unit": "sack (50lb)",
+    "revenue_cad": 3559.56,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00259",
+    "commodity_id": "com_carrot",
+    "date": "2026-04-06",
+    "qty": 320,
+    "unit": "sack (50lb)",
+    "revenue_cad": 12017.52,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00260",
+    "commodity_id": "com_carrot",
+    "date": "2026-04-02",
+    "qty": 389,
+    "unit": "sack (50lb)",
+    "revenue_cad": 12187.53,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00261",
+    "commodity_id": "com_beet",
+    "date": "2026-06-29",
+    "qty": 453,
+    "unit": "case (25lb)",
+    "revenue_cad": 2800.7,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00262",
+    "commodity_id": "com_beet",
+    "date": "2026-06-25",
+    "qty": 233,
+    "unit": "case (25lb)",
+    "revenue_cad": 3072.56,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00263",
+    "commodity_id": "com_beet",
+    "date": "2026-06-21",
+    "qty": 35,
+    "unit": "case (25lb)",
+    "revenue_cad": 4788.59,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00264",
+    "commodity_id": "com_beet",
+    "date": "2026-06-17",
+    "qty": 176,
+    "unit": "case (25lb)",
+    "revenue_cad": 8753.22,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00265",
+    "commodity_id": "com_beet",
+    "date": "2026-06-13",
+    "qty": 447,
+    "unit": "case (25lb)",
+    "revenue_cad": 4763.52,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00266",
+    "commodity_id": "com_beet",
+    "date": "2026-06-09",
+    "qty": 237,
+    "unit": "case (25lb)",
+    "revenue_cad": 9558.12,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00267",
+    "commodity_id": "com_beet",
+    "date": "2026-06-05",
+    "qty": 295,
+    "unit": "case (25lb)",
+    "revenue_cad": 4088.06,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00268",
+    "commodity_id": "com_beet",
+    "date": "2026-06-01",
+    "qty": 310,
+    "unit": "case (25lb)",
+    "revenue_cad": 9351.96,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00269",
+    "commodity_id": "com_beet",
+    "date": "2026-05-28",
+    "qty": 98,
+    "unit": "case (25lb)",
+    "revenue_cad": 4694.94,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00270",
+    "commodity_id": "com_beet",
+    "date": "2026-05-24",
+    "qty": 331,
+    "unit": "case (25lb)",
+    "revenue_cad": 8242.77,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00271",
+    "commodity_id": "com_beet",
+    "date": "2026-05-20",
+    "qty": 124,
+    "unit": "case (25lb)",
+    "revenue_cad": 4910.08,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00272",
+    "commodity_id": "com_beet",
+    "date": "2026-05-16",
+    "qty": 116,
+    "unit": "case (25lb)",
+    "revenue_cad": 5928.86,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00273",
+    "commodity_id": "com_beet",
+    "date": "2026-05-12",
+    "qty": 251,
+    "unit": "case (25lb)",
+    "revenue_cad": 9186.38,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00274",
+    "commodity_id": "com_beet",
+    "date": "2026-05-08",
+    "qty": 107,
+    "unit": "case (25lb)",
+    "revenue_cad": 1852.33,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00275",
+    "commodity_id": "com_beet",
+    "date": "2026-05-04",
+    "qty": 36,
+    "unit": "case (25lb)",
+    "revenue_cad": 11272.19,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00276",
+    "commodity_id": "com_beet",
+    "date": "2026-04-30",
+    "qty": 33,
+    "unit": "case (25lb)",
+    "revenue_cad": 2644.42,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00277",
+    "commodity_id": "com_beet",
+    "date": "2026-04-26",
+    "qty": 165,
+    "unit": "case (25lb)",
+    "revenue_cad": 2895.65,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00278",
+    "commodity_id": "com_beet",
+    "date": "2026-04-22",
+    "qty": 288,
+    "unit": "case (25lb)",
+    "revenue_cad": 1335.03,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00279",
+    "commodity_id": "com_beet",
+    "date": "2026-04-18",
+    "qty": 285,
+    "unit": "case (25lb)",
+    "revenue_cad": 571.48,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00280",
+    "commodity_id": "com_beet",
+    "date": "2026-04-14",
+    "qty": 220,
+    "unit": "case (25lb)",
+    "revenue_cad": 2694.8,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00281",
+    "commodity_id": "com_beet",
+    "date": "2026-04-10",
+    "qty": 294,
+    "unit": "case (25lb)",
+    "revenue_cad": 5707.55,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00282",
+    "commodity_id": "com_beet",
+    "date": "2026-04-06",
+    "qty": 219,
+    "unit": "case (25lb)",
+    "revenue_cad": 10664.0,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00283",
+    "commodity_id": "com_beet",
+    "date": "2026-04-02",
+    "qty": 178,
+    "unit": "case (25lb)",
+    "revenue_cad": 6287.56,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00284",
+    "commodity_id": "com_radish",
+    "date": "2026-06-29",
+    "qty": 101,
+    "unit": "case (24ct)",
+    "revenue_cad": 6751.82,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00285",
+    "commodity_id": "com_radish",
+    "date": "2026-06-25",
+    "qty": 320,
+    "unit": "case (24ct)",
+    "revenue_cad": 2487.39,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00286",
+    "commodity_id": "com_radish",
+    "date": "2026-06-21",
+    "qty": 254,
+    "unit": "case (24ct)",
+    "revenue_cad": 3056.11,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00287",
+    "commodity_id": "com_radish",
+    "date": "2026-06-17",
+    "qty": 248,
+    "unit": "case (24ct)",
+    "revenue_cad": 1120.67,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00288",
+    "commodity_id": "com_radish",
+    "date": "2026-06-13",
+    "qty": 433,
+    "unit": "case (24ct)",
+    "revenue_cad": 2966.6,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00289",
+    "commodity_id": "com_radish",
+    "date": "2026-06-09",
+    "qty": 470,
+    "unit": "case (24ct)",
+    "revenue_cad": 5433.1,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00290",
+    "commodity_id": "com_radish",
+    "date": "2026-06-05",
+    "qty": 40,
+    "unit": "case (24ct)",
+    "revenue_cad": 7354.74,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00291",
+    "commodity_id": "com_radish",
+    "date": "2026-06-01",
+    "qty": 471,
+    "unit": "case (24ct)",
+    "revenue_cad": 4953.86,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00292",
+    "commodity_id": "com_radish",
+    "date": "2026-05-28",
+    "qty": 425,
+    "unit": "case (24ct)",
+    "revenue_cad": 3399.28,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00293",
+    "commodity_id": "com_radish",
+    "date": "2026-05-24",
+    "qty": 232,
+    "unit": "case (24ct)",
+    "revenue_cad": 2776.94,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00294",
+    "commodity_id": "com_radish",
+    "date": "2026-05-20",
+    "qty": 395,
+    "unit": "case (24ct)",
+    "revenue_cad": 4829.29,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00295",
+    "commodity_id": "com_radish",
+    "date": "2026-05-16",
+    "qty": 113,
+    "unit": "case (24ct)",
+    "revenue_cad": 7726.82,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00296",
+    "commodity_id": "com_radish",
+    "date": "2026-05-12",
+    "qty": 377,
+    "unit": "case (24ct)",
+    "revenue_cad": 803.83,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00297",
+    "commodity_id": "com_radish",
+    "date": "2026-05-08",
+    "qty": 160,
+    "unit": "case (24ct)",
+    "revenue_cad": 9768.94,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00298",
+    "commodity_id": "com_radish",
+    "date": "2026-05-04",
+    "qty": 361,
+    "unit": "case (24ct)",
+    "revenue_cad": 1135.59,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00299",
+    "commodity_id": "com_radish",
+    "date": "2026-04-30",
+    "qty": 131,
+    "unit": "case (24ct)",
+    "revenue_cad": 5398.25,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00300",
+    "commodity_id": "com_radish",
+    "date": "2026-04-26",
+    "qty": 82,
+    "unit": "case (24ct)",
+    "revenue_cad": 3840.87,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00301",
+    "commodity_id": "com_radish",
+    "date": "2026-04-22",
+    "qty": 278,
+    "unit": "case (24ct)",
+    "revenue_cad": 8802.58,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00302",
+    "commodity_id": "com_radish",
+    "date": "2026-04-18",
+    "qty": 250,
+    "unit": "case (24ct)",
+    "revenue_cad": 1996.04,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00303",
+    "commodity_id": "com_radish",
+    "date": "2026-04-14",
+    "qty": 42,
+    "unit": "case (24ct)",
+    "revenue_cad": 4674.61,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00304",
+    "commodity_id": "com_radish",
+    "date": "2026-04-10",
+    "qty": 375,
+    "unit": "case (24ct)",
+    "revenue_cad": 7753.57,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00305",
+    "commodity_id": "com_radish",
+    "date": "2026-04-06",
+    "qty": 195,
+    "unit": "case (24ct)",
+    "revenue_cad": 7938.71,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00306",
+    "commodity_id": "com_radish",
+    "date": "2026-04-02",
+    "qty": 223,
+    "unit": "case (24ct)",
+    "revenue_cad": 709.58,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00307",
+    "commodity_id": "com_honeydew",
+    "date": "2026-06-29",
+    "qty": 89,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 6637.02,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00308",
+    "commodity_id": "com_honeydew",
+    "date": "2026-06-24",
+    "qty": 268,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 8007.08,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00309",
+    "commodity_id": "com_honeydew",
+    "date": "2026-06-19",
+    "qty": 356,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 5154.49,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00310",
+    "commodity_id": "com_honeydew",
+    "date": "2026-06-14",
+    "qty": 91,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 9537.72,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00311",
+    "commodity_id": "com_honeydew",
+    "date": "2026-06-09",
+    "qty": 107,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 13885.98,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00312",
+    "commodity_id": "com_honeydew",
+    "date": "2026-06-04",
+    "qty": 110,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 5383.74,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00313",
+    "commodity_id": "com_honeydew",
+    "date": "2026-05-30",
+    "qty": 220,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 3322.37,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00314",
+    "commodity_id": "com_honeydew",
+    "date": "2026-05-25",
+    "qty": 366,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 5068.04,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00315",
+    "commodity_id": "com_honeydew",
+    "date": "2026-05-20",
+    "qty": 111,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 4654.12,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00316",
+    "commodity_id": "com_honeydew",
+    "date": "2026-05-15",
+    "qty": 292,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 4406.27,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00317",
+    "commodity_id": "com_honeydew",
+    "date": "2026-05-10",
+    "qty": 448,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 12585.8,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00318",
+    "commodity_id": "com_honeydew",
+    "date": "2026-05-05",
+    "qty": 359,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 13672.23,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00319",
+    "commodity_id": "com_honeydew",
+    "date": "2026-04-30",
+    "qty": 219,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 12293.43,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00320",
+    "commodity_id": "com_honeydew",
+    "date": "2026-04-25",
+    "qty": 326,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 685.09,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00321",
+    "commodity_id": "com_honeydew",
+    "date": "2026-04-20",
+    "qty": 412,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 4588.11,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00322",
+    "commodity_id": "com_honeydew",
+    "date": "2026-04-15",
+    "qty": 142,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 3835.64,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00323",
+    "commodity_id": "com_honeydew",
+    "date": "2026-04-10",
+    "qty": 34,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 895.32,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00324",
+    "commodity_id": "com_honeydew",
+    "date": "2026-04-05",
+    "qty": 368,
+    "unit": "case (5-6ct)",
+    "revenue_cad": 11309.68,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00325",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-06-29",
+    "qty": 105,
+    "unit": "case (9ct)",
+    "revenue_cad": 11132.18,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00326",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-06-24",
+    "qty": 282,
+    "unit": "case (9ct)",
+    "revenue_cad": 2444.82,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00327",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-06-19",
+    "qty": 307,
+    "unit": "case (9ct)",
+    "revenue_cad": 9752.79,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00328",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-06-14",
+    "qty": 297,
+    "unit": "case (9ct)",
+    "revenue_cad": 7407.76,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00329",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-06-09",
+    "qty": 138,
+    "unit": "case (9ct)",
+    "revenue_cad": 3632.87,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00330",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-06-04",
+    "qty": 108,
+    "unit": "case (9ct)",
+    "revenue_cad": 810.36,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00331",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-05-30",
+    "qty": 26,
+    "unit": "case (9ct)",
+    "revenue_cad": 6313.73,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00332",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-05-25",
+    "qty": 53,
+    "unit": "case (9ct)",
+    "revenue_cad": 11603.56,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00333",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-05-20",
+    "qty": 339,
+    "unit": "case (9ct)",
+    "revenue_cad": 5777.12,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00334",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-05-15",
+    "qty": 230,
+    "unit": "case (9ct)",
+    "revenue_cad": 5619.71,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00335",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-05-10",
+    "qty": 72,
+    "unit": "case (9ct)",
+    "revenue_cad": 11846.84,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00336",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-05-05",
+    "qty": 107,
+    "unit": "case (9ct)",
+    "revenue_cad": 4957.11,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00337",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-04-30",
+    "qty": 186,
+    "unit": "case (9ct)",
+    "revenue_cad": 10925.23,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00338",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-04-25",
+    "qty": 414,
+    "unit": "case (9ct)",
+    "revenue_cad": 10624.06,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00339",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-04-20",
+    "qty": 345,
+    "unit": "case (9ct)",
+    "revenue_cad": 13507.14,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00340",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-04-15",
+    "qty": 455,
+    "unit": "case (9ct)",
+    "revenue_cad": 11015.31,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00341",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-04-10",
+    "qty": 29,
+    "unit": "case (9ct)",
+    "revenue_cad": 10989.41,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00342",
+    "commodity_id": "com_cantaloupe",
+    "date": "2026-04-05",
+    "qty": 215,
+    "unit": "case (9ct)",
+    "revenue_cad": 8852.54,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00343",
+    "commodity_id": "com_watermelon",
+    "date": "2026-06-29",
+    "qty": 320,
+    "unit": "bin (36ct)",
+    "revenue_cad": 107498.2,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00344",
+    "commodity_id": "com_watermelon",
+    "date": "2026-06-24",
+    "qty": 30,
+    "unit": "bin (36ct)",
+    "revenue_cad": 90732.88,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00345",
+    "commodity_id": "com_watermelon",
+    "date": "2026-06-19",
+    "qty": 178,
+    "unit": "bin (36ct)",
+    "revenue_cad": 38033.4,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00346",
+    "commodity_id": "com_watermelon",
+    "date": "2026-06-14",
+    "qty": 337,
+    "unit": "bin (36ct)",
+    "revenue_cad": 14048.76,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00347",
+    "commodity_id": "com_watermelon",
+    "date": "2026-06-09",
+    "qty": 275,
+    "unit": "bin (36ct)",
+    "revenue_cad": 41314.56,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00348",
+    "commodity_id": "com_watermelon",
+    "date": "2026-06-04",
+    "qty": 124,
+    "unit": "bin (36ct)",
+    "revenue_cad": 81080.56,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00349",
+    "commodity_id": "com_watermelon",
+    "date": "2026-05-30",
+    "qty": 326,
+    "unit": "bin (36ct)",
+    "revenue_cad": 66643.3,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00350",
+    "commodity_id": "com_watermelon",
+    "date": "2026-05-25",
+    "qty": 88,
+    "unit": "bin (36ct)",
+    "revenue_cad": 40122.67,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00351",
+    "commodity_id": "com_watermelon",
+    "date": "2026-05-20",
+    "qty": 286,
+    "unit": "bin (36ct)",
+    "revenue_cad": 119986.97,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00352",
+    "commodity_id": "com_watermelon",
+    "date": "2026-05-15",
+    "qty": 436,
+    "unit": "bin (36ct)",
+    "revenue_cad": 45157.46,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00353",
+    "commodity_id": "com_watermelon",
+    "date": "2026-05-10",
+    "qty": 453,
+    "unit": "bin (36ct)",
+    "revenue_cad": 98114.72,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00354",
+    "commodity_id": "com_watermelon",
+    "date": "2026-05-05",
+    "qty": 125,
+    "unit": "bin (36ct)",
+    "revenue_cad": 69216.31,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00355",
+    "commodity_id": "com_watermelon",
+    "date": "2026-04-30",
+    "qty": 147,
+    "unit": "bin (36ct)",
+    "revenue_cad": 114846.92,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00356",
+    "commodity_id": "com_watermelon",
+    "date": "2026-04-25",
+    "qty": 133,
+    "unit": "bin (36ct)",
+    "revenue_cad": 91626.44,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00357",
+    "commodity_id": "com_watermelon",
+    "date": "2026-04-20",
+    "qty": 184,
+    "unit": "bin (36ct)",
+    "revenue_cad": 28727.31,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00358",
+    "commodity_id": "com_watermelon",
+    "date": "2026-04-15",
+    "qty": 53,
+    "unit": "bin (36ct)",
+    "revenue_cad": 119417.22,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00359",
+    "commodity_id": "com_watermelon",
+    "date": "2026-04-10",
+    "qty": 46,
+    "unit": "bin (36ct)",
+    "revenue_cad": 97379.75,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00360",
+    "commodity_id": "com_watermelon",
+    "date": "2026-04-05",
+    "qty": 84,
+    "unit": "bin (36ct)",
+    "revenue_cad": 15847.79,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00361",
+    "commodity_id": "com_cucumber",
+    "date": "2026-06-29",
+    "qty": 140,
+    "unit": "case (24ct)",
+    "revenue_cad": 6871.74,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00362",
+    "commodity_id": "com_cucumber",
+    "date": "2026-06-26",
+    "qty": 259,
+    "unit": "case (24ct)",
+    "revenue_cad": 4493.41,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00363",
+    "commodity_id": "com_cucumber",
+    "date": "2026-06-23",
+    "qty": 145,
+    "unit": "case (24ct)",
+    "revenue_cad": 5965.38,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00364",
+    "commodity_id": "com_cucumber",
+    "date": "2026-06-20",
+    "qty": 175,
+    "unit": "case (24ct)",
+    "revenue_cad": 4543.47,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00365",
+    "commodity_id": "com_cucumber",
+    "date": "2026-06-17",
+    "qty": 123,
+    "unit": "case (24ct)",
+    "revenue_cad": 4601.99,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00366",
+    "commodity_id": "com_cucumber",
+    "date": "2026-06-14",
+    "qty": 60,
+    "unit": "case (24ct)",
+    "revenue_cad": 5383.63,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00367",
+    "commodity_id": "com_cucumber",
+    "date": "2026-06-11",
+    "qty": 261,
+    "unit": "case (24ct)",
+    "revenue_cad": 6498.58,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00368",
+    "commodity_id": "com_cucumber",
+    "date": "2026-06-08",
+    "qty": 396,
+    "unit": "case (24ct)",
+    "revenue_cad": 6840.01,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00369",
+    "commodity_id": "com_cucumber",
+    "date": "2026-06-05",
+    "qty": 30,
+    "unit": "case (24ct)",
+    "revenue_cad": 10782.1,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00370",
+    "commodity_id": "com_cucumber",
+    "date": "2026-06-02",
+    "qty": 408,
+    "unit": "case (24ct)",
+    "revenue_cad": 4752.92,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00371",
+    "commodity_id": "com_cucumber",
+    "date": "2026-05-30",
+    "qty": 303,
+    "unit": "case (24ct)",
+    "revenue_cad": 9865.21,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00372",
+    "commodity_id": "com_cucumber",
+    "date": "2026-05-27",
+    "qty": 257,
+    "unit": "case (24ct)",
+    "revenue_cad": 4698.29,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00373",
+    "commodity_id": "com_cucumber",
+    "date": "2026-05-24",
+    "qty": 307,
+    "unit": "case (24ct)",
+    "revenue_cad": 8858.73,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00374",
+    "commodity_id": "com_cucumber",
+    "date": "2026-05-21",
+    "qty": 89,
+    "unit": "case (24ct)",
+    "revenue_cad": 10337.44,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00375",
+    "commodity_id": "com_cucumber",
+    "date": "2026-05-18",
+    "qty": 117,
+    "unit": "case (24ct)",
+    "revenue_cad": 533.95,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00376",
+    "commodity_id": "com_cucumber",
+    "date": "2026-05-15",
+    "qty": 393,
+    "unit": "case (24ct)",
+    "revenue_cad": 10267.04,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00377",
+    "commodity_id": "com_cucumber",
+    "date": "2026-05-12",
+    "qty": 232,
+    "unit": "case (24ct)",
+    "revenue_cad": 6557.37,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00378",
+    "commodity_id": "com_cucumber",
+    "date": "2026-05-09",
+    "qty": 216,
+    "unit": "case (24ct)",
+    "revenue_cad": 6991.1,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00379",
+    "commodity_id": "com_cucumber",
+    "date": "2026-05-06",
+    "qty": 56,
+    "unit": "case (24ct)",
+    "revenue_cad": 6656.46,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00380",
+    "commodity_id": "com_cucumber",
+    "date": "2026-05-03",
+    "qty": 217,
+    "unit": "case (24ct)",
+    "revenue_cad": 7753.73,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00381",
+    "commodity_id": "com_cucumber",
+    "date": "2026-04-30",
+    "qty": 150,
+    "unit": "case (24ct)",
+    "revenue_cad": 12097.9,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00382",
+    "commodity_id": "com_cucumber",
+    "date": "2026-04-27",
+    "qty": 198,
+    "unit": "case (24ct)",
+    "revenue_cad": 7868.06,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00383",
+    "commodity_id": "com_cucumber",
+    "date": "2026-04-24",
+    "qty": 372,
+    "unit": "case (24ct)",
+    "revenue_cad": 5830.34,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00384",
+    "commodity_id": "com_cucumber",
+    "date": "2026-04-21",
+    "qty": 217,
+    "unit": "case (24ct)",
+    "revenue_cad": 6694.34,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00385",
+    "commodity_id": "com_cucumber",
+    "date": "2026-04-18",
+    "qty": 264,
+    "unit": "case (24ct)",
+    "revenue_cad": 1082.92,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00386",
+    "commodity_id": "com_cucumber",
+    "date": "2026-04-15",
+    "qty": 343,
+    "unit": "case (24ct)",
+    "revenue_cad": 10637.65,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00387",
+    "commodity_id": "com_cucumber",
+    "date": "2026-04-12",
+    "qty": 360,
+    "unit": "case (24ct)",
+    "revenue_cad": 8754.68,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00388",
+    "commodity_id": "com_cucumber",
+    "date": "2026-04-09",
+    "qty": 253,
+    "unit": "case (24ct)",
+    "revenue_cad": 9203.87,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00389",
+    "commodity_id": "com_cucumber",
+    "date": "2026-04-06",
+    "qty": 328,
+    "unit": "case (24ct)",
+    "revenue_cad": 9301.39,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00390",
+    "commodity_id": "com_cucumber",
+    "date": "2026-04-03",
+    "qty": 26,
+    "unit": "case (24ct)",
+    "revenue_cad": 2246.79,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00391",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-06-29",
+    "qty": 216,
+    "unit": "case (25lb)",
+    "revenue_cad": 6831.92,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00392",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-06-24",
+    "qty": 285,
+    "unit": "case (25lb)",
+    "revenue_cad": 3672.1,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00393",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-06-19",
+    "qty": 444,
+    "unit": "case (25lb)",
+    "revenue_cad": 6644.3,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00394",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-06-14",
+    "qty": 276,
+    "unit": "case (25lb)",
+    "revenue_cad": 8862.47,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00395",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-06-09",
+    "qty": 320,
+    "unit": "case (25lb)",
+    "revenue_cad": 5452.24,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00396",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-06-04",
+    "qty": 465,
+    "unit": "case (25lb)",
+    "revenue_cad": 1758.62,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00397",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-05-30",
+    "qty": 417,
+    "unit": "case (25lb)",
+    "revenue_cad": 12183.6,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00398",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-05-25",
+    "qty": 157,
+    "unit": "case (25lb)",
+    "revenue_cad": 11145.83,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00399",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-05-20",
+    "qty": 223,
+    "unit": "case (25lb)",
+    "revenue_cad": 10649.72,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00400",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-05-15",
+    "qty": 437,
+    "unit": "case (25lb)",
+    "revenue_cad": 7156.97,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00401",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-05-10",
+    "qty": 416,
+    "unit": "case (25lb)",
+    "revenue_cad": 10869.05,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00402",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-05-05",
+    "qty": 355,
+    "unit": "case (25lb)",
+    "revenue_cad": 5143.31,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00403",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-04-30",
+    "qty": 110,
+    "unit": "case (25lb)",
+    "revenue_cad": 5806.38,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00404",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-04-25",
+    "qty": 121,
+    "unit": "case (25lb)",
+    "revenue_cad": 7395.32,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00405",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-04-20",
+    "qty": 250,
+    "unit": "case (25lb)",
+    "revenue_cad": 9698.73,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00406",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-04-15",
+    "qty": 122,
+    "unit": "case (25lb)",
+    "revenue_cad": 1544.97,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00407",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-04-10",
+    "qty": 152,
+    "unit": "case (25lb)",
+    "revenue_cad": 13445.38,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00408",
+    "commodity_id": "com_tomato_rom",
+    "date": "2026-04-05",
+    "qty": 339,
+    "unit": "case (25lb)",
+    "revenue_cad": 2370.76,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00409",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-06-29",
+    "qty": 170,
+    "unit": "flat (12pt)",
+    "revenue_cad": 1956.48,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00410",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-06-26",
+    "qty": 52,
+    "unit": "flat (12pt)",
+    "revenue_cad": 5614.6,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00411",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-06-23",
+    "qty": 264,
+    "unit": "flat (12pt)",
+    "revenue_cad": 8836.83,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00412",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-06-20",
+    "qty": 24,
+    "unit": "flat (12pt)",
+    "revenue_cad": 1546.81,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00413",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-06-17",
+    "qty": 360,
+    "unit": "flat (12pt)",
+    "revenue_cad": 10726.09,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00414",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-06-14",
+    "qty": 69,
+    "unit": "flat (12pt)",
+    "revenue_cad": 4095.38,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00415",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-06-11",
+    "qty": 212,
+    "unit": "flat (12pt)",
+    "revenue_cad": 10489.6,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00416",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-06-08",
+    "qty": 268,
+    "unit": "flat (12pt)",
+    "revenue_cad": 8782.22,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00417",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-06-05",
+    "qty": 239,
+    "unit": "flat (12pt)",
+    "revenue_cad": 5953.94,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00418",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-06-02",
+    "qty": 181,
+    "unit": "flat (12pt)",
+    "revenue_cad": 13208.93,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00419",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-05-30",
+    "qty": 360,
+    "unit": "flat (12pt)",
+    "revenue_cad": 6957.4,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00420",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-05-27",
+    "qty": 202,
+    "unit": "flat (12pt)",
+    "revenue_cad": 14358.69,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00421",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-05-24",
+    "qty": 21,
+    "unit": "flat (12pt)",
+    "revenue_cad": 8667.41,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00422",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-05-21",
+    "qty": 391,
+    "unit": "flat (12pt)",
+    "revenue_cad": 15364.2,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00423",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-05-18",
+    "qty": 33,
+    "unit": "flat (12pt)",
+    "revenue_cad": 9642.81,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00424",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-05-15",
+    "qty": 163,
+    "unit": "flat (12pt)",
+    "revenue_cad": 12657.09,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00425",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-05-12",
+    "qty": 208,
+    "unit": "flat (12pt)",
+    "revenue_cad": 8187.44,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00426",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-05-09",
+    "qty": 465,
+    "unit": "flat (12pt)",
+    "revenue_cad": 8402.05,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00427",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-05-06",
+    "qty": 116,
+    "unit": "flat (12pt)",
+    "revenue_cad": 735.21,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00428",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-05-03",
+    "qty": 28,
+    "unit": "flat (12pt)",
+    "revenue_cad": 10643.82,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00429",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-04-30",
+    "qty": 433,
+    "unit": "flat (12pt)",
+    "revenue_cad": 12163.5,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00430",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-04-27",
+    "qty": 139,
+    "unit": "flat (12pt)",
+    "revenue_cad": 10477.33,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00431",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-04-24",
+    "qty": 333,
+    "unit": "flat (12pt)",
+    "revenue_cad": 12408.91,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00432",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-04-21",
+    "qty": 263,
+    "unit": "flat (12pt)",
+    "revenue_cad": 12199.1,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00433",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-04-18",
+    "qty": 395,
+    "unit": "flat (12pt)",
+    "revenue_cad": 6620.69,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00434",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-04-15",
+    "qty": 384,
+    "unit": "flat (12pt)",
+    "revenue_cad": 3185.63,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00435",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-04-12",
+    "qty": 421,
+    "unit": "flat (12pt)",
+    "revenue_cad": 15232.31,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00436",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-04-09",
+    "qty": 85,
+    "unit": "flat (12pt)",
+    "revenue_cad": 9255.54,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00437",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-04-06",
+    "qty": 446,
+    "unit": "flat (12pt)",
+    "revenue_cad": 12767.66,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00438",
+    "commodity_id": "com_tomato_chy",
+    "date": "2026-04-03",
+    "qty": 106,
+    "unit": "flat (12pt)",
+    "revenue_cad": 15057.41,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00439",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-06-29",
+    "qty": 359,
+    "unit": "case (25lb)",
+    "revenue_cad": 10302.8,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00440",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-06-25",
+    "qty": 107,
+    "unit": "case (25lb)",
+    "revenue_cad": 16233.04,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00441",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-06-21",
+    "qty": 65,
+    "unit": "case (25lb)",
+    "revenue_cad": 2683.37,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00442",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-06-17",
+    "qty": 34,
+    "unit": "case (25lb)",
+    "revenue_cad": 4076.69,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00443",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-06-13",
+    "qty": 216,
+    "unit": "case (25lb)",
+    "revenue_cad": 14462.31,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00444",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-06-09",
+    "qty": 151,
+    "unit": "case (25lb)",
+    "revenue_cad": 13166.02,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00445",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-06-05",
+    "qty": 83,
+    "unit": "case (25lb)",
+    "revenue_cad": 12246.54,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00446",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-06-01",
+    "qty": 344,
+    "unit": "case (25lb)",
+    "revenue_cad": 14345.67,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00447",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-05-28",
+    "qty": 190,
+    "unit": "case (25lb)",
+    "revenue_cad": 16160.2,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00448",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-05-24",
+    "qty": 412,
+    "unit": "case (25lb)",
+    "revenue_cad": 10949.6,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00449",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-05-20",
+    "qty": 213,
+    "unit": "case (25lb)",
+    "revenue_cad": 14927.46,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00450",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-05-16",
+    "qty": 215,
+    "unit": "case (25lb)",
+    "revenue_cad": 13386.78,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00451",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-05-12",
+    "qty": 458,
+    "unit": "case (25lb)",
+    "revenue_cad": 9492.4,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00452",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-05-08",
+    "qty": 152,
+    "unit": "case (25lb)",
+    "revenue_cad": 2779.4,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00453",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-05-04",
+    "qty": 65,
+    "unit": "case (25lb)",
+    "revenue_cad": 7479.55,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00454",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-04-30",
+    "qty": 401,
+    "unit": "case (25lb)",
+    "revenue_cad": 2946.41,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00455",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-04-26",
+    "qty": 456,
+    "unit": "case (25lb)",
+    "revenue_cad": 7227.99,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00456",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-04-22",
+    "qty": 397,
+    "unit": "case (25lb)",
+    "revenue_cad": 706.62,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00457",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-04-18",
+    "qty": 294,
+    "unit": "case (25lb)",
+    "revenue_cad": 4604.35,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00458",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-04-14",
+    "qty": 183,
+    "unit": "case (25lb)",
+    "revenue_cad": 14795.4,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00459",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-04-10",
+    "qty": 427,
+    "unit": "case (25lb)",
+    "revenue_cad": 3099.44,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00460",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-04-06",
+    "qty": 322,
+    "unit": "case (25lb)",
+    "revenue_cad": 4495.32,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00461",
+    "commodity_id": "com_pepper_bel",
+    "date": "2026-04-02",
+    "qty": 295,
+    "unit": "case (25lb)",
+    "revenue_cad": 16623.26,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00462",
+    "commodity_id": "com_cilantro",
+    "date": "2026-06-29",
+    "qty": 448,
+    "unit": "case (30ct)",
+    "revenue_cad": 2910.5,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00463",
+    "commodity_id": "com_cilantro",
+    "date": "2026-06-25",
+    "qty": 95,
+    "unit": "case (30ct)",
+    "revenue_cad": 6891.61,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00464",
+    "commodity_id": "com_cilantro",
+    "date": "2026-06-21",
+    "qty": 360,
+    "unit": "case (30ct)",
+    "revenue_cad": 10626.24,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00465",
+    "commodity_id": "com_cilantro",
+    "date": "2026-06-17",
+    "qty": 37,
+    "unit": "case (30ct)",
+    "revenue_cad": 6924.44,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00466",
+    "commodity_id": "com_cilantro",
+    "date": "2026-06-13",
+    "qty": 372,
+    "unit": "case (30ct)",
+    "revenue_cad": 1745.53,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00467",
+    "commodity_id": "com_cilantro",
+    "date": "2026-06-09",
+    "qty": 313,
+    "unit": "case (30ct)",
+    "revenue_cad": 5976.92,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00468",
+    "commodity_id": "com_cilantro",
+    "date": "2026-06-05",
+    "qty": 273,
+    "unit": "case (30ct)",
+    "revenue_cad": 3881.7,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00469",
+    "commodity_id": "com_cilantro",
+    "date": "2026-06-01",
+    "qty": 50,
+    "unit": "case (30ct)",
+    "revenue_cad": 9243.83,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00470",
+    "commodity_id": "com_cilantro",
+    "date": "2026-05-28",
+    "qty": 127,
+    "unit": "case (30ct)",
+    "revenue_cad": 10486.02,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00471",
+    "commodity_id": "com_cilantro",
+    "date": "2026-05-24",
+    "qty": 378,
+    "unit": "case (30ct)",
+    "revenue_cad": 7934.47,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00472",
+    "commodity_id": "com_cilantro",
+    "date": "2026-05-20",
+    "qty": 458,
+    "unit": "case (30ct)",
+    "revenue_cad": 6206.71,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00473",
+    "commodity_id": "com_cilantro",
+    "date": "2026-05-16",
+    "qty": 437,
+    "unit": "case (30ct)",
+    "revenue_cad": 8534.33,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00474",
+    "commodity_id": "com_cilantro",
+    "date": "2026-05-12",
+    "qty": 31,
+    "unit": "case (30ct)",
+    "revenue_cad": 6469.59,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00475",
+    "commodity_id": "com_cilantro",
+    "date": "2026-05-08",
+    "qty": 367,
+    "unit": "case (30ct)",
+    "revenue_cad": 6355.18,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00476",
+    "commodity_id": "com_cilantro",
+    "date": "2026-05-04",
+    "qty": 220,
+    "unit": "case (30ct)",
+    "revenue_cad": 1241.82,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00477",
+    "commodity_id": "com_cilantro",
+    "date": "2026-04-30",
+    "qty": 164,
+    "unit": "case (30ct)",
+    "revenue_cad": 9006.62,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00478",
+    "commodity_id": "com_cilantro",
+    "date": "2026-04-26",
+    "qty": 458,
+    "unit": "case (30ct)",
+    "revenue_cad": 6471.59,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00479",
+    "commodity_id": "com_cilantro",
+    "date": "2026-04-22",
+    "qty": 185,
+    "unit": "case (30ct)",
+    "revenue_cad": 9461.1,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00480",
+    "commodity_id": "com_cilantro",
+    "date": "2026-04-18",
+    "qty": 455,
+    "unit": "case (30ct)",
+    "revenue_cad": 8107.47,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00481",
+    "commodity_id": "com_cilantro",
+    "date": "2026-04-14",
+    "qty": 103,
+    "unit": "case (30ct)",
+    "revenue_cad": 6431.99,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00482",
+    "commodity_id": "com_cilantro",
+    "date": "2026-04-10",
+    "qty": 267,
+    "unit": "case (30ct)",
+    "revenue_cad": 4028.53,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00483",
+    "commodity_id": "com_cilantro",
+    "date": "2026-04-06",
+    "qty": 131,
+    "unit": "case (30ct)",
+    "revenue_cad": 9985.29,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00484",
+    "commodity_id": "com_cilantro",
+    "date": "2026-04-02",
+    "qty": 353,
+    "unit": "case (30ct)",
+    "revenue_cad": 514.32,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00485",
+    "commodity_id": "com_parsley",
+    "date": "2026-06-29",
+    "qty": 367,
+    "unit": "case (30ct)",
+    "revenue_cad": 10801.22,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00486",
+    "commodity_id": "com_parsley",
+    "date": "2026-06-26",
+    "qty": 212,
+    "unit": "case (30ct)",
+    "revenue_cad": 5742.31,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00487",
+    "commodity_id": "com_parsley",
+    "date": "2026-06-23",
+    "qty": 48,
+    "unit": "case (30ct)",
+    "revenue_cad": 1558.64,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00488",
+    "commodity_id": "com_parsley",
+    "date": "2026-06-20",
+    "qty": 111,
+    "unit": "case (30ct)",
+    "revenue_cad": 987.04,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00489",
+    "commodity_id": "com_parsley",
+    "date": "2026-06-17",
+    "qty": 352,
+    "unit": "case (30ct)",
+    "revenue_cad": 4577.69,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00490",
+    "commodity_id": "com_parsley",
+    "date": "2026-06-14",
+    "qty": 341,
+    "unit": "case (30ct)",
+    "revenue_cad": 8876.58,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00491",
+    "commodity_id": "com_parsley",
+    "date": "2026-06-11",
+    "qty": 80,
+    "unit": "case (30ct)",
+    "revenue_cad": 3258.12,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00492",
+    "commodity_id": "com_parsley",
+    "date": "2026-06-08",
+    "qty": 372,
+    "unit": "case (30ct)",
+    "revenue_cad": 8266.09,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00493",
+    "commodity_id": "com_parsley",
+    "date": "2026-06-05",
+    "qty": 401,
+    "unit": "case (30ct)",
+    "revenue_cad": 5212.08,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00494",
+    "commodity_id": "com_parsley",
+    "date": "2026-06-02",
+    "qty": 357,
+    "unit": "case (30ct)",
+    "revenue_cad": 1598.62,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00495",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-30",
+    "qty": 215,
+    "unit": "case (30ct)",
+    "revenue_cad": 3824.57,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00496",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-27",
+    "qty": 208,
+    "unit": "case (30ct)",
+    "revenue_cad": 536.75,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00497",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-24",
+    "qty": 82,
+    "unit": "case (30ct)",
+    "revenue_cad": 6465.61,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00498",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-21",
+    "qty": 135,
+    "unit": "case (30ct)",
+    "revenue_cad": 734.31,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00499",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-18",
+    "qty": 265,
+    "unit": "case (30ct)",
+    "revenue_cad": 3871.23,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00500",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-15",
+    "qty": 426,
+    "unit": "case (30ct)",
+    "revenue_cad": 7028.55,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00501",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-12",
+    "qty": 350,
+    "unit": "case (30ct)",
+    "revenue_cad": 8701.79,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00502",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-09",
+    "qty": 84,
+    "unit": "case (30ct)",
+    "revenue_cad": 1571.14,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00503",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-06",
+    "qty": 461,
+    "unit": "case (30ct)",
+    "revenue_cad": 10014.51,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00504",
+    "commodity_id": "com_parsley",
+    "date": "2026-05-03",
+    "qty": 436,
+    "unit": "case (30ct)",
+    "revenue_cad": 7935.65,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00505",
+    "commodity_id": "com_parsley",
+    "date": "2026-04-30",
+    "qty": 438,
+    "unit": "case (30ct)",
+    "revenue_cad": 7238.72,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00506",
+    "commodity_id": "com_parsley",
+    "date": "2026-04-27",
+    "qty": 270,
+    "unit": "case (30ct)",
+    "revenue_cad": 1214.97,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00507",
+    "commodity_id": "com_parsley",
+    "date": "2026-04-24",
+    "qty": 295,
+    "unit": "case (30ct)",
+    "revenue_cad": 9543.93,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00508",
+    "commodity_id": "com_parsley",
+    "date": "2026-04-21",
+    "qty": 83,
+    "unit": "case (30ct)",
+    "revenue_cad": 9913.06,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00509",
+    "commodity_id": "com_parsley",
+    "date": "2026-04-18",
+    "qty": 479,
+    "unit": "case (30ct)",
+    "revenue_cad": 1740.65,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00510",
+    "commodity_id": "com_parsley",
+    "date": "2026-04-15",
+    "qty": 375,
+    "unit": "case (30ct)",
+    "revenue_cad": 2343.63,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00511",
+    "commodity_id": "com_parsley",
+    "date": "2026-04-12",
+    "qty": 429,
+    "unit": "case (30ct)",
+    "revenue_cad": 3867.2,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00512",
+    "commodity_id": "com_parsley",
+    "date": "2026-04-09",
+    "qty": 314,
+    "unit": "case (30ct)",
+    "revenue_cad": 3000.01,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00513",
+    "commodity_id": "com_parsley",
+    "date": "2026-04-06",
+    "qty": 307,
+    "unit": "case (30ct)",
+    "revenue_cad": 3766.6,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00514",
+    "commodity_id": "com_parsley",
+    "date": "2026-04-03",
+    "qty": 63,
+    "unit": "case (30ct)",
+    "revenue_cad": 1934.25,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00515",
+    "commodity_id": "com_mango",
+    "date": "2026-06-29",
+    "qty": 107,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 4917.36,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00516",
+    "commodity_id": "com_mango",
+    "date": "2026-06-24",
+    "qty": 20,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 2677.58,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00517",
+    "commodity_id": "com_mango",
+    "date": "2026-06-19",
+    "qty": 420,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 3332.72,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00518",
+    "commodity_id": "com_mango",
+    "date": "2026-06-14",
+    "qty": 91,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 5969.4,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00519",
+    "commodity_id": "com_mango",
+    "date": "2026-06-09",
+    "qty": 287,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 3879.78,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00520",
+    "commodity_id": "com_mango",
+    "date": "2026-06-04",
+    "qty": 127,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 6485.32,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00521",
+    "commodity_id": "com_mango",
+    "date": "2026-05-30",
+    "qty": 141,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 675.59,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00522",
+    "commodity_id": "com_mango",
+    "date": "2026-05-25",
+    "qty": 458,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 7976.24,
+    "customer": "Sobeys Ontario",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00523",
+    "commodity_id": "com_mango",
+    "date": "2026-05-20",
+    "qty": 328,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 5401.92,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00524",
+    "commodity_id": "com_mango",
+    "date": "2026-05-15",
+    "qty": 162,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 1689.4,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00525",
+    "commodity_id": "com_mango",
+    "date": "2026-05-10",
+    "qty": 58,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 5429.44,
+    "customer": "Costco West",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00526",
+    "commodity_id": "com_mango",
+    "date": "2026-05-05",
+    "qty": 352,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 1915.82,
+    "customer": "Loblaw FreshCo",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00527",
+    "commodity_id": "com_mango",
+    "date": "2026-04-30",
+    "qty": 150,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 6843.54,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00528",
+    "commodity_id": "com_mango",
+    "date": "2026-04-25",
+    "qty": 93,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 5244.84,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00529",
+    "commodity_id": "com_mango",
+    "date": "2026-04-20",
+    "qty": 395,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 3282.4,
+    "customer": "Sysco Canada",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00530",
+    "commodity_id": "com_mango",
+    "date": "2026-04-15",
+    "qty": 350,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 2338.58,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00531",
+    "commodity_id": "com_mango",
+    "date": "2026-04-10",
+    "qty": 356,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 7100.54,
+    "customer": "GFS Foodservice",
+    "source_id": "src_d365"
+  },
+  {
+    "id": "so_00532",
+    "commodity_id": "com_mango",
+    "date": "2026-04-05",
+    "qty": 103,
+    "unit": "case (10-12ct)",
+    "revenue_cad": 4734.66,
+    "customer": "Metro QC",
+    "source_id": "src_d365"
+  }
+]

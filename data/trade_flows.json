@@ -1,0 +1,1442 @@
+[
+  {
+    "id": "trd_0001",
+    "commodity_id": "com_romaine",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 180246,
+    "value_cad": 424481,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0002",
+    "commodity_id": "com_romaine",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 217525,
+    "value_cad": 610940,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0003",
+    "commodity_id": "com_romaine",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 151048,
+    "value_cad": 274927,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0004",
+    "commodity_id": "com_romaine",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 139691,
+    "value_cad": 263217,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0005",
+    "commodity_id": "com_romaine",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 90463,
+    "value_cad": 100646,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0006",
+    "commodity_id": "com_romaine",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 68782,
+    "value_cad": 163152,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0007",
+    "commodity_id": "com_iceberg",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 226827,
+    "value_cad": 201465,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0008",
+    "commodity_id": "com_iceberg",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 197632,
+    "value_cad": 542457,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0009",
+    "commodity_id": "com_iceberg",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 148420,
+    "value_cad": 229888,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0010",
+    "commodity_id": "com_iceberg",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 59880,
+    "value_cad": 90209,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0011",
+    "commodity_id": "com_iceberg",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 32163,
+    "value_cad": 426884,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0012",
+    "commodity_id": "com_iceberg",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 92727,
+    "value_cad": 264770,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0013",
+    "commodity_id": "com_spinach",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 131946,
+    "value_cad": 308592,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0014",
+    "commodity_id": "com_spinach",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 105633,
+    "value_cad": 520159,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0015",
+    "commodity_id": "com_spinach",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 29355,
+    "value_cad": 154493,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0016",
+    "commodity_id": "com_spinach",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 212095,
+    "value_cad": 100004,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0017",
+    "commodity_id": "com_spinach",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 158865,
+    "value_cad": 229431,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0018",
+    "commodity_id": "com_spinach",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 59430,
+    "value_cad": 75477,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0019",
+    "commodity_id": "com_kale",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 145155,
+    "value_cad": 584915,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0020",
+    "commodity_id": "com_kale",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 48425,
+    "value_cad": 119301,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0021",
+    "commodity_id": "com_kale",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 79682,
+    "value_cad": 511428,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0022",
+    "commodity_id": "com_kale",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 173374,
+    "value_cad": 386806,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0023",
+    "commodity_id": "com_kale",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 127855,
+    "value_cad": 253405,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0024",
+    "commodity_id": "com_kale",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 213844,
+    "value_cad": 386505,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0025",
+    "commodity_id": "com_springmix",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 78309,
+    "value_cad": 160482,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0026",
+    "commodity_id": "com_springmix",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 103493,
+    "value_cad": 283846,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0027",
+    "commodity_id": "com_springmix",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 43706,
+    "value_cad": 293636,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0028",
+    "commodity_id": "com_springmix",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 211396,
+    "value_cad": 477637,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0029",
+    "commodity_id": "com_springmix",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 70417,
+    "value_cad": 438774,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0030",
+    "commodity_id": "com_springmix",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 75845,
+    "value_cad": 122101,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0031",
+    "commodity_id": "com_broccoli",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 141467,
+    "value_cad": 552938,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0032",
+    "commodity_id": "com_broccoli",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 32244,
+    "value_cad": 502037,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0033",
+    "commodity_id": "com_broccoli",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 55995,
+    "value_cad": 271665,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0034",
+    "commodity_id": "com_broccoli",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 177759,
+    "value_cad": 522092,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0035",
+    "commodity_id": "com_broccoli",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 64677,
+    "value_cad": 451145,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0036",
+    "commodity_id": "com_broccoli",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 115906,
+    "value_cad": 188030,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0037",
+    "commodity_id": "com_cauliflower",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 137993,
+    "value_cad": 248586,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0038",
+    "commodity_id": "com_cauliflower",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 183680,
+    "value_cad": 421009,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0039",
+    "commodity_id": "com_cauliflower",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 88698,
+    "value_cad": 257033,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0040",
+    "commodity_id": "com_cauliflower",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 106051,
+    "value_cad": 178391,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0041",
+    "commodity_id": "com_cauliflower",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 26413,
+    "value_cad": 107549,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0042",
+    "commodity_id": "com_cauliflower",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 91558,
+    "value_cad": 188132,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0043",
+    "commodity_id": "com_brussels",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 47126,
+    "value_cad": 533148,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0044",
+    "commodity_id": "com_brussels",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 138213,
+    "value_cad": 483539,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0045",
+    "commodity_id": "com_brussels",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 62879,
+    "value_cad": 405265,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0046",
+    "commodity_id": "com_brussels",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 75633,
+    "value_cad": 354499,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0047",
+    "commodity_id": "com_brussels",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 176239,
+    "value_cad": 209404,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0048",
+    "commodity_id": "com_brussels",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 224974,
+    "value_cad": 223190,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0049",
+    "commodity_id": "com_onion_yel",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 169551,
+    "value_cad": 285860,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0050",
+    "commodity_id": "com_onion_yel",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 40668,
+    "value_cad": 476694,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0051",
+    "commodity_id": "com_onion_yel",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 154778,
+    "value_cad": 557977,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0052",
+    "commodity_id": "com_onion_yel",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 74739,
+    "value_cad": 541489,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0053",
+    "commodity_id": "com_onion_yel",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 237411,
+    "value_cad": 530242,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0054",
+    "commodity_id": "com_onion_yel",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 91182,
+    "value_cad": 60208,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0055",
+    "commodity_id": "com_onion_red",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 209369,
+    "value_cad": 493906,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0056",
+    "commodity_id": "com_onion_red",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 210984,
+    "value_cad": 303635,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0057",
+    "commodity_id": "com_onion_red",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 82967,
+    "value_cad": 388194,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0058",
+    "commodity_id": "com_onion_red",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 131835,
+    "value_cad": 278210,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0059",
+    "commodity_id": "com_onion_red",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 173129,
+    "value_cad": 201206,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0060",
+    "commodity_id": "com_onion_red",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 168392,
+    "value_cad": 50324,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0061",
+    "commodity_id": "com_garlic",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 127516,
+    "value_cad": 91372,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0062",
+    "commodity_id": "com_garlic",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 28501,
+    "value_cad": 538515,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0063",
+    "commodity_id": "com_garlic",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 210276,
+    "value_cad": 573709,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0064",
+    "commodity_id": "com_garlic",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 26813,
+    "value_cad": 491376,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0065",
+    "commodity_id": "com_garlic",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 157230,
+    "value_cad": 458474,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0066",
+    "commodity_id": "com_garlic",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 143637,
+    "value_cad": 147759,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0067",
+    "commodity_id": "com_carrot",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 136604,
+    "value_cad": 564344,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0068",
+    "commodity_id": "com_carrot",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 81048,
+    "value_cad": 132127,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0069",
+    "commodity_id": "com_carrot",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 164404,
+    "value_cad": 58026,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0070",
+    "commodity_id": "com_carrot",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 199707,
+    "value_cad": 471369,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0071",
+    "commodity_id": "com_carrot",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 75149,
+    "value_cad": 184158,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0072",
+    "commodity_id": "com_carrot",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 111953,
+    "value_cad": 355158,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0073",
+    "commodity_id": "com_beet",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 80668,
+    "value_cad": 140136,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0074",
+    "commodity_id": "com_beet",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 22175,
+    "value_cad": 548088,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0075",
+    "commodity_id": "com_beet",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 193383,
+    "value_cad": 364644,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0076",
+    "commodity_id": "com_beet",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 60415,
+    "value_cad": 526592,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0077",
+    "commodity_id": "com_beet",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 167521,
+    "value_cad": 70599,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0078",
+    "commodity_id": "com_beet",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 137233,
+    "value_cad": 531288,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0079",
+    "commodity_id": "com_radish",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 220331,
+    "value_cad": 190357,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0080",
+    "commodity_id": "com_radish",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 202322,
+    "value_cad": 470051,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0081",
+    "commodity_id": "com_radish",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 66482,
+    "value_cad": 433414,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0082",
+    "commodity_id": "com_radish",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 182314,
+    "value_cad": 531849,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0083",
+    "commodity_id": "com_radish",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 202523,
+    "value_cad": 46429,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0084",
+    "commodity_id": "com_radish",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 182444,
+    "value_cad": 119132,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0085",
+    "commodity_id": "com_honeydew",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 118893,
+    "value_cad": 394077,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0086",
+    "commodity_id": "com_honeydew",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 157177,
+    "value_cad": 79303,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0087",
+    "commodity_id": "com_honeydew",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 95749,
+    "value_cad": 491590,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0088",
+    "commodity_id": "com_honeydew",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 215365,
+    "value_cad": 327894,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0089",
+    "commodity_id": "com_honeydew",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 200990,
+    "value_cad": 613784,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0090",
+    "commodity_id": "com_honeydew",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 168792,
+    "value_cad": 262208,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0091",
+    "commodity_id": "com_cantaloupe",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 224488,
+    "value_cad": 129891,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0092",
+    "commodity_id": "com_cantaloupe",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 180648,
+    "value_cad": 397001,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0093",
+    "commodity_id": "com_cantaloupe",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 210875,
+    "value_cad": 102474,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0094",
+    "commodity_id": "com_cantaloupe",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 152935,
+    "value_cad": 426671,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0095",
+    "commodity_id": "com_cantaloupe",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 31516,
+    "value_cad": 161356,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0096",
+    "commodity_id": "com_cantaloupe",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 118389,
+    "value_cad": 428349,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0097",
+    "commodity_id": "com_watermelon",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 139989,
+    "value_cad": 87859,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0098",
+    "commodity_id": "com_watermelon",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 113832,
+    "value_cad": 429232,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0099",
+    "commodity_id": "com_watermelon",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 63945,
+    "value_cad": 115260,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0100",
+    "commodity_id": "com_watermelon",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 164999,
+    "value_cad": 259656,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0101",
+    "commodity_id": "com_watermelon",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 54282,
+    "value_cad": 396199,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0102",
+    "commodity_id": "com_watermelon",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 80556,
+    "value_cad": 610847,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0103",
+    "commodity_id": "com_cucumber",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 47768,
+    "value_cad": 546736,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0104",
+    "commodity_id": "com_cucumber",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 211299,
+    "value_cad": 264984,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0105",
+    "commodity_id": "com_cucumber",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 215439,
+    "value_cad": 281388,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0106",
+    "commodity_id": "com_cucumber",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 102007,
+    "value_cad": 414844,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0107",
+    "commodity_id": "com_cucumber",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 88086,
+    "value_cad": 573027,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0108",
+    "commodity_id": "com_cucumber",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 196317,
+    "value_cad": 488473,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0109",
+    "commodity_id": "com_tomato_rom",
+    "origin_country": "MEX",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 90651,
+    "value_cad": 102105,
+    "source_id": "src_gats"
+  },
+  {
+    "id": "trd_0110",
+    "commodity_id": "com_tomato_rom",
+    "origin_country": "MEX",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 34611,
+    "value_cad": 435923,
+    "source_id": "src_gats"
+  },
+  {
+    "id": "trd_0111",
+    "commodity_id": "com_tomato_rom",
+    "origin_country": "MEX",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 108499,
+    "value_cad": 519386,
+    "source_id": "src_gats"
+  },
+  {
+    "id": "trd_0112",
+    "commodity_id": "com_tomato_rom",
+    "origin_country": "MEX",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 145461,
+    "value_cad": 570808,
+    "source_id": "src_gats"
+  },
+  {
+    "id": "trd_0113",
+    "commodity_id": "com_tomato_rom",
+    "origin_country": "MEX",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 156066,
+    "value_cad": 173670,
+    "source_id": "src_gats"
+  },
+  {
+    "id": "trd_0114",
+    "commodity_id": "com_tomato_rom",
+    "origin_country": "MEX",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 141250,
+    "value_cad": 602742,
+    "source_id": "src_gats"
+  },
+  {
+    "id": "trd_0115",
+    "commodity_id": "com_tomato_chy",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 195814,
+    "value_cad": 603739,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0116",
+    "commodity_id": "com_tomato_chy",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 94615,
+    "value_cad": 518933,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0117",
+    "commodity_id": "com_tomato_chy",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 180778,
+    "value_cad": 431028,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0118",
+    "commodity_id": "com_tomato_chy",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 227689,
+    "value_cad": 113815,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0119",
+    "commodity_id": "com_tomato_chy",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 67375,
+    "value_cad": 525115,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0120",
+    "commodity_id": "com_tomato_chy",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 40887,
+    "value_cad": 129064,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0121",
+    "commodity_id": "com_pepper_bel",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 120415,
+    "value_cad": 232497,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0122",
+    "commodity_id": "com_pepper_bel",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 93595,
+    "value_cad": 125685,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0123",
+    "commodity_id": "com_pepper_bel",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 46669,
+    "value_cad": 217769,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0124",
+    "commodity_id": "com_pepper_bel",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 90336,
+    "value_cad": 162466,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0125",
+    "commodity_id": "com_pepper_bel",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 200735,
+    "value_cad": 200141,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0126",
+    "commodity_id": "com_pepper_bel",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 148109,
+    "value_cad": 202808,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0127",
+    "commodity_id": "com_cilantro",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 71544,
+    "value_cad": 590980,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0128",
+    "commodity_id": "com_cilantro",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 182436,
+    "value_cad": 68792,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0129",
+    "commodity_id": "com_cilantro",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 94852,
+    "value_cad": 481770,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0130",
+    "commodity_id": "com_cilantro",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 196887,
+    "value_cad": 612735,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0131",
+    "commodity_id": "com_cilantro",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 52610,
+    "value_cad": 541925,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0132",
+    "commodity_id": "com_cilantro",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 108885,
+    "value_cad": 485538,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0133",
+    "commodity_id": "com_parsley",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 134355,
+    "value_cad": 67525,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0134",
+    "commodity_id": "com_parsley",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 94419,
+    "value_cad": 243244,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0135",
+    "commodity_id": "com_parsley",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 34501,
+    "value_cad": 68107,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0136",
+    "commodity_id": "com_parsley",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 228236,
+    "value_cad": 288613,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0137",
+    "commodity_id": "com_parsley",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 236876,
+    "value_cad": 589861,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0138",
+    "commodity_id": "com_parsley",
+    "origin_country": "USA",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 186996,
+    "value_cad": 397192,
+    "source_id": "src_cimt"
+  },
+  {
+    "id": "trd_0139",
+    "commodity_id": "com_mango",
+    "origin_country": "MEX",
+    "dest_country": "CAN",
+    "date": "2026-06-29",
+    "volume_kg": 125922,
+    "value_cad": 404443,
+    "source_id": "src_gats"
+  },
+  {
+    "id": "trd_0140",
+    "commodity_id": "com_mango",
+    "origin_country": "MEX",
+    "dest_country": "CAN",
+    "date": "2026-06-01",
+    "volume_kg": 189903,
+    "value_cad": 387157,
+    "source_id": "src_gats"
+  },
+  {
+    "id": "trd_0141",
+    "commodity_id": "com_mango",
+    "origin_country": "MEX",
+    "dest_country": "CAN",
+    "date": "2026-05-04",
+    "volume_kg": 145440,
+    "value_cad": 600919,
+    "source_id": "src_gats"
+  },
+  {
+    "id": "trd_0142",
+    "commodity_id": "com_mango",
+    "origin_country": "MEX",
+    "dest_country": "CAN",
+    "date": "2026-04-06",
+    "volume_kg": 238701,
+    "value_cad": 511885,
+    "source_id": "src_gats"
+  },
+  {
+    "id": "trd_0143",
+    "commodity_id": "com_mango",
+    "origin_country": "MEX",
+    "dest_country": "CAN",
+    "date": "2026-03-09",
+    "volume_kg": 138063,
+    "value_cad": 363853,
+    "source_id": "src_gats"
+  },
+  {
+    "id": "trd_0144",
+    "commodity_id": "com_mango",
+    "origin_country": "MEX",
+    "dest_country": "CAN",
+    "date": "2026-02-09",
+    "volume_kg": 166701,
+    "value_cad": 183364,
+    "source_id": "src_gats"
+  }
+]

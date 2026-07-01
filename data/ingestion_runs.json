@@ -1,0 +1,758 @@
+[
+  {
+    "id": "run_0001",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-29",
+    "status": "success",
+    "rows_ingested": 1879,
+    "duration_ms": 4857,
+    "error": null
+  },
+  {
+    "id": "run_0002",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-28",
+    "status": "success",
+    "rows_ingested": 66,
+    "duration_ms": 2915,
+    "error": null
+  },
+  {
+    "id": "run_0003",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-27",
+    "status": "success",
+    "rows_ingested": 2899,
+    "duration_ms": 7224,
+    "error": null
+  },
+  {
+    "id": "run_0004",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-26",
+    "status": "success",
+    "rows_ingested": 1433,
+    "duration_ms": 4852,
+    "error": null
+  },
+  {
+    "id": "run_0005",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-25",
+    "status": "success",
+    "rows_ingested": 676,
+    "duration_ms": 3827,
+    "error": null
+  },
+  {
+    "id": "run_0006",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-24",
+    "status": "success",
+    "rows_ingested": 3167,
+    "duration_ms": 5814,
+    "error": null
+  },
+  {
+    "id": "run_0007",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-23",
+    "status": "success",
+    "rows_ingested": 458,
+    "duration_ms": 1819,
+    "error": null
+  },
+  {
+    "id": "run_0008",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-22",
+    "status": "success",
+    "rows_ingested": 1596,
+    "duration_ms": 1884,
+    "error": null
+  },
+  {
+    "id": "run_0009",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-21",
+    "status": "success",
+    "rows_ingested": 1510,
+    "duration_ms": 5935,
+    "error": null
+  },
+  {
+    "id": "run_0010",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-20",
+    "status": "success",
+    "rows_ingested": 2512,
+    "duration_ms": 4633,
+    "error": null
+  },
+  {
+    "id": "run_0011",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-19",
+    "status": "success",
+    "rows_ingested": 217,
+    "duration_ms": 7827,
+    "error": null
+  },
+  {
+    "id": "run_0012",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-18",
+    "status": "success",
+    "rows_ingested": 2236,
+    "duration_ms": 2345,
+    "error": null
+  },
+  {
+    "id": "run_0013",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-17",
+    "status": "success",
+    "rows_ingested": 1590,
+    "duration_ms": 1591,
+    "error": null
+  },
+  {
+    "id": "run_0014",
+    "source_id": "src_usda_mmn",
+    "timestamp": "2026-06-16",
+    "status": "success",
+    "rows_ingested": 2301,
+    "duration_ms": 5103,
+    "error": null
+  },
+  {
+    "id": "run_0015",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-29",
+    "status": "success",
+    "rows_ingested": 2614,
+    "duration_ms": 6225,
+    "error": null
+  },
+  {
+    "id": "run_0016",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-28",
+    "status": "success",
+    "rows_ingested": 2404,
+    "duration_ms": 3450,
+    "error": null
+  },
+  {
+    "id": "run_0017",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-27",
+    "status": "success",
+    "rows_ingested": 2925,
+    "duration_ms": 1439,
+    "error": null
+  },
+  {
+    "id": "run_0018",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-26",
+    "status": "success",
+    "rows_ingested": 227,
+    "duration_ms": 4033,
+    "error": null
+  },
+  {
+    "id": "run_0019",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-25",
+    "status": "success",
+    "rows_ingested": 1225,
+    "duration_ms": 1607,
+    "error": null
+  },
+  {
+    "id": "run_0020",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-24",
+    "status": "success",
+    "rows_ingested": 993,
+    "duration_ms": 1954,
+    "error": null
+  },
+  {
+    "id": "run_0021",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-23",
+    "status": "success",
+    "rows_ingested": 1596,
+    "duration_ms": 4854,
+    "error": null
+  },
+  {
+    "id": "run_0022",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-22",
+    "status": "success",
+    "rows_ingested": 1897,
+    "duration_ms": 6277,
+    "error": null
+  },
+  {
+    "id": "run_0023",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-21",
+    "status": "success",
+    "rows_ingested": 706,
+    "duration_ms": 6365,
+    "error": null
+  },
+  {
+    "id": "run_0024",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-20",
+    "status": "success",
+    "rows_ingested": 1495,
+    "duration_ms": 3732,
+    "error": null
+  },
+  {
+    "id": "run_0025",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-19",
+    "status": "success",
+    "rows_ingested": 2785,
+    "duration_ms": 4674,
+    "error": null
+  },
+  {
+    "id": "run_0026",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-18",
+    "status": "success",
+    "rows_ingested": 2914,
+    "duration_ms": 1469,
+    "error": null
+  },
+  {
+    "id": "run_0027",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-17",
+    "status": "success",
+    "rows_ingested": 2535,
+    "duration_ms": 3103,
+    "error": null
+  },
+  {
+    "id": "run_0028",
+    "source_id": "src_gats",
+    "timestamp": "2026-06-16",
+    "status": "success",
+    "rows_ingested": 2227,
+    "duration_ms": 4310,
+    "error": null
+  },
+  {
+    "id": "run_0029",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-29",
+    "status": "failed",
+    "rows_ingested": 0,
+    "duration_ms": 6516,
+    "error": "Connector timeout \u2014 retried, partial rows dropped"
+  },
+  {
+    "id": "run_0030",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-28",
+    "status": "success",
+    "rows_ingested": 2661,
+    "duration_ms": 3898,
+    "error": null
+  },
+  {
+    "id": "run_0031",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-27",
+    "status": "success",
+    "rows_ingested": 3187,
+    "duration_ms": 1216,
+    "error": null
+  },
+  {
+    "id": "run_0032",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-26",
+    "status": "success",
+    "rows_ingested": 171,
+    "duration_ms": 5468,
+    "error": null
+  },
+  {
+    "id": "run_0033",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-25",
+    "status": "success",
+    "rows_ingested": 311,
+    "duration_ms": 3756,
+    "error": null
+  },
+  {
+    "id": "run_0034",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-24",
+    "status": "success",
+    "rows_ingested": 2363,
+    "duration_ms": 5455,
+    "error": null
+  },
+  {
+    "id": "run_0035",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-23",
+    "status": "success",
+    "rows_ingested": 2084,
+    "duration_ms": 6782,
+    "error": null
+  },
+  {
+    "id": "run_0036",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-22",
+    "status": "success",
+    "rows_ingested": 2673,
+    "duration_ms": 7817,
+    "error": null
+  },
+  {
+    "id": "run_0037",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-21",
+    "status": "failed",
+    "rows_ingested": 0,
+    "duration_ms": 2587,
+    "error": "Connector timeout \u2014 retried, partial rows dropped"
+  },
+  {
+    "id": "run_0038",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-20",
+    "status": "success",
+    "rows_ingested": 2339,
+    "duration_ms": 4604,
+    "error": null
+  },
+  {
+    "id": "run_0039",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-19",
+    "status": "success",
+    "rows_ingested": 1794,
+    "duration_ms": 6843,
+    "error": null
+  },
+  {
+    "id": "run_0040",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-18",
+    "status": "success",
+    "rows_ingested": 606,
+    "duration_ms": 8648,
+    "error": null
+  },
+  {
+    "id": "run_0041",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-17",
+    "status": "success",
+    "rows_ingested": 3135,
+    "duration_ms": 1071,
+    "error": null
+  },
+  {
+    "id": "run_0042",
+    "source_id": "src_cimt",
+    "timestamp": "2026-06-16",
+    "status": "success",
+    "rows_ingested": 666,
+    "duration_ms": 2921,
+    "error": null
+  },
+  {
+    "id": "run_0043",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-29",
+    "status": "success",
+    "rows_ingested": 2827,
+    "duration_ms": 7216,
+    "error": null
+  },
+  {
+    "id": "run_0044",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-28",
+    "status": "success",
+    "rows_ingested": 2482,
+    "duration_ms": 1340,
+    "error": null
+  },
+  {
+    "id": "run_0045",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-27",
+    "status": "success",
+    "rows_ingested": 1616,
+    "duration_ms": 6552,
+    "error": null
+  },
+  {
+    "id": "run_0046",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-26",
+    "status": "success",
+    "rows_ingested": 2480,
+    "duration_ms": 7968,
+    "error": null
+  },
+  {
+    "id": "run_0047",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-25",
+    "status": "success",
+    "rows_ingested": 2207,
+    "duration_ms": 4419,
+    "error": null
+  },
+  {
+    "id": "run_0048",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-24",
+    "status": "success",
+    "rows_ingested": 2306,
+    "duration_ms": 488,
+    "error": null
+  },
+  {
+    "id": "run_0049",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-23",
+    "status": "success",
+    "rows_ingested": 2826,
+    "duration_ms": 2176,
+    "error": null
+  },
+  {
+    "id": "run_0050",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-22",
+    "status": "success",
+    "rows_ingested": 2832,
+    "duration_ms": 4671,
+    "error": null
+  },
+  {
+    "id": "run_0051",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-21",
+    "status": "success",
+    "rows_ingested": 3188,
+    "duration_ms": 5873,
+    "error": null
+  },
+  {
+    "id": "run_0052",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-20",
+    "status": "success",
+    "rows_ingested": 496,
+    "duration_ms": 5108,
+    "error": null
+  },
+  {
+    "id": "run_0053",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-19",
+    "status": "success",
+    "rows_ingested": 1820,
+    "duration_ms": 2891,
+    "error": null
+  },
+  {
+    "id": "run_0054",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-18",
+    "status": "success",
+    "rows_ingested": 1898,
+    "duration_ms": 353,
+    "error": null
+  },
+  {
+    "id": "run_0055",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-17",
+    "status": "success",
+    "rows_ingested": 2997,
+    "duration_ms": 4615,
+    "error": null
+  },
+  {
+    "id": "run_0056",
+    "source_id": "src_openmeteo",
+    "timestamp": "2026-06-16",
+    "status": "success",
+    "rows_ingested": 2090,
+    "duration_ms": 3227,
+    "error": null
+  },
+  {
+    "id": "run_0057",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-29",
+    "status": "success",
+    "rows_ingested": 2119,
+    "duration_ms": 2043,
+    "error": null
+  },
+  {
+    "id": "run_0058",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-28",
+    "status": "success",
+    "rows_ingested": 2601,
+    "duration_ms": 5189,
+    "error": null
+  },
+  {
+    "id": "run_0059",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-27",
+    "status": "success",
+    "rows_ingested": 2657,
+    "duration_ms": 8617,
+    "error": null
+  },
+  {
+    "id": "run_0060",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-26",
+    "status": "success",
+    "rows_ingested": 2534,
+    "duration_ms": 3558,
+    "error": null
+  },
+  {
+    "id": "run_0061",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-25",
+    "status": "success",
+    "rows_ingested": 666,
+    "duration_ms": 6426,
+    "error": null
+  },
+  {
+    "id": "run_0062",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-24",
+    "status": "success",
+    "rows_ingested": 3163,
+    "duration_ms": 2946,
+    "error": null
+  },
+  {
+    "id": "run_0063",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-23",
+    "status": "success",
+    "rows_ingested": 2249,
+    "duration_ms": 8989,
+    "error": null
+  },
+  {
+    "id": "run_0064",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-22",
+    "status": "success",
+    "rows_ingested": 42,
+    "duration_ms": 5610,
+    "error": null
+  },
+  {
+    "id": "run_0065",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-21",
+    "status": "success",
+    "rows_ingested": 2041,
+    "duration_ms": 619,
+    "error": null
+  },
+  {
+    "id": "run_0066",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-20",
+    "status": "success",
+    "rows_ingested": 498,
+    "duration_ms": 6247,
+    "error": null
+  },
+  {
+    "id": "run_0067",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-19",
+    "status": "success",
+    "rows_ingested": 1299,
+    "duration_ms": 4223,
+    "error": null
+  },
+  {
+    "id": "run_0068",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-18",
+    "status": "success",
+    "rows_ingested": 277,
+    "duration_ms": 4246,
+    "error": null
+  },
+  {
+    "id": "run_0069",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-17",
+    "status": "success",
+    "rows_ingested": 2363,
+    "duration_ms": 1590,
+    "error": null
+  },
+  {
+    "id": "run_0070",
+    "source_id": "src_d365",
+    "timestamp": "2026-06-16",
+    "status": "success",
+    "rows_ingested": 390,
+    "duration_ms": 8262,
+    "error": null
+  },
+  {
+    "id": "run_0071",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-29",
+    "status": "success",
+    "rows_ingested": 3155,
+    "duration_ms": 2360,
+    "error": null
+  },
+  {
+    "id": "run_0072",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-28",
+    "status": "failed",
+    "rows_ingested": 0,
+    "duration_ms": 8087,
+    "error": "Connector timeout \u2014 retried, partial rows dropped"
+  },
+  {
+    "id": "run_0073",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-27",
+    "status": "success",
+    "rows_ingested": 716,
+    "duration_ms": 4642,
+    "error": null
+  },
+  {
+    "id": "run_0074",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-26",
+    "status": "success",
+    "rows_ingested": 2524,
+    "duration_ms": 7232,
+    "error": null
+  },
+  {
+    "id": "run_0075",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-25",
+    "status": "success",
+    "rows_ingested": 2248,
+    "duration_ms": 3595,
+    "error": null
+  },
+  {
+    "id": "run_0076",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-24",
+    "status": "success",
+    "rows_ingested": 1674,
+    "duration_ms": 6418,
+    "error": null
+  },
+  {
+    "id": "run_0077",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-23",
+    "status": "success",
+    "rows_ingested": 2159,
+    "duration_ms": 7697,
+    "error": null
+  },
+  {
+    "id": "run_0078",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-22",
+    "status": "failed",
+    "rows_ingested": 0,
+    "duration_ms": 3981,
+    "error": "Connector timeout \u2014 retried, partial rows dropped"
+  },
+  {
+    "id": "run_0079",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-21",
+    "status": "failed",
+    "rows_ingested": 0,
+    "duration_ms": 644,
+    "error": "Connector timeout \u2014 retried, partial rows dropped"
+  },
+  {
+    "id": "run_0080",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-20",
+    "status": "success",
+    "rows_ingested": 982,
+    "duration_ms": 3908,
+    "error": null
+  },
+  {
+    "id": "run_0081",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-19",
+    "status": "failed",
+    "rows_ingested": 0,
+    "duration_ms": 1264,
+    "error": "Connector timeout \u2014 retried, partial rows dropped"
+  },
+  {
+    "id": "run_0082",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-18",
+    "status": "success",
+    "rows_ingested": 168,
+    "duration_ms": 5713,
+    "error": null
+  },
+  {
+    "id": "run_0083",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-17",
+    "status": "failed",
+    "rows_ingested": 0,
+    "duration_ms": 4199,
+    "error": "Connector timeout \u2014 retried, partial rows dropped"
+  },
+  {
+    "id": "run_0084",
+    "source_id": "src_powerapps",
+    "timestamp": "2026-06-16",
+    "status": "success",
+    "rows_ingested": 2028,
+    "duration_ms": 3810,
+    "error": null
+  }
+]

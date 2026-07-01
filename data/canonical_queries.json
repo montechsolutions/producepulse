@@ -1,0 +1,183 @@
+[
+  {
+    "id": "q01",
+    "question": "What should I watch this week?",
+    "intent_type": "briefing",
+    "data_layers": [
+      "alerts",
+      "margin_snapshots",
+      "wire_items"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q02",
+    "question": "Why is broccoli margin down?",
+    "intent_type": "diagnosis",
+    "data_layers": [
+      "margin_snapshots",
+      "internal_cost",
+      "internal_yield",
+      "price_records"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q03",
+    "question": "What's the effective cost of romaine right now?",
+    "intent_type": "margin",
+    "data_layers": [
+      "internal_cost",
+      "internal_yield"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q04",
+    "question": "Which commodities are margin-at-risk in the next month?",
+    "intent_type": "forecast",
+    "data_layers": [
+      "forecasts",
+      "alerts",
+      "margin_snapshots"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q05",
+    "question": "Is this honeydew load okay to hold cold?",
+    "intent_type": "science",
+    "data_layers": [
+      "science_profiles"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q06",
+    "question": "Where is our cilantro coming from and what's the weather there?",
+    "intent_type": "sourcing",
+    "data_layers": [
+      "commodities",
+      "origins",
+      "weather_signals"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q07",
+    "question": "What quality issues have we logged on cauliflower?",
+    "intent_type": "quality",
+    "data_layers": [
+      "quality_issues"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q08",
+    "question": "How does Mexican volume affect mango pricing?",
+    "intent_type": "market",
+    "data_layers": [
+      "trade_flows",
+      "price_records",
+      "wire_items"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q09",
+    "question": "Show me price trend for cherry tomato over 90 days",
+    "intent_type": "trend",
+    "data_layers": [
+      "price_records"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q10",
+    "question": "What's driving the spinach alert?",
+    "intent_type": "diagnosis",
+    "data_layers": [
+      "alerts",
+      "wire_items",
+      "weather_signals",
+      "internal_yield"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q11",
+    "question": "Which suppliers cover Salinas leafy greens?",
+    "intent_type": "sourcing",
+    "data_layers": [
+      "suppliers",
+      "origins",
+      "commodities"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q12",
+    "question": "Summarize this week's pulse for the exec team",
+    "intent_type": "briefing",
+    "data_layers": [
+      "pulse_briefs"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q13",
+    "question": "What open desk notes need attention?",
+    "intent_type": "ops",
+    "data_layers": [
+      "issue_notes"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q14",
+    "question": "Is any source behind on syncing?",
+    "intent_type": "hub_health",
+    "data_layers": [
+      "sources",
+      "ingestion_runs"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q15",
+    "question": "Forecasted yield for broccoli next 4 weeks?",
+    "intent_type": "forecast",
+    "data_layers": [
+      "forecasts"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q16",
+    "question": "Teach me something about cut-lettuce shelf life",
+    "intent_type": "learn",
+    "data_layers": [
+      "learn_cards",
+      "science_profiles"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q17",
+    "question": "Compare contract rate vs market rate for carrots",
+    "intent_type": "margin",
+    "data_layers": [
+      "internal_cost"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  },
+  {
+    "id": "q18",
+    "question": "What's the sell-through on cucumber this month?",
+    "intent_type": "sales",
+    "data_layers": [
+      "sales_orders"
+    ],
+    "example_answer_ref": "agent-synthesized"
+  }
+]

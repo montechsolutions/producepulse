@@ -1,0 +1,62 @@
+[
+  {
+    "id": "sup_taylor",
+    "name": "Taylor Fresh Farms",
+    "origin_id": "org_salinas",
+    "reliability_score": 0.92
+  },
+  {
+    "id": "sup_duda",
+    "name": "Duda Farm Fresh Foods",
+    "origin_id": "org_oxnard",
+    "reliability_score": 0.82
+  },
+  {
+    "id": "sup_grimmway",
+    "name": "Grimmway Farms",
+    "origin_id": "org_bakersfield",
+    "reliability_score": 0.86
+  },
+  {
+    "id": "sup_church",
+    "name": "Church Brothers",
+    "origin_id": "org_salinas",
+    "reliability_score": 0.86
+  },
+  {
+    "id": "sup_delcabo",
+    "name": "Del Cabo Cooperative",
+    "origin_id": "org_culiacan",
+    "reliability_score": 0.94
+  },
+  {
+    "id": "sup_naturesw",
+    "name": "Nature's Wonder Produce",
+    "origin_id": "org_imperial",
+    "reliability_score": 0.93
+  },
+  {
+    "id": "sup_mucci",
+    "name": "Mucci Farms",
+    "origin_id": "org_leamington",
+    "reliability_score": 0.96
+  },
+  {
+    "id": "sup_gwillim",
+    "name": "Gwillimdale Farms",
+    "origin_id": "org_holland",
+    "reliability_score": 0.83
+  },
+  {
+    "id": "sup_windset",
+    "name": "Windset Farms",
+    "origin_id": "org_delta",
+    "reliability_score": 0.89
+  },
+  {
+    "id": "sup_ciruli",
+    "name": "Ciruli Brothers",
+    "origin_id": "org_michoacan",
+    "reliability_score": 0.82
+  }
+]

@@ -1,0 +1,110 @@
+[
+  {
+    "id": "org_salinas",
+    "name": "Salinas Valley",
+    "country": "USA",
+    "region": "California",
+    "lat": 36.68,
+    "lon": -121.66,
+    "typical_season": "Apr-Nov"
+  },
+  {
+    "id": "org_yuma",
+    "name": "Yuma",
+    "country": "USA",
+    "region": "Arizona",
+    "lat": 32.69,
+    "lon": -114.63,
+    "typical_season": "Nov-Mar"
+  },
+  {
+    "id": "org_oxnard",
+    "name": "Oxnard",
+    "country": "USA",
+    "region": "California",
+    "lat": 34.2,
+    "lon": -119.18,
+    "typical_season": "Year-round"
+  },
+  {
+    "id": "org_bakersfield",
+    "name": "Bakersfield",
+    "country": "USA",
+    "region": "California",
+    "lat": 35.37,
+    "lon": -119.02,
+    "typical_season": "May-Oct"
+  },
+  {
+    "id": "org_imperial",
+    "name": "Imperial Valley",
+    "country": "USA",
+    "region": "California",
+    "lat": 32.85,
+    "lon": -115.57,
+    "typical_season": "Dec-Mar"
+  },
+  {
+    "id": "org_michoacan",
+    "name": "Michoac\u00e1n",
+    "country": "MEX",
+    "region": "Michoac\u00e1n",
+    "lat": 19.57,
+    "lon": -101.71,
+    "typical_season": "Year-round"
+  },
+  {
+    "id": "org_culiacan",
+    "name": "Culiac\u00e1n",
+    "country": "MEX",
+    "region": "Sinaloa",
+    "lat": 24.81,
+    "lon": -107.39,
+    "typical_season": "Nov-May"
+  },
+  {
+    "id": "org_cflorida",
+    "name": "Central Florida",
+    "country": "USA",
+    "region": "Florida",
+    "lat": 28.02,
+    "lon": -81.73,
+    "typical_season": "Nov-May"
+  },
+  {
+    "id": "org_georgia",
+    "name": "Southern Georgia",
+    "country": "USA",
+    "region": "Georgia",
+    "lat": 31.58,
+    "lon": -83.65,
+    "typical_season": "Apr-Jun"
+  },
+  {
+    "id": "org_leamington",
+    "name": "Leamington",
+    "country": "CAN",
+    "region": "Ontario (GH)",
+    "lat": 42.05,
+    "lon": -82.6,
+    "typical_season": "Year-round"
+  },
+  {
+    "id": "org_holland",
+    "name": "Holland Marsh",
+    "country": "CAN",
+    "region": "Ontario",
+    "lat": 44.1,
+    "lon": -79.58,
+    "typical_season": "Jul-Oct"
+  },
+  {
+    "id": "org_delta",
+    "name": "Delta",
+    "country": "CAN",
+    "region": "British Columbia",
+    "lat": 49.09,
+    "lon": -123.06,
+    "typical_season": "Jun-Oct"
+  }
+]

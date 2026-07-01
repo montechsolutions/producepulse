@@ -1,0 +1,1874 @@
+[
+  {
+    "id": "com_romaine",
+    "name": "Romaine Lettuce",
+    "family": "Leafy Greens",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 62,
+    "unit": "case (24ct)",
+    "base_price_cad": 22.5,
+    "origin_ids": [
+      "org_salinas",
+      "org_yuma"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_romaine",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_yuma",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_yuma",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_yuma",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_yuma",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_yuma",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_yuma",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_iceberg",
+    "name": "Iceberg Lettuce",
+    "family": "Leafy Greens",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 58,
+    "unit": "case (24ct)",
+    "base_price_cad": 18.0,
+    "origin_ids": [
+      "org_salinas",
+      "org_yuma"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_iceberg",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_yuma",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_yuma",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_yuma",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_yuma",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_yuma",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_yuma",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_spinach",
+    "name": "Baby Spinach",
+    "family": "Leafy Greens",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 78,
+    "unit": "lb",
+    "base_price_cad": 3.1,
+    "origin_ids": [
+      "org_salinas",
+      "org_oxnard"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_spinach",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_oxnard",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_kale",
+    "name": "Kale",
+    "family": "Leafy Greens",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 70,
+    "unit": "case (24ct)",
+    "base_price_cad": 21.0,
+    "origin_ids": [
+      "org_salinas",
+      "org_delta"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_kale",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_delta",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_delta",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_delta",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_delta",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_delta",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_delta",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_springmix",
+    "name": "Spring Mix",
+    "family": "Leafy Greens",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 74,
+    "unit": "lb",
+    "base_price_cad": 4.25,
+    "origin_ids": [
+      "org_salinas",
+      "org_oxnard"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_springmix",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_oxnard",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_broccoli",
+    "name": "Broccoli",
+    "family": "Brassica",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 55,
+    "unit": "case (14ct)",
+    "base_price_cad": 24.0,
+    "origin_ids": [
+      "org_salinas",
+      "org_culiacan"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_broccoli",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_culiacan",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_cauliflower",
+    "name": "Cauliflower",
+    "family": "Brassica",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 48,
+    "unit": "case (12ct)",
+    "base_price_cad": 26.5,
+    "origin_ids": [
+      "org_salinas",
+      "org_yuma"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_cauliflower",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_yuma",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_yuma",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_yuma",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_yuma",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_yuma",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_yuma",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_brussels",
+    "name": "Brussels Sprouts",
+    "family": "Brassica",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 66,
+    "unit": "case (25lb)",
+    "base_price_cad": 42.0,
+    "origin_ids": [
+      "org_salinas",
+      "org_delta"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_brussels",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_delta",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_delta",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_delta",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_delta",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_delta",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_delta",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_onion_yel",
+    "name": "Yellow Onion",
+    "family": "Allium",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 84,
+    "unit": "sack (50lb)",
+    "base_price_cad": 19.5,
+    "origin_ids": [
+      "org_bakersfield",
+      "org_imperial"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_onion_yel",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_imperial",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_imperial",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_onion_red",
+    "name": "Red Onion",
+    "family": "Allium",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 82,
+    "unit": "sack (25lb)",
+    "base_price_cad": 17.0,
+    "origin_ids": [
+      "org_bakersfield",
+      "org_imperial"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_onion_red",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_imperial",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_imperial",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_garlic",
+    "name": "Garlic",
+    "family": "Allium",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 88,
+    "unit": "case (30lb)",
+    "base_price_cad": 78.0,
+    "origin_ids": [
+      "org_bakersfield",
+      "org_michoacan"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_garlic",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_michoacan",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_michoacan",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_michoacan",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_michoacan",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_michoacan",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_michoacan",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_carrot",
+    "name": "Carrot",
+    "family": "Root",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 80,
+    "unit": "sack (50lb)",
+    "base_price_cad": 23.0,
+    "origin_ids": [
+      "org_bakersfield",
+      "org_holland"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_carrot",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_bakersfield",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_holland",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_holland",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_beet",
+    "name": "Beet",
+    "family": "Root",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 72,
+    "unit": "case (25lb)",
+    "base_price_cad": 20.0,
+    "origin_ids": [
+      "org_holland",
+      "org_delta"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_beet",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_delta",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_delta",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_delta",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_delta",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_delta",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_delta",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_radish",
+    "name": "Radish",
+    "family": "Root",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 68,
+    "unit": "case (24ct)",
+    "base_price_cad": 16.5,
+    "origin_ids": [
+      "org_salinas",
+      "org_holland"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_radish",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_holland",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_holland",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_holland",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_honeydew",
+    "name": "Honeydew Melon",
+    "family": "Cucurbit",
+    "category": "Fruit",
+    "is_fresh_cut": true,
+    "default_yield_pct": 52,
+    "unit": "case (5-6ct)",
+    "base_price_cad": 28.0,
+    "origin_ids": [
+      "org_imperial",
+      "org_culiacan"
+    ],
+    "climacteric": true,
+    "science_profile_id": "sci_honeydew",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_culiacan",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_cantaloupe",
+    "name": "Cantaloupe",
+    "family": "Cucurbit",
+    "category": "Fruit",
+    "is_fresh_cut": true,
+    "default_yield_pct": 50,
+    "unit": "case (9ct)",
+    "base_price_cad": 25.0,
+    "origin_ids": [
+      "org_imperial",
+      "org_culiacan"
+    ],
+    "climacteric": true,
+    "science_profile_id": "sci_cantaloupe",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_imperial",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_culiacan",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_watermelon",
+    "name": "Watermelon",
+    "family": "Cucurbit",
+    "category": "Fruit",
+    "is_fresh_cut": true,
+    "default_yield_pct": 46,
+    "unit": "bin (36ct)",
+    "base_price_cad": 210.0,
+    "origin_ids": [
+      "org_cflorida",
+      "org_georgia"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_watermelon",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_cflorida",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_cflorida",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_cflorida",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_cflorida",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_cflorida",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_cflorida",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_georgia",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_georgia",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_georgia",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_georgia",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_georgia",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_georgia",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_cucumber",
+    "name": "Cucumber",
+    "family": "Cucurbit",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 76,
+    "unit": "case (24ct)",
+    "base_price_cad": 22.0,
+    "origin_ids": [
+      "org_leamington",
+      "org_culiacan"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_cucumber",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_culiacan",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_tomato_rom",
+    "name": "Roma Tomato",
+    "family": "Solanaceae",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 70,
+    "unit": "case (25lb)",
+    "base_price_cad": 24.0,
+    "origin_ids": [
+      "org_culiacan",
+      "org_leamington"
+    ],
+    "climacteric": true,
+    "science_profile_id": "sci_tomato_rom",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_leamington",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_leamington",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_tomato_chy",
+    "name": "Cherry Tomato",
+    "family": "Solanaceae",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 88,
+    "unit": "flat (12pt)",
+    "base_price_cad": 26.0,
+    "origin_ids": [
+      "org_leamington",
+      "org_culiacan"
+    ],
+    "climacteric": true,
+    "science_profile_id": "sci_tomato_chy",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_culiacan",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_pepper_bel",
+    "name": "Bell Pepper",
+    "family": "Solanaceae",
+    "category": "Vegetable",
+    "is_fresh_cut": true,
+    "default_yield_pct": 72,
+    "unit": "case (25lb)",
+    "base_price_cad": 30.0,
+    "origin_ids": [
+      "org_leamington",
+      "org_culiacan"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_pepper_bel",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_leamington",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_culiacan",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_cilantro",
+    "name": "Cilantro",
+    "family": "Herb",
+    "category": "Herb",
+    "is_fresh_cut": true,
+    "default_yield_pct": 64,
+    "unit": "case (30ct)",
+    "base_price_cad": 18.0,
+    "origin_ids": [
+      "org_oxnard",
+      "org_culiacan"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_cilantro",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_culiacan",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_parsley",
+    "name": "Parsley",
+    "family": "Herb",
+    "category": "Herb",
+    "is_fresh_cut": true,
+    "default_yield_pct": 66,
+    "unit": "case (30ct)",
+    "base_price_cad": 19.0,
+    "origin_ids": [
+      "org_oxnard",
+      "org_salinas"
+    ],
+    "climacteric": false,
+    "science_profile_id": "sci_parsley",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_oxnard",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_salinas",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_salinas",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_salinas",
+        "handoff": false
+      }
+    ]
+  },
+  {
+    "id": "com_mango",
+    "name": "Mango",
+    "family": "Tropical",
+    "category": "Fruit",
+    "is_fresh_cut": true,
+    "default_yield_pct": 58,
+    "unit": "case (10-12ct)",
+    "base_price_cad": 15.5,
+    "origin_ids": [
+      "org_michoacan",
+      "org_culiacan"
+    ],
+    "climacteric": true,
+    "science_profile_id": "sci_mango",
+    "sourcing_calendar": [
+      {
+        "month": "Jan",
+        "origin_id": "org_michoacan",
+        "handoff": false
+      },
+      {
+        "month": "Feb",
+        "origin_id": "org_michoacan",
+        "handoff": false
+      },
+      {
+        "month": "Mar",
+        "origin_id": "org_michoacan",
+        "handoff": false
+      },
+      {
+        "month": "Apr",
+        "origin_id": "org_michoacan",
+        "handoff": false
+      },
+      {
+        "month": "May",
+        "origin_id": "org_michoacan",
+        "handoff": false
+      },
+      {
+        "month": "Jun",
+        "origin_id": "org_michoacan",
+        "handoff": false
+      },
+      {
+        "month": "Jul",
+        "origin_id": "org_culiacan",
+        "handoff": true
+      },
+      {
+        "month": "Aug",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Sep",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Oct",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Nov",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      },
+      {
+        "month": "Dec",
+        "origin_id": "org_culiacan",
+        "handoff": false
+      }
+    ]
+  }
+]

@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "fc_0001",
+    "commodity_id": "com_romaine",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 22.57,
+    "conf_lower": 20.99,
+    "conf_upper": 24.15,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0002",
+    "commodity_id": "com_romaine",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 65.7,
+    "conf_lower": 62.7,
+    "conf_upper": 68.7,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0003",
+    "commodity_id": "com_romaine",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 22.26,
+    "conf_lower": 20.7,
+    "conf_upper": 23.82,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0004",
+    "commodity_id": "com_romaine",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 64.5,
+    "conf_lower": 61.5,
+    "conf_upper": 67.5,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0005",
+    "commodity_id": "com_romaine",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 23.57,
+    "conf_lower": 21.92,
+    "conf_upper": 25.22,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0006",
+    "commodity_id": "com_romaine",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 61.7,
+    "conf_lower": 58.7,
+    "conf_upper": 64.7,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0007",
+    "commodity_id": "com_romaine",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 19.28,
+    "conf_lower": 17.93,
+    "conf_upper": 20.63,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0008",
+    "commodity_id": "com_romaine",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 61.8,
+    "conf_lower": 58.8,
+    "conf_upper": 64.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0009",
+    "commodity_id": "com_iceberg",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 17.91,
+    "conf_lower": 16.66,
+    "conf_upper": 19.16,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0010",
+    "commodity_id": "com_iceberg",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 59.9,
+    "conf_lower": 56.9,
+    "conf_upper": 62.9,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0011",
+    "commodity_id": "com_iceberg",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 19.93,
+    "conf_lower": 18.53,
+    "conf_upper": 21.33,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0012",
+    "commodity_id": "com_iceberg",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 54.5,
+    "conf_lower": 51.5,
+    "conf_upper": 57.5,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0013",
+    "commodity_id": "com_iceberg",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 20.91,
+    "conf_lower": 19.45,
+    "conf_upper": 22.37,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0014",
+    "commodity_id": "com_iceberg",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 52.3,
+    "conf_lower": 49.3,
+    "conf_upper": 55.3,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0015",
+    "commodity_id": "com_iceberg",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 20.6,
+    "conf_lower": 19.16,
+    "conf_upper": 22.04,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0016",
+    "commodity_id": "com_iceberg",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 59.6,
+    "conf_lower": 56.6,
+    "conf_upper": 62.6,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0017",
+    "commodity_id": "com_spinach",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 3.12,
+    "conf_lower": 2.9,
+    "conf_upper": 3.34,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0018",
+    "commodity_id": "com_spinach",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 75.0,
+    "conf_lower": 72.0,
+    "conf_upper": 78.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0019",
+    "commodity_id": "com_spinach",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 2.89,
+    "conf_lower": 2.69,
+    "conf_upper": 3.09,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0020",
+    "commodity_id": "com_spinach",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 74.7,
+    "conf_lower": 71.7,
+    "conf_upper": 77.7,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0021",
+    "commodity_id": "com_spinach",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 3.23,
+    "conf_lower": 3.0,
+    "conf_upper": 3.46,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0022",
+    "commodity_id": "com_spinach",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 78.9,
+    "conf_lower": 75.9,
+    "conf_upper": 81.9,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0023",
+    "commodity_id": "com_spinach",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 2.85,
+    "conf_lower": 2.65,
+    "conf_upper": 3.05,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0024",
+    "commodity_id": "com_spinach",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 79.8,
+    "conf_lower": 76.8,
+    "conf_upper": 82.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0025",
+    "commodity_id": "com_kale",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 21.2,
+    "conf_lower": 19.72,
+    "conf_upper": 22.68,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0026",
+    "commodity_id": "com_kale",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 63.6,
+    "conf_lower": 60.6,
+    "conf_upper": 66.6,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0027",
+    "commodity_id": "com_kale",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 20.92,
+    "conf_lower": 19.46,
+    "conf_upper": 22.38,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0028",
+    "commodity_id": "com_kale",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 63.8,
+    "conf_lower": 60.8,
+    "conf_upper": 66.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0029",
+    "commodity_id": "com_kale",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 23.23,
+    "conf_lower": 21.6,
+    "conf_upper": 24.86,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0030",
+    "commodity_id": "com_kale",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 58.5,
+    "conf_lower": 55.5,
+    "conf_upper": 61.5,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0031",
+    "commodity_id": "com_kale",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 18.83,
+    "conf_lower": 17.51,
+    "conf_upper": 20.15,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0032",
+    "commodity_id": "com_kale",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 56.4,
+    "conf_lower": 53.4,
+    "conf_upper": 59.4,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0033",
+    "commodity_id": "com_springmix",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 4.44,
+    "conf_lower": 4.13,
+    "conf_upper": 4.75,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0034",
+    "commodity_id": "com_springmix",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 76.9,
+    "conf_lower": 73.9,
+    "conf_upper": 79.9,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0035",
+    "commodity_id": "com_springmix",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 4.23,
+    "conf_lower": 3.93,
+    "conf_upper": 4.53,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0036",
+    "commodity_id": "com_springmix",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 75.9,
+    "conf_lower": 72.9,
+    "conf_upper": 78.9,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0037",
+    "commodity_id": "com_springmix",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 3.78,
+    "conf_lower": 3.52,
+    "conf_upper": 4.04,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0038",
+    "commodity_id": "com_springmix",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 74.2,
+    "conf_lower": 71.2,
+    "conf_upper": 77.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0039",
+    "commodity_id": "com_springmix",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 4.54,
+    "conf_lower": 4.22,
+    "conf_upper": 4.86,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0040",
+    "commodity_id": "com_springmix",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 71.0,
+    "conf_lower": 68.0,
+    "conf_upper": 74.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0041",
+    "commodity_id": "com_broccoli",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 24.66,
+    "conf_lower": 22.93,
+    "conf_upper": 26.39,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0042",
+    "commodity_id": "com_broccoli",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 53.0,
+    "conf_lower": 50.0,
+    "conf_upper": 56.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0043",
+    "commodity_id": "com_broccoli",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 24.11,
+    "conf_lower": 22.42,
+    "conf_upper": 25.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0044",
+    "commodity_id": "com_broccoli",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 54.1,
+    "conf_lower": 51.1,
+    "conf_upper": 57.1,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0045",
+    "commodity_id": "com_broccoli",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 27.77,
+    "conf_lower": 25.83,
+    "conf_upper": 29.71,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0046",
+    "commodity_id": "com_broccoli",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 49.2,
+    "conf_lower": 46.2,
+    "conf_upper": 52.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0047",
+    "commodity_id": "com_broccoli",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 22.07,
+    "conf_lower": 20.53,
+    "conf_upper": 23.61,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0048",
+    "commodity_id": "com_broccoli",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 53.5,
+    "conf_lower": 50.5,
+    "conf_upper": 56.5,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0049",
+    "commodity_id": "com_cauliflower",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 28.93,
+    "conf_lower": 26.9,
+    "conf_upper": 30.96,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0050",
+    "commodity_id": "com_cauliflower",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 52.2,
+    "conf_lower": 49.2,
+    "conf_upper": 55.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0051",
+    "commodity_id": "com_cauliflower",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 25.48,
+    "conf_lower": 23.7,
+    "conf_upper": 27.26,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0052",
+    "commodity_id": "com_cauliflower",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 52.8,
+    "conf_lower": 49.8,
+    "conf_upper": 55.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0053",
+    "commodity_id": "com_cauliflower",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 30.51,
+    "conf_lower": 28.37,
+    "conf_upper": 32.65,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0054",
+    "commodity_id": "com_cauliflower",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 55.2,
+    "conf_lower": 52.2,
+    "conf_upper": 58.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0055",
+    "commodity_id": "com_cauliflower",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 25.28,
+    "conf_lower": 23.51,
+    "conf_upper": 27.05,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0056",
+    "commodity_id": "com_cauliflower",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 44.9,
+    "conf_lower": 41.9,
+    "conf_upper": 47.9,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0057",
+    "commodity_id": "com_brussels",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 40.87,
+    "conf_lower": 38.01,
+    "conf_upper": 43.73,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0058",
+    "commodity_id": "com_brussels",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 65.2,
+    "conf_lower": 62.2,
+    "conf_upper": 68.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0059",
+    "commodity_id": "com_brussels",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 42.66,
+    "conf_lower": 39.67,
+    "conf_upper": 45.65,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0060",
+    "commodity_id": "com_brussels",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 61.8,
+    "conf_lower": 58.8,
+    "conf_upper": 64.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0061",
+    "commodity_id": "com_brussels",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 39.62,
+    "conf_lower": 36.85,
+    "conf_upper": 42.39,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0062",
+    "commodity_id": "com_brussels",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 59.0,
+    "conf_lower": 56.0,
+    "conf_upper": 62.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0063",
+    "commodity_id": "com_brussels",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 40.33,
+    "conf_lower": 37.51,
+    "conf_upper": 43.15,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0064",
+    "commodity_id": "com_brussels",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 56.1,
+    "conf_lower": 53.1,
+    "conf_upper": 59.1,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0065",
+    "commodity_id": "com_onion_yel",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 20.4,
+    "conf_lower": 18.97,
+    "conf_upper": 21.83,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0066",
+    "commodity_id": "com_onion_yel",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 82.9,
+    "conf_lower": 79.9,
+    "conf_upper": 85.9,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0067",
+    "commodity_id": "com_onion_yel",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 19.56,
+    "conf_lower": 18.19,
+    "conf_upper": 20.93,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0068",
+    "commodity_id": "com_onion_yel",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 80.3,
+    "conf_lower": 77.3,
+    "conf_upper": 83.3,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0069",
+    "commodity_id": "com_onion_yel",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 22.36,
+    "conf_lower": 20.79,
+    "conf_upper": 23.93,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0070",
+    "commodity_id": "com_onion_yel",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 78.2,
+    "conf_lower": 75.2,
+    "conf_upper": 81.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0071",
+    "commodity_id": "com_onion_yel",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 16.78,
+    "conf_lower": 15.61,
+    "conf_upper": 17.95,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0072",
+    "commodity_id": "com_onion_yel",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 86.9,
+    "conf_lower": 83.9,
+    "conf_upper": 89.9,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0073",
+    "commodity_id": "com_onion_red",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 17.09,
+    "conf_lower": 15.89,
+    "conf_upper": 18.29,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0074",
+    "commodity_id": "com_onion_red",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 81.8,
+    "conf_lower": 78.8,
+    "conf_upper": 84.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0075",
+    "commodity_id": "com_onion_red",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 16.69,
+    "conf_lower": 15.52,
+    "conf_upper": 17.86,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0076",
+    "commodity_id": "com_onion_red",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 77.2,
+    "conf_lower": 74.2,
+    "conf_upper": 80.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0077",
+    "commodity_id": "com_onion_red",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 19.81,
+    "conf_lower": 18.42,
+    "conf_upper": 21.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0078",
+    "commodity_id": "com_onion_red",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 78.5,
+    "conf_lower": 75.5,
+    "conf_upper": 81.5,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0079",
+    "commodity_id": "com_onion_red",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 17.96,
+    "conf_lower": 16.7,
+    "conf_upper": 19.22,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0080",
+    "commodity_id": "com_onion_red",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 82.3,
+    "conf_lower": 79.3,
+    "conf_upper": 85.3,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0081",
+    "commodity_id": "com_garlic",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 81.36,
+    "conf_lower": 75.66,
+    "conf_upper": 87.06,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0082",
+    "commodity_id": "com_garlic",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 83.6,
+    "conf_lower": 80.6,
+    "conf_upper": 86.6,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0083",
+    "commodity_id": "com_garlic",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 84.89,
+    "conf_lower": 78.95,
+    "conf_upper": 90.83,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0084",
+    "commodity_id": "com_garlic",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 83.7,
+    "conf_lower": 80.7,
+    "conf_upper": 86.7,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0085",
+    "commodity_id": "com_garlic",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 86.77,
+    "conf_lower": 80.7,
+    "conf_upper": 92.84,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0086",
+    "commodity_id": "com_garlic",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 83.2,
+    "conf_lower": 80.2,
+    "conf_upper": 86.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0087",
+    "commodity_id": "com_garlic",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 92.21,
+    "conf_lower": 85.76,
+    "conf_upper": 98.66,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0088",
+    "commodity_id": "com_garlic",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 77.4,
+    "conf_lower": 74.4,
+    "conf_upper": 80.4,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0089",
+    "commodity_id": "com_carrot",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 23.66,
+    "conf_lower": 22.0,
+    "conf_upper": 25.32,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0090",
+    "commodity_id": "com_carrot",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 83.5,
+    "conf_lower": 80.5,
+    "conf_upper": 86.5,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0091",
+    "commodity_id": "com_carrot",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 21.75,
+    "conf_lower": 20.23,
+    "conf_upper": 23.27,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0092",
+    "commodity_id": "com_carrot",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 83.8,
+    "conf_lower": 80.8,
+    "conf_upper": 86.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0093",
+    "commodity_id": "com_carrot",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 25.83,
+    "conf_lower": 24.02,
+    "conf_upper": 27.64,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0094",
+    "commodity_id": "com_carrot",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 84.6,
+    "conf_lower": 81.6,
+    "conf_upper": 87.6,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0095",
+    "commodity_id": "com_carrot",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 26.82,
+    "conf_lower": 24.94,
+    "conf_upper": 28.7,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0096",
+    "commodity_id": "com_carrot",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 84.8,
+    "conf_lower": 81.8,
+    "conf_upper": 87.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0097",
+    "commodity_id": "com_beet",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 19.27,
+    "conf_lower": 17.92,
+    "conf_upper": 20.62,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0098",
+    "commodity_id": "com_beet",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 76.2,
+    "conf_lower": 73.2,
+    "conf_upper": 79.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0099",
+    "commodity_id": "com_beet",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 22.18,
+    "conf_lower": 20.63,
+    "conf_upper": 23.73,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0100",
+    "commodity_id": "com_beet",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 74.1,
+    "conf_lower": 71.1,
+    "conf_upper": 77.1,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0101",
+    "commodity_id": "com_beet",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 19.54,
+    "conf_lower": 18.17,
+    "conf_upper": 20.91,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0102",
+    "commodity_id": "com_beet",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 76.7,
+    "conf_lower": 73.7,
+    "conf_upper": 79.7,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0103",
+    "commodity_id": "com_beet",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 22.24,
+    "conf_lower": 20.68,
+    "conf_upper": 23.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0104",
+    "commodity_id": "com_beet",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 69.3,
+    "conf_lower": 66.3,
+    "conf_upper": 72.3,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0105",
+    "commodity_id": "com_radish",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 17.02,
+    "conf_lower": 15.83,
+    "conf_upper": 18.21,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0106",
+    "commodity_id": "com_radish",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 72.6,
+    "conf_lower": 69.6,
+    "conf_upper": 75.6,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0107",
+    "commodity_id": "com_radish",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 18.28,
+    "conf_lower": 17.0,
+    "conf_upper": 19.56,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0108",
+    "commodity_id": "com_radish",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 72.7,
+    "conf_lower": 69.7,
+    "conf_upper": 75.7,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0109",
+    "commodity_id": "com_radish",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 17.65,
+    "conf_lower": 16.41,
+    "conf_upper": 18.89,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0110",
+    "commodity_id": "com_radish",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 71.0,
+    "conf_lower": 68.0,
+    "conf_upper": 74.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0111",
+    "commodity_id": "com_radish",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 17.67,
+    "conf_lower": 16.43,
+    "conf_upper": 18.91,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0112",
+    "commodity_id": "com_radish",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 61.9,
+    "conf_lower": 58.9,
+    "conf_upper": 64.9,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0113",
+    "commodity_id": "com_honeydew",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 29.13,
+    "conf_lower": 27.09,
+    "conf_upper": 31.17,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0114",
+    "commodity_id": "com_honeydew",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 45.5,
+    "conf_lower": 42.5,
+    "conf_upper": 48.5,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0115",
+    "commodity_id": "com_honeydew",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 29.83,
+    "conf_lower": 27.74,
+    "conf_upper": 31.92,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0116",
+    "commodity_id": "com_honeydew",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 48.0,
+    "conf_lower": 45.0,
+    "conf_upper": 51.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0117",
+    "commodity_id": "com_honeydew",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 29.86,
+    "conf_lower": 27.77,
+    "conf_upper": 31.95,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0118",
+    "commodity_id": "com_honeydew",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 42.2,
+    "conf_lower": 39.2,
+    "conf_upper": 45.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0119",
+    "commodity_id": "com_honeydew",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 26.02,
+    "conf_lower": 24.2,
+    "conf_upper": 27.84,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0120",
+    "commodity_id": "com_honeydew",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 40.1,
+    "conf_lower": 37.1,
+    "conf_upper": 43.1,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0121",
+    "commodity_id": "com_cantaloupe",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 25.56,
+    "conf_lower": 23.77,
+    "conf_upper": 27.35,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0122",
+    "commodity_id": "com_cantaloupe",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 53.1,
+    "conf_lower": 50.1,
+    "conf_upper": 56.1,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0123",
+    "commodity_id": "com_cantaloupe",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 24.71,
+    "conf_lower": 22.98,
+    "conf_upper": 26.44,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0124",
+    "commodity_id": "com_cantaloupe",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 49.8,
+    "conf_lower": 46.8,
+    "conf_upper": 52.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0125",
+    "commodity_id": "com_cantaloupe",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 24.13,
+    "conf_lower": 22.44,
+    "conf_upper": 25.82,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0126",
+    "commodity_id": "com_cantaloupe",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 48.0,
+    "conf_lower": 45.0,
+    "conf_upper": 51.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0127",
+    "commodity_id": "com_cantaloupe",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 29.03,
+    "conf_lower": 27.0,
+    "conf_upper": 31.06,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0128",
+    "commodity_id": "com_cantaloupe",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 43.9,
+    "conf_lower": 40.9,
+    "conf_upper": 46.9,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0129",
+    "commodity_id": "com_watermelon",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 209.37,
+    "conf_lower": 194.71,
+    "conf_upper": 224.03,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0130",
+    "commodity_id": "com_watermelon",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 51.0,
+    "conf_lower": 48.0,
+    "conf_upper": 54.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0131",
+    "commodity_id": "com_watermelon",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 207.89,
+    "conf_lower": 193.34,
+    "conf_upper": 222.44,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0132",
+    "commodity_id": "com_watermelon",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 47.4,
+    "conf_lower": 44.4,
+    "conf_upper": 50.4,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0133",
+    "commodity_id": "com_watermelon",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 233.94,
+    "conf_lower": 217.56,
+    "conf_upper": 250.32,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0134",
+    "commodity_id": "com_watermelon",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 47.0,
+    "conf_lower": 44.0,
+    "conf_upper": 50.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0135",
+    "commodity_id": "com_watermelon",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 254.91,
+    "conf_lower": 237.07,
+    "conf_upper": 272.75,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0136",
+    "commodity_id": "com_watermelon",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 44.8,
+    "conf_lower": 41.8,
+    "conf_upper": 47.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0137",
+    "commodity_id": "com_cucumber",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 22.88,
+    "conf_lower": 21.28,
+    "conf_upper": 24.48,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0138",
+    "commodity_id": "com_cucumber",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 78.2,
+    "conf_lower": 75.2,
+    "conf_upper": 81.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0139",
+    "commodity_id": "com_cucumber",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 21.62,
+    "conf_lower": 20.11,
+    "conf_upper": 23.13,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0140",
+    "commodity_id": "com_cucumber",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 78.1,
+    "conf_lower": 75.1,
+    "conf_upper": 81.1,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0141",
+    "commodity_id": "com_cucumber",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 20.19,
+    "conf_lower": 18.78,
+    "conf_upper": 21.6,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0142",
+    "commodity_id": "com_cucumber",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 76.3,
+    "conf_lower": 73.3,
+    "conf_upper": 79.3,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0143",
+    "commodity_id": "com_cucumber",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 20.74,
+    "conf_lower": 19.29,
+    "conf_upper": 22.19,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0144",
+    "commodity_id": "com_cucumber",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 78.8,
+    "conf_lower": 75.8,
+    "conf_upper": 81.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0145",
+    "commodity_id": "com_tomato_rom",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 24.98,
+    "conf_lower": 23.23,
+    "conf_upper": 26.73,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0146",
+    "commodity_id": "com_tomato_rom",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 64.2,
+    "conf_lower": 61.2,
+    "conf_upper": 67.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0147",
+    "commodity_id": "com_tomato_rom",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 25.77,
+    "conf_lower": 23.97,
+    "conf_upper": 27.57,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0148",
+    "commodity_id": "com_tomato_rom",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 66.3,
+    "conf_lower": 63.3,
+    "conf_upper": 69.3,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0149",
+    "commodity_id": "com_tomato_rom",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 27.99,
+    "conf_lower": 26.03,
+    "conf_upper": 29.95,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0150",
+    "commodity_id": "com_tomato_rom",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 58.0,
+    "conf_lower": 55.0,
+    "conf_upper": 61.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0151",
+    "commodity_id": "com_tomato_rom",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 21.26,
+    "conf_lower": 19.77,
+    "conf_upper": 22.75,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0152",
+    "commodity_id": "com_tomato_rom",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 66.8,
+    "conf_lower": 63.8,
+    "conf_upper": 69.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0153",
+    "commodity_id": "com_tomato_chy",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 25.0,
+    "conf_lower": 23.25,
+    "conf_upper": 26.75,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0154",
+    "commodity_id": "com_tomato_chy",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 83.8,
+    "conf_lower": 80.8,
+    "conf_upper": 86.8,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0155",
+    "commodity_id": "com_tomato_chy",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 28.55,
+    "conf_lower": 26.55,
+    "conf_upper": 30.55,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0156",
+    "commodity_id": "com_tomato_chy",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 82.0,
+    "conf_lower": 79.0,
+    "conf_upper": 85.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0157",
+    "commodity_id": "com_tomato_chy",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 28.51,
+    "conf_lower": 26.51,
+    "conf_upper": 30.51,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0158",
+    "commodity_id": "com_tomato_chy",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 85.6,
+    "conf_lower": 82.6,
+    "conf_upper": 88.6,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0159",
+    "commodity_id": "com_tomato_chy",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 27.29,
+    "conf_lower": 25.38,
+    "conf_upper": 29.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0160",
+    "commodity_id": "com_tomato_chy",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 85.6,
+    "conf_lower": 82.6,
+    "conf_upper": 88.6,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0161",
+    "commodity_id": "com_pepper_bel",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 29.86,
+    "conf_lower": 27.77,
+    "conf_upper": 31.95,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0162",
+    "commodity_id": "com_pepper_bel",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 73.5,
+    "conf_lower": 70.5,
+    "conf_upper": 76.5,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0163",
+    "commodity_id": "com_pepper_bel",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 31.13,
+    "conf_lower": 28.95,
+    "conf_upper": 33.31,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0164",
+    "commodity_id": "com_pepper_bel",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 74.3,
+    "conf_lower": 71.3,
+    "conf_upper": 77.3,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0165",
+    "commodity_id": "com_pepper_bel",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 27.88,
+    "conf_lower": 25.93,
+    "conf_upper": 29.83,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0166",
+    "commodity_id": "com_pepper_bel",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 74.1,
+    "conf_lower": 71.1,
+    "conf_upper": 77.1,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0167",
+    "commodity_id": "com_pepper_bel",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 31.34,
+    "conf_lower": 29.15,
+    "conf_upper": 33.53,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0168",
+    "commodity_id": "com_pepper_bel",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 64.7,
+    "conf_lower": 61.7,
+    "conf_upper": 67.7,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0169",
+    "commodity_id": "com_cilantro",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 18.97,
+    "conf_lower": 17.64,
+    "conf_upper": 20.3,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0170",
+    "commodity_id": "com_cilantro",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 67.6,
+    "conf_lower": 64.6,
+    "conf_upper": 70.6,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0171",
+    "commodity_id": "com_cilantro",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 17.96,
+    "conf_lower": 16.7,
+    "conf_upper": 19.22,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0172",
+    "commodity_id": "com_cilantro",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 67.5,
+    "conf_lower": 64.5,
+    "conf_upper": 70.5,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0173",
+    "commodity_id": "com_cilantro",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 18.49,
+    "conf_lower": 17.2,
+    "conf_upper": 19.78,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0174",
+    "commodity_id": "com_cilantro",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 69.2,
+    "conf_lower": 66.2,
+    "conf_upper": 72.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0175",
+    "commodity_id": "com_cilantro",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 19.92,
+    "conf_lower": 18.53,
+    "conf_upper": 21.31,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0176",
+    "commodity_id": "com_cilantro",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 68.2,
+    "conf_lower": 65.2,
+    "conf_upper": 71.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0177",
+    "commodity_id": "com_parsley",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 18.73,
+    "conf_lower": 17.42,
+    "conf_upper": 20.04,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0178",
+    "commodity_id": "com_parsley",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 67.2,
+    "conf_lower": 64.2,
+    "conf_upper": 70.2,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0179",
+    "commodity_id": "com_parsley",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 20.17,
+    "conf_lower": 18.76,
+    "conf_upper": 21.58,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0180",
+    "commodity_id": "com_parsley",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 65.0,
+    "conf_lower": 62.0,
+    "conf_upper": 68.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0181",
+    "commodity_id": "com_parsley",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 18.0,
+    "conf_lower": 16.74,
+    "conf_upper": 19.26,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0182",
+    "commodity_id": "com_parsley",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 66.0,
+    "conf_lower": 63.0,
+    "conf_upper": 69.0,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0183",
+    "commodity_id": "com_parsley",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 18.05,
+    "conf_lower": 16.79,
+    "conf_upper": 19.31,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0184",
+    "commodity_id": "com_parsley",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 69.6,
+    "conf_lower": 66.6,
+    "conf_upper": 72.6,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0185",
+    "commodity_id": "com_mango",
+    "metric": "price",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 16.26,
+    "conf_lower": 15.12,
+    "conf_upper": 17.4,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0186",
+    "commodity_id": "com_mango",
+    "metric": "yield",
+    "horizon_date": "2026-07-06",
+    "predicted_value": 60.6,
+    "conf_lower": 57.6,
+    "conf_upper": 63.6,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0187",
+    "commodity_id": "com_mango",
+    "metric": "price",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 14.25,
+    "conf_lower": 13.25,
+    "conf_upper": 15.25,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0188",
+    "commodity_id": "com_mango",
+    "metric": "yield",
+    "horizon_date": "2026-07-13",
+    "predicted_value": 62.3,
+    "conf_lower": 59.3,
+    "conf_upper": 65.3,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0189",
+    "commodity_id": "com_mango",
+    "metric": "price",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 13.77,
+    "conf_lower": 12.81,
+    "conf_upper": 14.73,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0190",
+    "commodity_id": "com_mango",
+    "metric": "yield",
+    "horizon_date": "2026-07-20",
+    "predicted_value": 53.4,
+    "conf_lower": 50.4,
+    "conf_upper": 56.4,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0191",
+    "commodity_id": "com_mango",
+    "metric": "price",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 17.89,
+    "conf_lower": 16.64,
+    "conf_upper": 19.14,
+    "model": "Prophet"
+  },
+  {
+    "id": "fc_0192",
+    "commodity_id": "com_mango",
+    "metric": "yield",
+    "horizon_date": "2026-07-27",
+    "predicted_value": 63.0,
+    "conf_lower": 60.0,
+    "conf_upper": 66.0,
+    "model": "Prophet"
+  }
+]

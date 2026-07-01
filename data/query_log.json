@@ -1,0 +1,659 @@
+[
+  {
+    "id": "ql_0001",
+    "timestamp": "2026-06-29",
+    "user": "buyer2",
+    "question": "What's the effective cost of romaine right now?",
+    "intent": "margin",
+    "cost_cad": 0.036,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0002",
+    "timestamp": "2026-06-29",
+    "user": "ops_lead",
+    "question": "Forecasted yield for broccoli next 4 weeks?",
+    "intent": "forecast",
+    "cost_cad": 0.041,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0003",
+    "timestamp": "2026-06-28",
+    "user": "buyer2",
+    "question": "What quality issues have we logged on cauliflower?",
+    "intent": "quality",
+    "cost_cad": 0.01,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0004",
+    "timestamp": "2026-06-28",
+    "user": "buyer2",
+    "question": "Show me price trend for cherry tomato over 90 days",
+    "intent": "trend",
+    "cost_cad": 0.007,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0005",
+    "timestamp": "2026-06-28",
+    "user": "clinton",
+    "question": "What's driving the spinach alert?",
+    "intent": "diagnosis",
+    "cost_cad": 0.04,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0006",
+    "timestamp": "2026-06-28",
+    "user": "buyer2",
+    "question": "Teach me something about cut-lettuce shelf life",
+    "intent": "learn",
+    "cost_cad": 0.044,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0007",
+    "timestamp": "2026-06-27",
+    "user": "ops_lead",
+    "question": "Which suppliers cover Salinas leafy greens?",
+    "intent": "sourcing",
+    "cost_cad": 0.007,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0008",
+    "timestamp": "2026-06-27",
+    "user": "ops_lead",
+    "question": "What quality issues have we logged on cauliflower?",
+    "intent": "quality",
+    "cost_cad": 0.019,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0009",
+    "timestamp": "2026-06-27",
+    "user": "buyer2",
+    "question": "What's the effective cost of romaine right now?",
+    "intent": "margin",
+    "cost_cad": 0.01,
+    "used_vision": true
+  },
+  {
+    "id": "ql_0010",
+    "timestamp": "2026-06-26",
+    "user": "buyer2",
+    "question": "Is any source behind on syncing?",
+    "intent": "hub_health",
+    "cost_cad": 0.031,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0011",
+    "timestamp": "2026-06-26",
+    "user": "buyer2",
+    "question": "Compare contract rate vs market rate for carrots",
+    "intent": "margin",
+    "cost_cad": 0.021,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0012",
+    "timestamp": "2026-06-26",
+    "user": "buyer2",
+    "question": "Which suppliers cover Salinas leafy greens?",
+    "intent": "sourcing",
+    "cost_cad": 0.04,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0013",
+    "timestamp": "2026-06-25",
+    "user": "ops_lead",
+    "question": "What quality issues have we logged on cauliflower?",
+    "intent": "quality",
+    "cost_cad": 0.02,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0014",
+    "timestamp": "2026-06-24",
+    "user": "clinton",
+    "question": "Which commodities are margin-at-risk in the next month?",
+    "intent": "forecast",
+    "cost_cad": 0.017,
+    "used_vision": true
+  },
+  {
+    "id": "ql_0015",
+    "timestamp": "2026-06-24",
+    "user": "clinton",
+    "question": "Which suppliers cover Salinas leafy greens?",
+    "intent": "sourcing",
+    "cost_cad": 0.024,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0016",
+    "timestamp": "2026-06-24",
+    "user": "ops_lead",
+    "question": "How does Mexican volume affect mango pricing?",
+    "intent": "market",
+    "cost_cad": 0.005,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0017",
+    "timestamp": "2026-06-23",
+    "user": "clinton",
+    "question": "Compare contract rate vs market rate for carrots",
+    "intent": "margin",
+    "cost_cad": 0.007,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0018",
+    "timestamp": "2026-06-23",
+    "user": "ops_lead",
+    "question": "What's the effective cost of romaine right now?",
+    "intent": "margin",
+    "cost_cad": 0.045,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0019",
+    "timestamp": "2026-06-22",
+    "user": "buyer2",
+    "question": "Which suppliers cover Salinas leafy greens?",
+    "intent": "sourcing",
+    "cost_cad": 0.012,
+    "used_vision": true
+  },
+  {
+    "id": "ql_0020",
+    "timestamp": "2026-06-22",
+    "user": "buyer2",
+    "question": "Teach me something about cut-lettuce shelf life",
+    "intent": "learn",
+    "cost_cad": 0.004,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0021",
+    "timestamp": "2026-06-22",
+    "user": "clinton",
+    "question": "Which commodities are margin-at-risk in the next month?",
+    "intent": "forecast",
+    "cost_cad": 0.024,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0022",
+    "timestamp": "2026-06-22",
+    "user": "clinton",
+    "question": "What open desk notes need attention?",
+    "intent": "ops",
+    "cost_cad": 0.03,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0023",
+    "timestamp": "2026-06-21",
+    "user": "buyer2",
+    "question": "Forecasted yield for broccoli next 4 weeks?",
+    "intent": "forecast",
+    "cost_cad": 0.008,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0024",
+    "timestamp": "2026-06-20",
+    "user": "ops_lead",
+    "question": "What's the sell-through on cucumber this month?",
+    "intent": "sales",
+    "cost_cad": 0.004,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0025",
+    "timestamp": "2026-06-19",
+    "user": "clinton",
+    "question": "Teach me something about cut-lettuce shelf life",
+    "intent": "learn",
+    "cost_cad": 0.042,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0026",
+    "timestamp": "2026-06-18",
+    "user": "buyer2",
+    "question": "Show me price trend for cherry tomato over 90 days",
+    "intent": "trend",
+    "cost_cad": 0.038,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0027",
+    "timestamp": "2026-06-18",
+    "user": "buyer2",
+    "question": "What's the sell-through on cucumber this month?",
+    "intent": "sales",
+    "cost_cad": 0.026,
+    "used_vision": true
+  },
+  {
+    "id": "ql_0028",
+    "timestamp": "2026-06-18",
+    "user": "ops_lead",
+    "question": "What's driving the spinach alert?",
+    "intent": "diagnosis",
+    "cost_cad": 0.049,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0029",
+    "timestamp": "2026-06-17",
+    "user": "ops_lead",
+    "question": "Summarize this week's pulse for the exec team",
+    "intent": "briefing",
+    "cost_cad": 0.007,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0030",
+    "timestamp": "2026-06-16",
+    "user": "clinton",
+    "question": "Is this honeydew load okay to hold cold?",
+    "intent": "science",
+    "cost_cad": 0.05,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0031",
+    "timestamp": "2026-06-15",
+    "user": "clinton",
+    "question": "How does Mexican volume affect mango pricing?",
+    "intent": "market",
+    "cost_cad": 0.006,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0032",
+    "timestamp": "2026-06-15",
+    "user": "ops_lead",
+    "question": "Summarize this week's pulse for the exec team",
+    "intent": "briefing",
+    "cost_cad": 0.049,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0033",
+    "timestamp": "2026-06-15",
+    "user": "buyer2",
+    "question": "Why is broccoli margin down?",
+    "intent": "diagnosis",
+    "cost_cad": 0.044,
+    "used_vision": true
+  },
+  {
+    "id": "ql_0034",
+    "timestamp": "2026-06-15",
+    "user": "buyer2",
+    "question": "Why is broccoli margin down?",
+    "intent": "diagnosis",
+    "cost_cad": 0.006,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0035",
+    "timestamp": "2026-06-14",
+    "user": "ops_lead",
+    "question": "Show me price trend for cherry tomato over 90 days",
+    "intent": "trend",
+    "cost_cad": 0.01,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0036",
+    "timestamp": "2026-06-14",
+    "user": "clinton",
+    "question": "Forecasted yield for broccoli next 4 weeks?",
+    "intent": "forecast",
+    "cost_cad": 0.008,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0037",
+    "timestamp": "2026-06-14",
+    "user": "ops_lead",
+    "question": "Is any source behind on syncing?",
+    "intent": "hub_health",
+    "cost_cad": 0.023,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0038",
+    "timestamp": "2026-06-14",
+    "user": "clinton",
+    "question": "Compare contract rate vs market rate for carrots",
+    "intent": "margin",
+    "cost_cad": 0.03,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0039",
+    "timestamp": "2026-06-13",
+    "user": "ops_lead",
+    "question": "Which suppliers cover Salinas leafy greens?",
+    "intent": "sourcing",
+    "cost_cad": 0.025,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0040",
+    "timestamp": "2026-06-13",
+    "user": "ops_lead",
+    "question": "What's driving the spinach alert?",
+    "intent": "diagnosis",
+    "cost_cad": 0.006,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0041",
+    "timestamp": "2026-06-13",
+    "user": "ops_lead",
+    "question": "How does Mexican volume affect mango pricing?",
+    "intent": "market",
+    "cost_cad": 0.033,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0042",
+    "timestamp": "2026-06-12",
+    "user": "buyer2",
+    "question": "What's the effective cost of romaine right now?",
+    "intent": "margin",
+    "cost_cad": 0.005,
+    "used_vision": true
+  },
+  {
+    "id": "ql_0043",
+    "timestamp": "2026-06-11",
+    "user": "buyer2",
+    "question": "Forecasted yield for broccoli next 4 weeks?",
+    "intent": "forecast",
+    "cost_cad": 0.011,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0044",
+    "timestamp": "2026-06-11",
+    "user": "ops_lead",
+    "question": "What quality issues have we logged on cauliflower?",
+    "intent": "quality",
+    "cost_cad": 0.039,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0045",
+    "timestamp": "2026-06-10",
+    "user": "ops_lead",
+    "question": "What's driving the spinach alert?",
+    "intent": "diagnosis",
+    "cost_cad": 0.024,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0046",
+    "timestamp": "2026-06-10",
+    "user": "clinton",
+    "question": "Compare contract rate vs market rate for carrots",
+    "intent": "margin",
+    "cost_cad": 0.046,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0047",
+    "timestamp": "2026-06-10",
+    "user": "buyer2",
+    "question": "Summarize this week's pulse for the exec team",
+    "intent": "briefing",
+    "cost_cad": 0.049,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0048",
+    "timestamp": "2026-06-09",
+    "user": "clinton",
+    "question": "What open desk notes need attention?",
+    "intent": "ops",
+    "cost_cad": 0.005,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0049",
+    "timestamp": "2026-06-09",
+    "user": "ops_lead",
+    "question": "What's driving the spinach alert?",
+    "intent": "diagnosis",
+    "cost_cad": 0.033,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0050",
+    "timestamp": "2026-06-08",
+    "user": "clinton",
+    "question": "Which commodities are margin-at-risk in the next month?",
+    "intent": "forecast",
+    "cost_cad": 0.003,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0051",
+    "timestamp": "2026-06-07",
+    "user": "buyer2",
+    "question": "What should I watch this week?",
+    "intent": "briefing",
+    "cost_cad": 0.034,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0052",
+    "timestamp": "2026-06-07",
+    "user": "clinton",
+    "question": "Show me price trend for cherry tomato over 90 days",
+    "intent": "trend",
+    "cost_cad": 0.046,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0053",
+    "timestamp": "2026-06-07",
+    "user": "clinton",
+    "question": "Is any source behind on syncing?",
+    "intent": "hub_health",
+    "cost_cad": 0.009,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0054",
+    "timestamp": "2026-06-06",
+    "user": "buyer2",
+    "question": "Why is broccoli margin down?",
+    "intent": "diagnosis",
+    "cost_cad": 0.015,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0055",
+    "timestamp": "2026-06-06",
+    "user": "ops_lead",
+    "question": "What open desk notes need attention?",
+    "intent": "ops",
+    "cost_cad": 0.047,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0056",
+    "timestamp": "2026-06-06",
+    "user": "buyer2",
+    "question": "What quality issues have we logged on cauliflower?",
+    "intent": "quality",
+    "cost_cad": 0.01,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0057",
+    "timestamp": "2026-06-05",
+    "user": "buyer2",
+    "question": "Compare contract rate vs market rate for carrots",
+    "intent": "margin",
+    "cost_cad": 0.007,
+    "used_vision": true
+  },
+  {
+    "id": "ql_0058",
+    "timestamp": "2026-06-05",
+    "user": "clinton",
+    "question": "How does Mexican volume affect mango pricing?",
+    "intent": "market",
+    "cost_cad": 0.013,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0059",
+    "timestamp": "2026-06-05",
+    "user": "ops_lead",
+    "question": "Why is broccoli margin down?",
+    "intent": "diagnosis",
+    "cost_cad": 0.015,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0060",
+    "timestamp": "2026-06-05",
+    "user": "buyer2",
+    "question": "Which commodities are margin-at-risk in the next month?",
+    "intent": "forecast",
+    "cost_cad": 0.013,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0061",
+    "timestamp": "2026-06-04",
+    "user": "buyer2",
+    "question": "What open desk notes need attention?",
+    "intent": "ops",
+    "cost_cad": 0.007,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0062",
+    "timestamp": "2026-06-04",
+    "user": "buyer2",
+    "question": "Show me price trend for cherry tomato over 90 days",
+    "intent": "trend",
+    "cost_cad": 0.012,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0063",
+    "timestamp": "2026-06-04",
+    "user": "ops_lead",
+    "question": "Summarize this week's pulse for the exec team",
+    "intent": "briefing",
+    "cost_cad": 0.016,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0064",
+    "timestamp": "2026-06-04",
+    "user": "clinton",
+    "question": "What should I watch this week?",
+    "intent": "briefing",
+    "cost_cad": 0.011,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0065",
+    "timestamp": "2026-06-03",
+    "user": "ops_lead",
+    "question": "What's driving the spinach alert?",
+    "intent": "diagnosis",
+    "cost_cad": 0.013,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0066",
+    "timestamp": "2026-06-03",
+    "user": "clinton",
+    "question": "What's the effective cost of romaine right now?",
+    "intent": "margin",
+    "cost_cad": 0.011,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0067",
+    "timestamp": "2026-06-03",
+    "user": "clinton",
+    "question": "Is this honeydew load okay to hold cold?",
+    "intent": "science",
+    "cost_cad": 0.034,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0068",
+    "timestamp": "2026-06-03",
+    "user": "clinton",
+    "question": "What should I watch this week?",
+    "intent": "briefing",
+    "cost_cad": 0.049,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0069",
+    "timestamp": "2026-06-02",
+    "user": "ops_lead",
+    "question": "What should I watch this week?",
+    "intent": "briefing",
+    "cost_cad": 0.019,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0070",
+    "timestamp": "2026-06-02",
+    "user": "buyer2",
+    "question": "What should I watch this week?",
+    "intent": "briefing",
+    "cost_cad": 0.044,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0071",
+    "timestamp": "2026-06-01",
+    "user": "ops_lead",
+    "question": "What should I watch this week?",
+    "intent": "briefing",
+    "cost_cad": 0.035,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0072",
+    "timestamp": "2026-05-31",
+    "user": "ops_lead",
+    "question": "Compare contract rate vs market rate for carrots",
+    "intent": "margin",
+    "cost_cad": 0.01,
+    "used_vision": false
+  },
+  {
+    "id": "ql_0073",
+    "timestamp": "2026-05-31",
+    "user": "clinton",
+    "question": "Which commodities are margin-at-risk in the next month?",
+    "intent": "forecast",
+    "cost_cad": 0.017,
+    "used_vision": false
+  }
+]
