@@ -1,0 +1,58 @@
+[
+  {
+    "id": "org-salinas",
+    "name": "Salinas Valley",
+    "region": "Central Coast CA",
+    "country": "USA",
+    "season": "Apr–Nov"
+  },
+  {
+    "id": "org-yuma",
+    "name": "Yuma",
+    "region": "Arizona",
+    "country": "USA",
+    "season": "Nov–Mar"
+  },
+  {
+    "id": "org-huron",
+    "name": "Huron",
+    "region": "San Joaquin CA",
+    "country": "USA",
+    "season": "Oct–Nov"
+  },
+  {
+    "id": "org-oxnard",
+    "name": "Oxnard",
+    "region": "Ventura CA",
+    "country": "USA",
+    "season": "Dec–May"
+  },
+  {
+    "id": "org-bakersfield",
+    "name": "Bakersfield",
+    "region": "Kern CA",
+    "country": "USA",
+    "season": "May–Jun"
+  },
+  {
+    "id": "org-guanajuato",
+    "name": "Guanajuato",
+    "region": "Bajío",
+    "country": "Mexico",
+    "season": "Year-round"
+  },
+  {
+    "id": "org-imperial",
+    "name": "Imperial Valley",
+    "region": "Imperial CA",
+    "country": "USA",
+    "season": "Dec–Mar"
+  },
+  {
+    "id": "org-santamaria",
+    "name": "Santa Maria",
+    "region": "Santa Barbara CA",
+    "country": "USA",
+    "season": "May–Oct"
+  }
+]

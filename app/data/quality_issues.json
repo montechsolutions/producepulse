@@ -1,0 +1,52 @@
+[
+  {
+    "id": "qi-001",
+    "commodity_id": "com-romaine",
+    "supplier_id": "sup-taylor",
+    "date": "2026-06-28",
+    "type": "Tip burn",
+    "severity": "medium",
+    "disposition": "Downgrade",
+    "notes": "Field heat; 8% of lot affected"
+  },
+  {
+    "id": "qi-002",
+    "commodity_id": "com-broccoli",
+    "supplier_id": "sup-gonzales",
+    "date": "2026-06-27",
+    "type": "Hollow stem",
+    "severity": "low",
+    "disposition": "Accept",
+    "notes": "Within spec tolerance"
+  },
+  {
+    "id": "qi-003",
+    "commodity_id": "com-spinach",
+    "supplier_id": "sup-duda",
+    "date": "2026-06-29",
+    "type": "Yellowing",
+    "severity": "high",
+    "disposition": "Reject",
+    "notes": "Cold chain break suspected"
+  },
+  {
+    "id": "qi-004",
+    "commodity_id": "com-cilantro",
+    "supplier_id": "sup-gonzales",
+    "date": "2026-06-26",
+    "type": "Grit/soil",
+    "severity": "medium",
+    "disposition": "Rework",
+    "notes": "Extra wash cycle required"
+  },
+  {
+    "id": "qi-005",
+    "commodity_id": "com-celery",
+    "supplier_id": "sup-drivelines",
+    "date": "2026-06-25",
+    "type": "Pithiness",
+    "severity": "low",
+    "disposition": "Accept",
+    "notes": "Monitor next load"
+  }
+]

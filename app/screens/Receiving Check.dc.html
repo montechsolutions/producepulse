@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F4F0E6; --paper-panel:#FCFAF4; --dark:#1E1B16;
+  --ink:#1A1A17; --ink-soft:#4A453C; --ink-mute:#8A8272;
+  --gold:#C4922E; --gold-bright:#E0A93F; --gold-wash:#F0E4C8;
+  --line:#DDD5C4; --line-strong:#C9BFA8;
+  --good:#4A7A4E; --good-wash:#E4EDE2;
+  --watch:#C4922E; --watch-wash:#F3E8CC;
+  --risk:#B4463C; --risk-wash:#F2DDD8;
+  --science:#5B7C9E;
+  --r-sm:4px; --r-md:6px; --r-lg:8px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--paper);color:var(--ink);font-family:'Public Sans',system-ui,-apple-system,sans-serif}
+@keyframes pp-skel{0%,100%{opacity:.4}50%{opacity:.22}}
+.pp-skel{background:var(--line);border-radius:var(--r-sm);animation:pp-skel 1.4s ease-in-out infinite}
+@media (max-width:1023px){ .pp-navrail{width:72px !important} }
+@media (max-width:767px){ .pp-navrail{display:none !important} }
+</style>
+</helmet>
+<div style="display:flex;height:100vh;width:100%;overflow:hidden;background:var(--paper)">
+
+  <nav class="pp-navrail" onMouseEnter="{{ onRailEnter }}" onMouseLeave="{{ onRailLeave }}" style="flex:none;width:{{ railW }};background:var(--dark);color:#B8B0A0;display:flex;flex-direction:column;transition:width .16s ease;overflow:hidden;position:relative;z-index:20">
+    <div style="padding:32px 0 20px">
+      <div style="display:flex;align-items:center;padding:0 20px;gap:10px;min-height:32px">
+        <div style="width:32px;height:32px;border-radius:var(--r-lg);background:var(--dark);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;flex:none;padding:0 5px">
+          <dc-import name="PulseLine" hint-size="22px,12px" style="display:block;width:22px;height:12px"></dc-import>
+        </div>
+        <sc-if value="{{ expanded }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;line-height:1;white-space:nowrap;overflow:hidden">
+            <div style="font-size:16px"><span style="font:400 16px 'Public Sans',sans-serif;color:#B8B0A0">Produce</span><span style="font:500 16px 'Newsreader',Georgia,serif;color:#E8E2D4;margin-left:3px">Pulse</span></div>
+            <div style="font:500 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B8B0A0;margin-top:4px">Golden Yield</div>
+          </div>
+          <button onClick="{{ toggle }}" title="Pin panel" style="margin-left:auto;background:none;border:none;color:#B8B0A0;cursor:pointer;display:flex;padding:4px" style-hover="color:#E8E2D4">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 3v18"></path></svg>
+          </button>
+        </sc-if>
+      </div>
+    </div>
+    <sc-if value="{{ expanded }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:4px 24px 6px;font:500 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B8B0A0">Surfaces</div>
+    </sc-if>
+    <div style="display:flex;flex-direction:column;gap:1px;flex:1;min-height:0">
+      <button onClick="{{ goPulse }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Pulse</span>
+      </button>
+      <button onClick="{{ goCommodities }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"></path><path d="M10 20c5.5-2.5.8-6.4 3-10"></path><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Commodities</span>
+      </button>
+      <button onClick="{{ goSales }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"></path><path d="M16 8h-6"></path><path d="M16 12h-6"></path><path d="M14 16h-4"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Sales</span>
+      </button>
+      <button style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid var(--gold-bright);padding:11px 0 11px 26px;cursor:default;color:var(--gold-bright);text-align:left">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 2 2 4-4"></path><path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0"></path><polyline points="3.29 7 12 12 20.71 7"></polyline><line x1="12" x2="12" y1="22" y2="12"></line></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Receiving</span>
+      </button>
+      <button onClick="{{ goDiagnose }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="11.5" cy="11.5" r="2.5"></circle><path d="m13.3 13.3 2.2 2.2"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Diagnose</span>
+      </button>
+      <button onClick="{{ goAsk }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Ask</span>
+      </button>
+      <button onClick="{{ goBrief }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M16 13H8"></path><path d="M16 17H8"></path><path d="M10 9H8"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Brief</span>
+      </button>
+      <button onClick="{{ goWire }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"></path><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"></path><circle cx="12" cy="12" r="2"></circle><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"></path><path d="M19.1 4.9C23 8.8 23 15.2 19.1 19.1"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Wire</span>
+      </button>
+      <button style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:default;color:#726B5D;text-align:left">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="M12 11h4"></path><path d="M12 16h4"></path><path d="M8 11h.01"></path><path d="M8 16h.01"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Desk Notes</span>
+      </button>
+      <button onClick="{{ goSources }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19A9 3 0 0 0 21 19V5"></path><path d="M3 12A9 3 0 0 0 21 12"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Sources</span>
+      </button>
+    </div>
+    <div style="flex:none;padding:14px 0 18px">
+      <div style="display:flex;align-items:center;padding:0 20px;gap:12px">
+        <div style="width:32px;height:32px;border-radius:50%;background:#3A352C;color:#E8E2D4;display:flex;align-items:center;justify-content:center;font:500 12px 'IBM Plex Mono',monospace;flex:none">{{ userInitials }}</div>
+        <sc-if value="{{ expanded }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;line-height:1.2;white-space:nowrap;overflow:hidden">
+            <span style="font:500 13px 'Public Sans',sans-serif;color:#E8E2D4">{{ userName }}</span>
+            <span style="font:400 11px/14px 'IBM Plex Mono',monospace;color:#8A8272">{{ userRole }}</span>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </nav>
+
+  <div style="flex:1;min-width:0;display:flex;flex-direction:column;height:100vh">
+
+    <header style="flex:none;height:56px;background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:20px;padding:0 24px">
+      <div style="flex:none;min-width:120px">
+        <div style="font:500 22px/26px 'Newsreader',Georgia,serif;color:var(--ink)">Receiving Check</div>
+        <div style="font:400 12px/14px 'Public Sans',sans-serif;color:var(--ink-mute)">Golden Yield · QA / Receiving</div>
+      </div>
+      <div style="flex:1;min-width:24px;height:24px;overflow:hidden;opacity:.9">
+        <dc-import name="PulseLine" sweep="{{ true }}" hint-size="100%,24px" style="display:block;width:100%;height:100%"></dc-import>
+      </div>
+      <div style="flex:none;display:flex;align-items:center;gap:16px">
+        <sc-if value="{{ ok }}" hint-placeholder-val="{{ false }}">
+          <div style="display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:14px;background:{{ pillBg }}">
+            <span style="width:7px;height:7px;border-radius:50%;flex:none;background:{{ pillDot }}"></span>
+            <span style="font:400 13px 'Public Sans',sans-serif;color:{{ pillColor }};white-space:nowrap">{{ pillText }}</span>
+          </div>
+        </sc-if>
+        <span style="font:400 13px 'Public Sans',sans-serif;color:var(--ink-soft);white-space:nowrap">{{ userName }}</span>
+      </div>
+    </header>
+
+    <main style="flex:1;min-height:0;overflow:auto;padding:32px 24px 56px">
+      <div style="max-width:900px;margin:0 auto;width:100%;display:flex;flex-direction:column;gap:22px">
+
+        <sc-if value="{{ loading }}" hint-placeholder-val="{{ true }}">
+          <div style="display:flex;flex-direction:column;gap:22px">
+            <div class="pp-skel" style="height:20px;width:70%;border-radius:var(--r-sm)"></div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap">
+              <sc-for list="{{ skelChips }}" as="k" hint-placeholder-count="8">
+                <div class="pp-skel" style="height:30px;width:120px;border-radius:16px"></div>
+              </sc-for>
+            </div>
+            <div class="pp-skel" style="height:56px;border-radius:var(--r-md)"></div>
+            <div class="pp-skel" style="height:220px;border-radius:var(--r-md)"></div>
+            <div class="pp-skel" style="height:110px;border-radius:var(--r-md)"></div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ hasError }}" hint-placeholder-val="{{ false }}">
+          <div style="padding:56px;text-align:center;font:400 15px/23px 'Public Sans',sans-serif;color:var(--risk)">Couldn't load receiving data. <button onClick="{{ retry }}" style="background:none;border:none;color:var(--risk);text-decoration:underline;cursor:pointer;font:inherit">Retry.</button></div>
+        </sc-if>
+
+        <sc-if value="{{ ok }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;gap:22px">
+
+            <!-- Intro + picker -->
+            <div style="display:flex;flex-direction:column;gap:14px">
+              <h1 style="font:500 30px/36px 'Newsreader',Georgia,serif;color:var(--ink);margin:0">Receiving Check</h1>
+              <p style="font:400 15px/23px 'Public Sans',sans-serif;color:var(--ink-soft);margin:0;max-width:68ch">Pick an inbound commodity to get inspection guidance fused with current origin weather and the defect atlas.</p>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <sc-for list="{{ chips }}" as="ch" hint-placeholder-count="8">
+                  <button onClick="{{ ch.onClick }}" style="display:inline-flex;align-items:baseline;gap:6px;padding:7px 14px;border-radius:16px;border-width:1px;border-style:solid;cursor:pointer;border-color:{{ ch.borderColor }};background-color:{{ ch.bgColor }}" style-hover="border-color:var(--gold)">
+                    <span style="font:600 13px 'Public Sans',sans-serif;color:var(--ink)">{{ ch.name }}</span>
+                    <span style="font:400 11px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink-mute)">· {{ ch.origin }}</span>
+                  </button>
+                </sc-for>
+              </div>
+            </div>
+
+            <!-- Guidance panel -->
+            <div style="display:flex;flex-direction:column;gap:18px">
+
+              <!-- Origin signal strip -->
+              <div style="display:flex;align-items:flex-start;gap:10px;background:{{ originBg }};border:1px solid {{ originBorder }};border-radius:var(--r-md);padding:13px 16px">
+                <sc-if value="{{ hasAnomaly }}" hint-placeholder-val="{{ false }}">
+                  <span style="flex:none;color:#8A6A1E;display:flex;margin-top:1px"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path><line x1="12" x2="12" y1="9" y2="13"></line><line x1="12" x2="12.01" y1="17" y2="17"></line></svg></span>
+                </sc-if>
+                <sc-if value="{{ hasAnomaly }}" hint-placeholder-val="{{ true }}"><span style="flex:none;color:var(--ink-mute);display:flex;margin-top:1px"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 0 1 0 9Z"></path></svg></span></sc-if>
+                <div style="min-width:0">
+                  <span style="font:600 13px/19px 'Public Sans',sans-serif;color:var(--ink)">Origin signal · {{ originName }}</span>
+                  <span style="font:400 13px/19px 'Public Sans',sans-serif;color:var(--ink-soft)"> — {{ originMessage }}</span>
+                </div>
+              </div>
+
+              <!-- INSPECT NOW -->
+              <div style="display:flex;flex-direction:column;gap:10px">
+                <div style="font:600 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)">Inspect Now</div>
+
+                <sc-if value="{{ sciAvailable }}" hint-placeholder-val="{{ true }}">
+                  <div style="display:flex;flex-direction:column;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden">
+                    <sc-for list="{{ defectRows }}" as="d" hint-placeholder-count="3">
+                      <div style="background:var(--paper-panel);padding:14px 16px;display:flex;flex-direction:column;gap:8px">
+                        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+                          <dc-import name="ProvChip" kind="science" label="Defect atlas" hint-size="120px,22px" style="display:block"></dc-import>
+                          <span style="font:500 15px 'Public Sans',sans-serif;color:var(--ink)">{{ d.name }}</span>
+                          <span style="font:600 10px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.08em;padding:3px 8px;border-radius:4px;background:{{ d.sevWash }};color:{{ d.sevColor }}">{{ d.sevLabel }}</span>
+                        </div>
+                        <div style="font:400 14px/20px 'Public Sans',sans-serif;color:var(--ink-soft);padding-left:2px">{{ d.lookFor }}</div>
+                      </div>
+                    </sc-for>
+                  </div>
+                </sc-if>
+                <sc-if value="{{ sciAvailable }}" hint-placeholder-val="{{ false }}">
+                  <div style="background:var(--paper-panel);border:1px dashed var(--line-strong);border-radius:var(--r-md);padding:16px;font:400 14px/21px 'Public Sans',sans-serif;color:var(--ink-mute)">Defect atlas not yet available — general receiving checks only.</div>
+                </sc-if>
+              </div>
+
+              <!-- HOLD GUIDANCE -->
+              <div style="display:flex;flex-direction:column;gap:10px">
+                <div style="font:600 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--gold)">Hold Guidance</div>
+                <sc-if value="{{ sciAvailable }}" hint-placeholder-val="{{ true }}">
+                  <div style="background:var(--paper-panel);border:1px solid var(--line);border-left:4px solid var(--science);border-radius:var(--r-md);padding:14px 16px;display:flex;flex-direction:column;gap:10px">
+                    <div style="display:flex;flex-wrap:wrap;gap:8px">
+                      <span style="font:500 11px/16px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink-soft);background:var(--line);border-radius:3px;padding:3px 8px">{{ climactericLabel }}</span>
+                      <span style="font:500 11px/16px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink-soft);background:var(--line);border-radius:3px;padding:3px 8px">Don't hold below {{ chillThreshold }}</span>
+                      <span style="font:500 11px/16px 'IBM Plex Mono',ui-monospace,monospace;padding:3px 8px;border-radius:3px;background:{{ priorityWash }};color:{{ priorityColor }}">{{ priorityLabel }}</span>
+                    </div>
+                    <div style="font:400 14px/21px 'Public Sans',sans-serif;color:var(--ink)">{{ holdGuidance }}</div>
+                  </div>
+                </sc-if>
+                <sc-if value="{{ sciAvailable }}" hint-placeholder-val="{{ false }}">
+                  <div style="background:var(--paper-panel);border:1px dashed var(--line-strong);border-radius:var(--r-md);padding:16px;font:400 14px/21px 'Public Sans',sans-serif;color:var(--ink-mute)">No hold guidance available for this commodity yet.</div>
+                </sc-if>
+              </div>
+
+              <!-- SOURCES -->
+              <div style="display:flex;flex-direction:column;gap:10px;padding-top:6px;border-top:1px solid var(--line)">
+                <div style="font:600 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-mute)">Sources</div>
+                <div style="display:flex;gap:8px;flex-wrap:wrap">
+                  <dc-import name="ProvChip" kind="hard-signal" label="weather_signals" hint-size="150px,22px" style="display:block"></dc-import>
+                  <dc-import name="ProvChip" kind="science" label="science_profiles" hint-size="150px,22px" style="display:block"></dc-import>
+                  <dc-import name="ProvChip" kind="hard-signal" label="inbound_loads" hint-size="140px,22px" style="display:block"></dc-import>
+                </div>
+              </div>
+
+              <!-- Footer actions -->
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:14px;border-top:1px solid var(--line)">
+                <button onClick="{{ onDiagnose }}" style="display:inline-flex;align-items:center;gap:6px;background:none;border:none;cursor:pointer;padding:0;font:500 13px 'Public Sans',sans-serif;color:var(--science)" style-hover="text-decoration:underline">Diagnose a photo instead →</button>
+                <button title="PowerApps write-back — not yet wired in this mockup" style="display:inline-flex;align-items:center;gap:7px;background:var(--paper);border:1px solid var(--line-strong);border-radius:var(--r-sm);padding:8px 13px;cursor:not-allowed;font:500 13px 'Public Sans',sans-serif;color:var(--ink-mute)">
+                  <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2Z"></path><path d="M17 21v-8H7v8"></path><path d="M7 3v5h8"></path></svg>
+                  Log result <span style="font:400 11px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink-mute)">· PowerApps QA</span>
+                </button>
+              </div>
+
+            </div>
+          </div>
+        </sc-if>
+
+      </div>
+    </main>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { expanded:false, hovered:false, loading:true, error:null,
+    commodities:[], loads:[], suppliers:[], origins:[], sci:[], weather:[], users:[], sources:[], cid:null };
+
+  componentDidMount(){ this.load(); }
+
+  async load(){
+    this.setState({loading:true,error:null});
+    try{
+      const {dataLayer}=await import('../lib/dataLayer.js');
+      const g=e=>dataLayer.get(e);
+      const [commodities,loads,suppliers,origins,sci,weather,users,sources]=await Promise.all([
+        g('commodities'), g('inbound_loads'), g('suppliers'), g('origins'), g('science_profiles'), g('weather_signals'), g('users'), g('sources')
+      ]);
+      let pre=null; try{ pre=localStorage.getItem('pp_commodity_id'); }catch(e){}
+      this.setState({commodities,loads,suppliers,origins,sci,weather,users,sources,loading:false, ...(pre?{cid:pre}:{})});
+    }catch(e){ this.setState({error:String((e&&e.message)||e),loading:false}); }
+  }
+
+  pick(id){ return ()=>{ try{ localStorage.setItem('pp_commodity_id',id); }catch(e){} this.setState({cid:id}); }; }
+
+  renderVals(){
+    const st=this.state;
+    const expanded=st.expanded||st.hovered;
+    const railW=expanded?'220px':'72px';
+    const labelStyle=expanded?'opacity:1;max-width:150px;margin-left:12px':'opacity:0;max-width:0;margin-left:0';
+
+    const user=st.users[0]||null;
+    const src=st.sources;
+    const nonGreen=src.filter(s=>s.status!=='green').length;
+    const allGreen=src.length>0&&nonGreen===0;
+    const pill=allGreen?{dot:'#4A7A4E',bg:'#E4EDE2',color:'#3B6640',text:'All sources current'}
+      :{dot:'#C4922E',bg:'#F3E8CC',color:'#8A6A1E',text:nonGreen+' source'+(nonGreen===1?'':'s')+' syncing'};
+
+    const nameOf=id=>{const c=st.commodities.find(x=>x.id===id);return c?c.name:id;};
+    const supById=id=>st.suppliers.find(s=>s.id===id);
+    const originById=id=>st.origins.find(o=>o.id===id);
+
+    // eligible commodities: those with an inbound_loads row, broccoli pinned first
+    const seen=new Set();
+    const eligibleIds=[];
+    st.loads.forEach(l=>{ if(!seen.has(l.commodity_id)){ seen.add(l.commodity_id); eligibleIds.push(l.commodity_id); } });
+    const brocIdx=eligibleIds.indexOf('com-broccoli');
+    if(brocIdx>0){ eligibleIds.splice(brocIdx,1); eligibleIds.unshift('com-broccoli'); }
+
+    const chips=eligibleIds.map(id=>{
+      const load=st.loads.find(l=>l.commodity_id===id);
+      const sup=load?supById(load.supplier_id):null;
+      const org=sup?originById(sup.origin_id):null;
+      const sel=st.cid ? st.cid===id : id===eligibleIds[0];
+      return { id, name:nameOf(id), origin:org?org.name:'—',
+        borderColor: sel?'#C4922E':'#C9BFA8', bgColor: sel?'#F0E4C8':'#FCFAF4',
+        onClick:this.pick(id) };
+    });
+
+    const cid = (st.cid && eligibleIds.includes(st.cid)) ? st.cid : eligibleIds[0];
+
+    const load=st.loads.find(l=>l.commodity_id===cid)||null;
+    const sup=load?supById(load.supplier_id):null;
+    const org=sup?originById(sup.origin_id):null;
+    const sciP=st.sci.find(s=>s.commodity_id===cid)||null;
+
+    const wMatch = org ? st.weather.find(w=>w.origin_id===org.id && Array.isArray(w.impact) && w.impact.includes(cid)) : null;
+    const hasAnomaly=!!wMatch;
+    const coldNote = load ? (load.temp_ok ? 'Cold chain held in transit — temp within spec.' : 'Temp excursion flagged in transit — inspect on arrival.') : '—';
+    const originName = org ? org.name : '—';
+    const originMessage = hasAnomaly ? (wMatch.message+'  '+coldNote) : (coldNote+' No active weather signal for '+originName+'.');
+    const originBg = hasAnomaly?'var(--watch-wash)':'var(--paper-panel)';
+    const originBorder = hasAnomaly?'#E6D2A0':'var(--line)';
+
+    const sevMap={high:{l:'HIGH',c:'#B4463C',w:'#F2DDD8'},medium:{l:'MEDIUM',c:'#C4922E',w:'#F3E8CC'},low:{l:'LOW',c:'#8A8272',w:'#EDE7D9'}};
+    const sciAvailable=!!sciP;
+    const defectRows = sciAvailable ? sciP.defect_checks.map(d=>{
+      const sm=sevMap[d.severity]||sevMap.low;
+      return { name:d.name, lookFor:d.look_for, sevLabel:sm.l, sevColor:sm.c, sevWash:sm.w };
+    }) : [];
+
+    const climactericLabel = sciAvailable ? (sciP.climacteric?'Climacteric':'Non-climacteric') : '—';
+    const chillThreshold = sciAvailable ? sciP.chilling_threshold : '—';
+    const priorityLabel = sciAvailable ? (sciP.priority_run?'Run first':'Standard priority') : '—';
+    const priorityWash = sciAvailable && sciP.priority_run ? 'var(--gold-wash)' : 'var(--line)';
+    const priorityColor = sciAvailable && sciP.priority_run ? '#8A6A1E' : 'var(--ink-soft)';
+    const holdGuidance = sciAvailable ? sciP.hold_guidance : '';
+
+    return {
+      expanded, railW, labelStyle,
+      onRailEnter:()=>this.setState({hovered:true}), onRailLeave:()=>this.setState({hovered:false}),
+      toggle:()=>this.setState(s=>({expanded:!s.expanded})),
+      goPulse:()=>{ try{ window.location.href='Produce Pulse.dc.html'; }catch(e){} },
+      goCommodities:()=>{ try{ window.location.href='Commodity Detail.dc.html'; }catch(e){} },
+      goAsk:()=>{ try{ window.location.href='Ask.dc.html'; }catch(e){} },
+      goBrief:()=>{ try{ window.location.href='Brief.dc.html'; }catch(e){} },
+      goWire:()=>{ try{ window.location.href='Wire.dc.html'; }catch(e){} },
+      goSources:()=>{ try{ window.location.href='Sources.dc.html'; }catch(e){} },
+      goSales:()=>{ try{ window.location.href='Sales.dc.html'; }catch(e){} },
+      goDiagnose:()=>{ try{ window.location.href='Diagnose.dc.html'; }catch(e){} },
+      retry:()=>this.load(),
+      loading:st.loading, hasError:!!st.error, ok:!st.loading&&!st.error,
+      userName:user?user.name:'', userRole:user?user.role:'', userInitials:user?user.initials:'',
+      pillDot:pill.dot, pillBg:pill.bg, pillColor:pill.color, pillText:pill.text,
+      skelChips:[1,2,3,4,5,6,7,8],
+
+      chips,
+      hasAnomaly, originName, originMessage, originBg, originBorder,
+      sciAvailable, defectRows,
+      climactericLabel, chillThreshold, priorityLabel, priorityWash, priorityColor, holdGuidance,
+      onDiagnose:()=>{ try{ localStorage.setItem('pp_commodity_id',cid); }catch(e){} try{ window.location.href='Diagnose.dc.html'; }catch(e){} },
+    };
+  }
+}
+
+</script>
+</body>
+</html>

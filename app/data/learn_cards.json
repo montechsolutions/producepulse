@@ -1,0 +1,30 @@
+[
+  {
+    "id": "lc-001",
+    "title": "Why ethylene matters for carrots",
+    "category": "Postharvest",
+    "read_time": 2,
+    "body": "Carrots are highly sensitive to ethylene, which triggers isocoumarin and bitterness. Store away from ethylene producers like apples and tomatoes."
+  },
+  {
+    "id": "lc-002",
+    "title": "Reading a shipping-point price",
+    "category": "Markets",
+    "read_time": 3,
+    "body": "Shipping-point prices reflect FOB at origin, before freight. Terminal-market prices include downstream costs — compare like with like."
+  },
+  {
+    "id": "lc-003",
+    "title": "What bolting means for leaf yield",
+    "category": "Agronomy",
+    "read_time": 2,
+    "body": "Heat spikes push lettuce to bolt (flower early), reducing usable head weight and shifting grade mix toward smaller sizes."
+  },
+  {
+    "id": "lc-004",
+    "title": "Cold chain and cut-produce shelf life",
+    "category": "Food Safety",
+    "read_time": 3,
+    "body": "Every hour above 4°C shortens shelf life disproportionately for leafy greens. Forced-air cooling within 2 hours of harvest is critical."
+  }
+]

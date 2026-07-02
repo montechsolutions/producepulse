@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F4F0E6; --paper-panel:#FCFAF4; --dark:#1E1B16;
+  --ink:#1A1A17; --ink-soft:#4A453C; --ink-mute:#8A8272;
+  --gold:#C4922E; --gold-bright:#E0A93F; --gold-wash:#F0E4C8;
+  --line:#DDD5C4; --line-strong:#C9BFA8;
+  --good:#4A7A4E; --good-wash:#E4EDE2;
+  --watch:#C4922E; --watch-wash:#F3E8CC;
+  --risk:#B4463C; --risk-wash:#F2DDD8;
+  --science:#5B7C9E;
+  --r-sm:4px; --r-md:6px; --r-lg:8px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--paper);color:var(--ink);font-family:'Public Sans',system-ui,-apple-system,sans-serif}
+@keyframes pp-skel{0%,100%{opacity:.4}50%{opacity:.22}}
+.pp-skel{background:var(--line);border-radius:var(--r-sm);animation:pp-skel 1.4s ease-in-out infinite}
+@keyframes brief-toast{0%{opacity:0;transform:translate(-50%,10px)}12%{opacity:1;transform:translate(-50%,0)}88%{opacity:1;transform:translate(-50%,0)}100%{opacity:0;transform:translate(-50%,10px)}}
+@media (max-width:1023px){ .pp-navrail{width:72px !important} }
+@media (max-width:767px){ .pp-navrail{display:none !important} .brief-masthead-actions{position:static !important;justify-content:center;margin-bottom:18px} }
+@media print{
+  .pp-navrail, .brief-tophdr, .brief-masthead-actions{display:none !important}
+  html,body{background:#fff !important}
+  .brief-main{overflow:visible !important;padding:0 !important}
+  .brief-doc{max-width:none !important}
+  .brief-block{break-inside:avoid}
+}
+</style>
+</helmet>
+<div style="display:flex;height:100vh;width:100%;overflow:hidden;background:var(--paper)">
+
+  <nav class="pp-navrail" onMouseEnter="{{ onRailEnter }}" onMouseLeave="{{ onRailLeave }}" style="flex:none;width:{{ railW }};background:var(--dark);color:#B8B0A0;display:flex;flex-direction:column;transition:width .16s ease;overflow:hidden;position:relative;z-index:20">
+    <div style="padding:32px 0 20px">
+      <div style="display:flex;align-items:center;padding:0 20px;gap:10px;min-height:32px">
+        <div style="width:32px;height:32px;border-radius:var(--r-lg);background:var(--dark);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;flex:none;padding:0 5px">
+          <dc-import name="PulseLine" hint-size="22px,12px" style="display:block;width:22px;height:12px"></dc-import>
+        </div>
+        <sc-if value="{{ expanded }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;line-height:1;white-space:nowrap;overflow:hidden">
+            <div style="font-size:16px"><span style="font:400 16px 'Public Sans',sans-serif;color:#B8B0A0">Produce</span><span style="font:500 16px 'Newsreader',Georgia,serif;color:#E8E2D4;margin-left:3px">Pulse</span></div>
+            <div style="font:500 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B8B0A0;margin-top:4px">Golden Yield</div>
+          </div>
+          <button onClick="{{ toggle }}" title="Pin panel" style="margin-left:auto;background:none;border:none;color:#B8B0A0;cursor:pointer;display:flex;padding:4px" style-hover="color:#E8E2D4">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 3v18"></path></svg>
+          </button>
+        </sc-if>
+      </div>
+    </div>
+    <sc-if value="{{ expanded }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:4px 24px 6px;font:500 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B8B0A0">Surfaces</div>
+    </sc-if>
+    <div style="display:flex;flex-direction:column;gap:1px;flex:1;min-height:0">
+      <button onClick="{{ goPulse }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Pulse</span>
+      </button>
+      <button onClick="{{ goCommodities }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"></path><path d="M10 20c5.5-2.5.8-6.4 3-10"></path><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Commodities</span>
+      </button>
+      <button onClick="{{ goSales }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"></path><path d="M16 8h-6"></path><path d="M16 12h-6"></path><path d="M14 16h-4"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Sales</span>
+      </button>
+      <button onClick="{{ goReceiving }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 2 2 4-4"></path><path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0"></path><polyline points="3.29 7 12 12 20.71 7"></polyline><line x1="12" x2="12" y1="22" y2="12"></line></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Receiving</span>
+      </button>
+      <button onClick="{{ goDiagnose }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="11.5" cy="11.5" r="2.5"></circle><path d="m13.3 13.3 2.2 2.2"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Diagnose</span>
+      </button>
+      <button onClick="{{ goAsk }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Ask</span>
+      </button>
+      <button style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:default;color:#B8B0A0;text-align:left;{{ actBrief }}">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M16 13H8"></path><path d="M16 17H8"></path><path d="M10 9H8"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Brief</span>
+      </button>
+      <button onClick="{{ goWire }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"></path><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"></path><circle cx="12" cy="12" r="2"></circle><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"></path><path d="M19.1 4.9C23 8.8 23 15.2 19.1 19.1"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Wire</span>
+      </button>
+      <button onClick="{{ goSources }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19A9 3 0 0 0 21 19V5"></path><path d="M3 12A9 3 0 0 0 21 12"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Sources</span>
+      </button>
+    </div>
+    <div style="flex:none;padding:14px 0 18px">
+      <div style="display:flex;align-items:center;padding:0 20px;gap:12px">
+        <div style="width:32px;height:32px;border-radius:50%;background:#3A352C;color:#E8E2D4;display:flex;align-items:center;justify-content:center;font:500 12px 'IBM Plex Mono',monospace;flex:none">{{ userInitials }}</div>
+        <sc-if value="{{ expanded }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;line-height:1.2;white-space:nowrap;overflow:hidden">
+            <span style="font:500 13px 'Public Sans',sans-serif;color:#E8E2D4">{{ userName }}</span>
+            <span style="font:400 11px/14px 'IBM Plex Mono',monospace;color:#8A8272">{{ userRole }}</span>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </nav>
+
+  <div style="flex:1;min-width:0;display:flex;flex-direction:column;height:100vh">
+
+    <header class="brief-tophdr" style="flex:none;height:56px;background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:20px;padding:0 24px">
+      <div style="flex:none;min-width:120px">
+        <div style="font:500 22px/26px 'Newsreader',Georgia,serif;color:var(--ink)">{{ screenTitle }}</div>
+        <div style="font:400 12px/14px 'Public Sans',sans-serif;color:var(--ink-mute)">{{ breadcrumb }}</div>
+      </div>
+      <div style="flex:1;min-width:24px;height:24px;overflow:hidden;opacity:.9">
+        <dc-import name="PulseLine" sweep="{{ true }}" hint-size="100%,24px" style="display:block;width:100%;height:100%"></dc-import>
+      </div>
+      <div style="flex:none;display:flex;align-items:center;gap:16px">
+        <sc-if value="{{ ok }}" hint-placeholder-val="{{ false }}">
+          <div style="display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:14px;background:{{ pillBg }}">
+            <span style="width:7px;height:7px;border-radius:50%;flex:none;background:{{ pillDot }}"></span>
+            <span style="font:400 13px 'Public Sans',sans-serif;color:{{ pillColor }};white-space:nowrap">{{ pillText }}</span>
+          </div>
+          <div style="display:inline-flex;align-items:center;gap:7px">
+            <span style="width:6px;height:6px;border-radius:50%;flex:none;background:var(--good)"></span>
+            <span style="font:500 13px/18px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink-soft);white-space:nowrap">DATA FRESH · Mon Jun 29</span>
+          </div>
+        </sc-if>
+        <span style="font:400 13px 'Public Sans',sans-serif;color:var(--ink-soft);white-space:nowrap">{{ userName }}</span>
+      </div>
+    </header>
+
+    <main class="brief-main" style="flex:1;min-height:0;overflow:auto;padding:44px 32px 72px">
+      <div class="brief-doc" style="max-width:820px;margin:0 auto;width:100%;position:relative">
+
+        <sc-if value="{{ loading }}" hint-placeholder-val="{{ true }}">
+          <div style="display:flex;flex-direction:column;align-items:center;gap:14px">
+            <div class="pp-skel" style="width:200px;height:26px"></div>
+            <div class="pp-skel" style="width:160px;height:12px"></div>
+            <div class="pp-skel" style="width:100%;height:2px;margin:14px 0 20px"></div>
+            <div class="pp-skel" style="width:120px;height:22px;align-self:flex-start"></div>
+            <div class="pp-skel" style="width:100%;height:14px"></div>
+            <div class="pp-skel" style="width:96%;height:14px"></div>
+            <div class="pp-skel" style="width:70%;height:14px"></div>
+            <div class="pp-skel" style="width:100%;height:118px;border-radius:var(--r-sm);margin-top:20px"></div>
+            <div class="pp-skel" style="width:100%;height:118px;border-radius:var(--r-sm)"></div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ hasError }}" hint-placeholder-val="{{ false }}">
+          <div style="padding:64px;text-align:center;font:400 15px/23px 'Public Sans',sans-serif;color:var(--risk)">Couldn't load the weekly brief. <button onClick="{{ retry }}" style="background:none;border:none;color:var(--risk);text-decoration:underline;cursor:pointer;font:inherit">Retry.</button></div>
+        </sc-if>
+
+        <sc-if value="{{ ok }}" hint-placeholder-val="{{ false }}">
+
+          <!-- MASTHEAD -->
+          <div style="position:relative">
+            <div class="brief-masthead-actions" style="position:absolute;top:2px;right:0;display:flex;gap:8px">
+              <button onClick="{{ onExport }}" style="display:inline-flex;align-items:center;gap:7px;background:none;border:1px solid var(--line-strong);border-radius:var(--r-sm);padding:7px 12px;cursor:pointer;font:500 13px 'Public Sans',sans-serif;color:var(--ink-soft);transition:border-color .12s,color .12s" style-hover="border-color:var(--gold);color:var(--ink)">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" x2="12" y1="15" y2="3"></line></svg>
+                Export
+              </button>
+              <button onClick="{{ onShare }}" style="display:inline-flex;align-items:center;gap:7px;background:none;border:1px solid var(--line-strong);border-radius:var(--r-sm);padding:7px 12px;cursor:pointer;font:500 13px 'Public Sans',sans-serif;color:var(--ink-soft);transition:border-color .12s,color .12s" style-hover="border-color:var(--gold);color:var(--ink)">
+                <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><line x1="8.59" x2="15.42" y1="13.51" y2="17.49"></line><line x1="15.41" x2="8.59" y1="6.51" y2="10.49"></line></svg>
+                Share
+              </button>
+            </div>
+
+            <div style="text-align:center;padding-top:2px">
+              <div style="display:inline-flex;align-items:center;gap:11px">
+                <div style="width:40px;height:26px;display:flex;align-items:center;justify-content:center">
+                  <dc-import name="PulseLine" hint-size="40px,20px" style="display:block;width:40px;height:20px"></dc-import>
+                </div>
+                <div style="font-size:26px;line-height:1"><span style="font:400 26px 'Public Sans',sans-serif;color:var(--ink-soft)">Produce</span><span style="font:500 26px 'Newsreader',Georgia,serif;color:var(--ink);margin-left:4px">Pulse</span></div>
+              </div>
+              <div style="font:500 12px/16px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin-top:18px">Weekly Pulse Brief</div>
+              <div style="font:500 13px/18px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink-soft);margin-top:6px">{{ weekOf }}</div>
+            </div>
+          </div>
+
+          <div style="height:24px;opacity:.9;margin:22px 0 4px"><dc-import name="PulseLine" hint-size="100%,24px" style="display:block;width:100%;height:100%"></dc-import></div>
+
+          <!-- THIS WEEK -->
+          <section style="margin-top:34px">
+            <h2 style="font:500 26px/32px 'Newsreader',Georgia,serif;color:var(--ink);margin:0 0 16px">This week</h2>
+            <p style="font:400 16px/28px 'Public Sans',sans-serif;color:var(--ink-soft);margin:0;max-width:68ch;text-wrap:pretty">{{ summary }}</p>
+          </section>
+
+          <!-- MARGINS UNDER PRESSURE -->
+          <sc-if value="{{ hasDown }}" hint-placeholder-val="{{ true }}">
+            <section style="margin-top:48px">
+              <h2 style="font:500 26px/32px 'Newsreader',Georgia,serif;color:var(--ink);margin:0 0 6px">Margins under pressure</h2>
+              <div style="font:500 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.06em;color:var(--ink-mute);margin-bottom:18px">{{ downMeta }}</div>
+              <div style="display:flex;flex-direction:column;gap:16px">
+                <sc-for list="{{ downMovers }}" as="m" hint-placeholder-count="3">
+                  <div class="brief-block" style="background:var(--paper-panel);border:1px solid var(--line);border-left:3px solid var(--risk);border-radius:var(--r-sm);padding:20px 22px;display:flex;flex-direction:column;gap:11px">
+                    <button onClick="{{ m.onOpen }}" style="align-self:flex-start;background:none;border:none;padding:0;cursor:pointer;font:500 21px/27px 'Newsreader',Georgia,serif;color:var(--ink);text-align:left" style-hover="color:var(--gold)">{{ m.headline }}</button>
+                    <p style="font:400 15px/24px 'Public Sans',sans-serif;color:var(--ink-soft);margin:0;max-width:64ch;text-wrap:pretty">{{ m.body }}</p>
+                    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:3px">
+                      <div style="display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:8px 12px;min-width:92px">
+                        <span style="font:500 10px/13px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-mute)">Margin</span>
+                        <span style="font:500 16px/20px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink)">{{ m.marginPct }}</span>
+                      </div>
+                      <div style="display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:8px 12px;min-width:92px">
+                        <span style="font:500 10px/13px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-mute)">Eff. cost</span>
+                        <span style="font:500 16px/20px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink)">{{ m.effCost }}</span>
+                      </div>
+                      <div style="display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:8px 12px;min-width:92px">
+                        <span style="font:500 10px/13px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-mute)">Yield</span>
+                        <span style="font:500 16px/20px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink)">{{ m.yieldPct }}</span>
+                      </div>
+                      <div style="display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:8px 12px;min-width:92px">
+                        <span style="font:500 10px/13px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-mute)">{{ m.deltaLabel }}</span>
+                        <span style="font:500 16px/20px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink)"><span style="color:{{ m.deltaColor }}">{{ m.deltaArrow }}</span> {{ m.deltaVal }}</span>
+                      </div>
+                    </div>
+                  </div>
+                </sc-for>
+              </div>
+            </section>
+          </sc-if>
+
+          <!-- MARGINS IMPROVING -->
+          <sc-if value="{{ hasUp }}" hint-placeholder-val="{{ false }}">
+            <section style="margin-top:48px">
+              <h2 style="font:500 26px/32px 'Newsreader',Georgia,serif;color:var(--ink);margin:0 0 6px">Margins improving</h2>
+              <div style="font:500 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.06em;color:var(--ink-mute);margin-bottom:18px">{{ upMeta }}</div>
+              <div style="display:flex;flex-direction:column;gap:16px">
+                <sc-for list="{{ upMovers }}" as="m" hint-placeholder-count="3">
+                  <div class="brief-block" style="background:var(--paper-panel);border:1px solid var(--line);border-left:3px solid var(--good);border-radius:var(--r-sm);padding:20px 22px;display:flex;flex-direction:column;gap:11px">
+                    <button onClick="{{ m.onOpen }}" style="align-self:flex-start;background:none;border:none;padding:0;cursor:pointer;font:500 21px/27px 'Newsreader',Georgia,serif;color:var(--ink);text-align:left" style-hover="color:var(--gold)">{{ m.headline }}</button>
+                    <p style="font:400 15px/24px 'Public Sans',sans-serif;color:var(--ink-soft);margin:0;max-width:64ch;text-wrap:pretty">{{ m.body }}</p>
+                    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:3px">
+                      <div style="display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:8px 12px;min-width:92px">
+                        <span style="font:500 10px/13px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-mute)">Margin</span>
+                        <span style="font:500 16px/20px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink)">{{ m.marginPct }}</span>
+                      </div>
+                      <div style="display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:8px 12px;min-width:92px">
+                        <span style="font:500 10px/13px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-mute)">Eff. cost</span>
+                        <span style="font:500 16px/20px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink)">{{ m.effCost }}</span>
+                      </div>
+                      <div style="display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:8px 12px;min-width:92px">
+                        <span style="font:500 10px/13px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-mute)">Yield</span>
+                        <span style="font:500 16px/20px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink)">{{ m.yieldPct }}</span>
+                      </div>
+                      <div style="display:flex;flex-direction:column;gap:2px;background:var(--paper);border:1px solid var(--line);border-radius:var(--r-sm);padding:8px 12px;min-width:92px">
+                        <span style="font:500 10px/13px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-mute)">{{ m.deltaLabel }}</span>
+                        <span style="font:500 16px/20px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink)"><span style="color:{{ m.deltaColor }}">{{ m.deltaArrow }}</span> {{ m.deltaVal }}</span>
+                      </div>
+                    </div>
+                  </div>
+                </sc-for>
+              </div>
+            </section>
+          </sc-if>
+
+          <!-- FLAGGED THIS WEEK -->
+          <sc-if value="{{ hasFlagged }}" hint-placeholder-val="{{ true }}">
+            <section style="margin-top:48px">
+              <h2 style="font:500 26px/32px 'Newsreader',Georgia,serif;color:var(--ink);margin:0 0 6px">Flagged this week</h2>
+              <div style="font:500 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.06em;color:var(--ink-mute);margin-bottom:18px">{{ flaggedMeta }}</div>
+              <div style="display:flex;flex-direction:column;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-sm);overflow:hidden">
+                <sc-for list="{{ flagged }}" as="a" hint-placeholder-count="4">
+                  <button onClick="{{ a.onOpen }}" style="display:flex;align-items:center;gap:14px;width:100%;text-align:left;background:var(--paper-panel);border:none;padding:14px 16px;cursor:pointer;transition:background .12s" style-hover="background:#fff">
+                    <span style="font:500 10px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.08em;padding:3px 8px;border-radius:3px;background:{{ a.sevWash }};color:{{ a.sevColor }};flex:none;width:64px;text-align:center">{{ a.sevLabel }}</span>
+                    <span style="font:600 15px/20px 'Public Sans',sans-serif;color:var(--ink);flex:none;width:104px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ a.commodity }}</span>
+                    <span style="font:400 14px/20px 'Public Sans',sans-serif;color:var(--ink-soft);flex:1;min-width:0">{{ a.message }}</span>
+                    <span style="flex:none;color:var(--ink-mute);display:flex"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m9 18 6-6-6-6"></path></svg></span>
+                  </button>
+                </sc-for>
+              </div>
+            </section>
+          </sc-if>
+
+          <!-- FRESHNESS FOOTER -->
+          <div style="height:24px;opacity:.65;margin:52px 0 16px"><dc-import name="PulseLine" hint-size="100%,24px" style="display:block;width:100%;height:100%"></dc-import></div>
+          <div style="display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center;padding-bottom:8px">
+            <div style="font:400 12px/18px 'Public Sans',sans-serif;color:var(--ink-mute);max-width:60ch">{{ freshness }}</div>
+            <div style="font:500 12px/16px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.02em;color:var(--ink-soft)">{{ generatedLine }}</div>
+            <dc-import name="DataLayerLabel" files="pulse_briefs · margin_snapshots · alerts" hint-size="330px,16px" style="display:block"></dc-import>
+          </div>
+
+        </sc-if>
+
+        <sc-if value="{{ toastOn }}" hint-placeholder-val="{{ false }}">
+          <div style="position:fixed;bottom:32px;left:50%;z-index:60;background:var(--dark);color:#E8E2D4;border-radius:var(--r-md);padding:12px 18px;font:500 14px 'Public Sans',sans-serif;box-shadow:0 4px 12px rgba(26,26,23,.28);animation:brief-toast 2.6s ease-in-out forwards;white-space:nowrap">{{ toastMsg }}</div>
+        </sc-if>
+
+      </div>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1440,&quot;height&quot;:960},&quot;marginTarget&quot;:{&quot;editor&quot;:&quot;range&quot;,&quot;default&quot;:30,&quot;min&quot;:15,&quot;max&quot;:40,&quot;step&quot;:1,&quot;unit&quot;:&quot;%&quot;,&quot;tsType&quot;:&quot;number&quot;,&quot;section&quot;:&quot;Thresholds&quot;},&quot;showImproving&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Sections&quot;}}">
+class Component extends DCLogic {
+  state = { expanded:false, hovered:false, loading:true, error:null,
+    briefs:[], commodities:[], margins:[], yields:[], costs:[], alerts:[], sources:[], users:[],
+    toast:null };
+
+  componentDidMount(){ this.load(); }
+  async load(){
+    this.setState({loading:true,error:null});
+    try{
+      const {dataLayer}=await import('../lib/dataLayer.js');
+      const g=e=>dataLayer.get(e);
+      const [briefs,commodities,margins,yields,costs,alerts,sources,users]=await Promise.all([
+        g('pulse_briefs'),g('commodities'),g('margin_snapshots'),g('internal_yield'),g('internal_cost'),
+        dataLayer.get('alerts',{sort:{key:'rank_score',dir:'desc'}}),g('sources'),g('users')
+      ]);
+      this.setState({briefs,commodities,margins,yields,costs,alerts,sources,users,loading:false});
+    }catch(e){ this.setState({error:String((e&&e.message)||e),loading:false}); }
+  }
+
+  money(n){ return '$'+Number(n).toFixed(2); }
+  showToast(msg){
+    if(this._tt) clearTimeout(this._tt);
+    this.setState({toast:msg});
+    this._tt=setTimeout(()=>this.setState({toast:null}),2500);
+  }
+  goCommodity(id){ try{ localStorage.setItem('pp_commodity_id',id); window.location.href='Commodity Detail.dc.html'; }catch(e){} }
+  goAlert(seed){ try{ localStorage.setItem('pp_ask_seed',seed); window.location.href='Ask.dc.html'; }catch(e){} }
+
+  renderVals(){
+    const st=this.state;
+    const expanded=st.expanded||st.hovered;
+    const railW=expanded?'220px':'72px';
+    const labelStyle=expanded?'opacity:1;max-width:150px;margin-left:12px':'opacity:0;max-width:0;margin-left:0';
+
+    const user=st.users[0]||null;
+    const src=st.sources;
+    const nonGreen=src.filter(s=>s.status!=='green').length;
+    const allGreen=src.length>0&&nonGreen===0;
+    const pill=allGreen?{dot:'#4A7A4E',bg:'#E4EDE2',color:'#3B6640',text:'All sources current'}
+      :{dot:'#C4922E',bg:'#F3E8CC',color:'#8A6A1E',text:nonGreen+' source'+(nonGreen===1?'':'s')+' syncing'};
+
+    const target=this.props.marginTarget ?? 30;
+    const showImproving=this.props.showImproving ?? true;
+
+    const commodities=st.commodities, margins=st.margins, yields=st.yields, costs=st.costs;
+    const nameOf=id=>{const c=commodities.find(x=>x.id===id);return c?c.name:id;};
+    const unitOf=id=>{const c=commodities.find(x=>x.id===id);return c?c.unit:'';};
+    const yieldOf=id=>yields.find(y=>y.commodity_id===id)||null;
+    const costOf=id=>costs.find(c=>c.commodity_id===id)||null;
+
+    const brief=st.briefs[0]||null;
+    const summary=brief?brief.summary:'';
+    const sections=brief&&Array.isArray(brief.sections)?brief.sections:[];
+    // match a narrative section to a commodity by name mention
+    const sectionFor=id=>{
+      const nm=(nameOf(id)||'').toLowerCase();
+      if(!nm) return null;
+      return sections.find(s=>((s.heading||'')+' '+(s.body||'')).toLowerCase().includes(nm))||null;
+    };
+
+    const trendWord={down:'softened',up:'firmed',flat:'held'};
+    const buildMover=(m)=>{
+      const id=m.commodity_id;
+      const unit=unitOf(id);
+      const yr=yieldOf(id), cs=costOf(id);
+      const yieldPct=yr?yr.yield_pct:null;
+      const eff=(cs&&yieldPct)? (cs.total_cost/(yieldPct/100)) : (cs?cs.total_cost:null);
+      const gap=(m.margin_pct-target);
+      const isUp=m.trend==='up';
+      const sec=sectionFor(id);
+      let headline, body;
+      if(sec){
+        headline=sec.heading;
+        body=sec.body;
+      } else {
+        headline=nameOf(id);
+        if(isUp){
+          body='Margin '+trendWord.up+' to '+m.margin_pct+'%'+(eff!=null?('; effective cost holding near '+this.money(eff)+' / '+unit):'')+(yieldPct!=null?(' on '+yieldPct+'% yield.'):'.');
+        } else {
+          const yg=(yr&&yr.target_pct!=null)?(yr.target_pct-yieldPct):null;
+          body='Margin '+trendWord.down+' to '+m.margin_pct+'%'+(eff!=null?('; effective cost '+this.money(eff)+' / '+unit):'')+(yieldPct!=null?(' against '+yieldPct+'% yield'+(yg&&yg>0?(' — '+yg+' pts under the '+yr.target_pct+'% target'):'')+'.'):'.');
+        }
+      }
+      return {
+        headline, body,
+        marginPct:m.margin_pct+'%',
+        effCost:eff!=null?(this.money(eff)+' / '+unit):'—',
+        yieldPct:yieldPct!=null?(yieldPct+'%'):'—',
+        deltaLabel:'vs '+target+'%',
+        deltaVal:(gap>=0?'+':'')+gap.toFixed(1)+' pts',
+        deltaArrow:isUp?'▲':'▼',
+        deltaColor:isUp?'var(--good)':'var(--risk)',
+        onOpen:()=>this.goCommodity(id),
+      };
+    };
+
+    const downRaw=margins.filter(m=>m.trend==='down').sort((a,b)=>a.margin_pct-b.margin_pct);
+    const upRaw=margins.filter(m=>m.trend==='up').sort((a,b)=>b.margin_pct-a.margin_pct);
+    const downMovers=downRaw.map(buildMover);
+    const upMovers=showImproving?upRaw.map(buildMover):[];
+
+    const sevMap={high:{label:'HIGH',color:'#B4463C',wash:'#F2DDD8'},medium:{label:'MEDIUM',color:'#8A6A1E',wash:'#F3E8CC'},low:{label:'LOW',color:'#6E6656',wash:'#EDE7D9'}};
+    const flaggedRaw=st.alerts.filter(a=>a.status!=='resolved');
+    const flagged=flaggedRaw.map(a=>{const s=sevMap[a.severity]||sevMap.low;
+      return {sevLabel:s.label,sevColor:s.color,sevWash:s.wash,commodity:a.commodity,message:a.message,onOpen:()=>this.goAlert(a.ask_seed)};});
+
+    const stale=src.filter(s=>s.status!=='green');
+    const freshness=stale.length
+      ? 'Sources current as of Mon Jun 29, 06:55 — '+stale.map(s=>s.name).join(', ')+' still syncing.'
+      : 'All sources current as of Mon Jun 29, 06:55.';
+
+    return {
+      expanded, railW, labelStyle,
+      onRailEnter:()=>this.setState({hovered:true}), onRailLeave:()=>this.setState({hovered:false}),
+      toggle:()=>this.setState(s=>({expanded:!s.expanded})),
+      goPulse:()=>{ try{ window.location.href='Produce Pulse.dc.html'; }catch(e){} },
+      goCommodities:()=>{ try{ window.location.href='Commodity Detail.dc.html'; }catch(e){} },
+      goAsk:()=>{ try{ window.location.href='Ask.dc.html'; }catch(e){} },
+      goSources:()=>{ try{ window.location.href='Sources.dc.html'; }catch(e){} },
+      goWire:()=>{ try{ window.location.href='Wire.dc.html'; }catch(e){} },
+      goReceiving:()=>{ try{ window.location.href='Receiving Check.dc.html'; }catch(e){} },
+      goSales:()=>{ try{ window.location.href='Sales.dc.html'; }catch(e){} },
+      goDiagnose:()=>{ try{ window.location.href='Diagnose.dc.html'; }catch(e){} },
+      actBrief:'border-left-color:#E0A93F;color:#E0A93F',
+      retry:()=>this.load(),
+      loading:st.loading, hasError:!!st.error, ok:!st.loading&&!st.error,
+      screenTitle:'Brief', breadcrumb:'Golden Yield · Langley High Care',
+      userName:user?user.name:'', userRole:user?user.role:'', userInitials:user?user.initials:'',
+      pillDot:pill.dot, pillBg:pill.bg, pillColor:pill.color, pillText:pill.text,
+      weekOf:'Week of Jun 29, 2026',
+      summary,
+      downMovers, hasDown:downMovers.length>0, downMeta:downMovers.length+' commodit'+(downMovers.length===1?'y':'ies')+' trending down',
+      upMovers, hasUp:upMovers.length>0, upMeta:upMovers.length+' commodit'+(upMovers.length===1?'y':'ies')+' trending up',
+      flagged, hasFlagged:flagged.length>0, flaggedMeta:flagged.length+' active alert'+(flagged.length===1?'':'s')+' · op_alert + ml_alert',
+      freshness, generatedLine:'Generated Jun 29, 2026 · Produce Pulse',
+      onExport:()=>this.showToast('Export coming soon'),
+      onShare:()=>this.showToast('Share coming soon'),
+      toastOn:!!st.toast, toastMsg:st.toast||'',
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,272 @@
+[
+  {
+    "id": "sci-001",
+    "commodity_id": "com-romaine",
+    "optimal_temp": "0–1°C",
+    "shelf_life_days": 14,
+    "ethylene": "Low sensitivity",
+    "key_factors": "Maintain 95% RH; avoid ethylene from fruit; russet spotting at CO2 >2%.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–0.5°C",
+    "priority_run": false,
+    "hold_guidance": "Non-climacteric — quality is fixed at harvest and only declines from here. Not chill-sensitive; hold at 0–1°C, keep above –0.5°C to avoid freeze injury. Standard priority; 14-day shelf clock started at harvest.",
+    "defect_checks": [
+      { "name": "Russet spotting", "severity": "medium", "look_for": "Brown-tan pinpoint spots along the midrib, worsened by ethylene exposure and CO2 buildup — check midribs under bright light." },
+      { "name": "Pink rib", "severity": "medium", "look_for": "Internal pink-to-brown discoloration from heat stress or over-maturity — slice a few heads and check the rib interior." },
+      { "name": "Tip burn", "severity": "low", "look_for": "Marginal leaf browning from calcium deficiency or rapid growth — scan outer leaf edges for crisp, necrotic tips." }
+    ]
+  },
+  {
+    "id": "sci-002",
+    "commodity_id": "com-iceberg",
+    "optimal_temp": "0–2°C",
+    "shelf_life_days": 14,
+    "ethylene": "Low",
+    "key_factors": "Maintain cold chain and high humidity; minimize mechanical damage.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–0.5°C",
+    "priority_run": false,
+    "hold_guidance": "Non-climacteric. Not chill-sensitive; hold at 0–2°C, keep above –0.5°C. Standard priority — minimize handling to avoid rib bruising.",
+    "defect_checks": [
+      { "name": "Pink rib", "severity": "medium", "look_for": "Heat-stress browning in the core — cut a head open and check the core tissue for discoloration." },
+      { "name": "Vein streaking / bruising", "severity": "medium", "look_for": "Physical impact damage from transit — press outer leaves gently and check for translucent, watery patches." },
+      { "name": "Butt rot", "severity": "high", "look_for": "Bacterial soft rot at the stem end under humidity and bruising — check the stem base for slimy, brown tissue and off odor." }
+    ]
+  },
+  {
+    "id": "sci-003",
+    "commodity_id": "com-greenleaf",
+    "optimal_temp": "0–2°C",
+    "shelf_life_days": 14,
+    "ethylene": "Low",
+    "key_factors": "Maintain cold chain and high humidity; minimize mechanical damage.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–0.5°C",
+    "priority_run": false,
+    "hold_guidance": "Non-climacteric. Hold at 0–2°C, keep above –0.5°C. Standard priority; 14-day shelf clock started at harvest.",
+    "defect_checks": [
+      { "name": "Tip burn", "severity": "medium", "look_for": "Marginal necrosis from calcium deficiency — inspect leaf margins for brown, crisp edges." },
+      { "name": "Slimy soft rot", "severity": "high", "look_for": "Bacterial rot from bruising or a warm chain — check cut or broken leaf edges for translucency and odor." },
+      { "name": "Wilting", "severity": "low", "look_for": "Turgor loss from delayed cooling — flex leaves and check for limpness." }
+    ]
+  },
+  {
+    "id": "sci-004",
+    "commodity_id": "com-spinach",
+    "optimal_temp": "0°C",
+    "shelf_life_days": 12,
+    "ethylene": "Low",
+    "key_factors": "Highly perishable; rapid respiration; forced-air cool within 2h of harvest.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–0.3°C",
+    "priority_run": true,
+    "hold_guidance": "Non-climacteric, high respiration — run this load first and confirm forced-air cooling happened within 2h of harvest. Hold at 0°C, keep above –0.3°C. 12-day shelf clock is tight.",
+    "defect_checks": [
+      { "name": "Yellowing", "severity": "high", "look_for": "Chlorosis from respiration heat buildup or delayed cooling — check leaf color for pale or yellow patches against vibrant green." },
+      { "name": "Bacterial soft rot / slime", "severity": "high", "look_for": "Warm chain plus bruising — check the bag for excess moisture, slimy leaves, and off odor." },
+      { "name": "Wilting", "severity": "medium", "look_for": "Moisture loss from delayed forced-air cooling — pinch leaves and check crispness." }
+    ]
+  },
+  {
+    "id": "sci-005",
+    "commodity_id": "com-springmix",
+    "optimal_temp": "0–2°C",
+    "shelf_life_days": 14,
+    "ethylene": "Low",
+    "key_factors": "Maintain cold chain and high humidity; minimize mechanical damage.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–0.3°C",
+    "priority_run": true,
+    "hold_guidance": "Non-climacteric, high respiration (cut leaf) — run this load first. Hold at 0–2°C, keep above –0.3°C to avoid pinking at cut edges.",
+    "defect_checks": [
+      { "name": "Pinking / browning at cut edges", "severity": "medium", "look_for": "Oxidation from age or temperature abuse — check cut edges for pink or brown discoloration." },
+      { "name": "Slime pocket", "severity": "high", "look_for": "Condensation plus bruised-leaf bacterial growth — check the bag bottom for liquid pooling and odor." },
+      { "name": "Wilting", "severity": "medium", "look_for": "Moisture loss — check leaf turgor for limpness." }
+    ]
+  },
+  {
+    "id": "sci-006",
+    "commodity_id": "com-kale",
+    "optimal_temp": "0–2°C",
+    "shelf_life_days": 14,
+    "ethylene": "Low",
+    "key_factors": "Maintain cold chain and high humidity; minimize mechanical damage.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–1.5°C",
+    "priority_run": false,
+    "hold_guidance": "Non-climacteric, cold-hardy. Hold at 0–2°C, keep above –1.5°C. Standard priority; 14-day shelf clock.",
+    "defect_checks": [
+      { "name": "Yellowing of outer leaves", "severity": "medium", "look_for": "Over-maturity or ethylene exposure — check outer leaves for yellow tint." },
+      { "name": "Wilting", "severity": "low", "look_for": "Moisture loss — check leaf and stem turgor." },
+      { "name": "Insect damage", "severity": "low", "look_for": "Field pest activity — check leaf surface for chew marks or frass." }
+    ]
+  },
+  {
+    "id": "sci-007",
+    "commodity_id": "com-arugula",
+    "optimal_temp": "0–2°C",
+    "shelf_life_days": 14,
+    "ethylene": "Low",
+    "key_factors": "Maintain cold chain and high humidity; minimize mechanical damage.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–0.3°C",
+    "priority_run": true,
+    "hold_guidance": "Non-climacteric, high respiration (baby leaf) — run this load first. Hold at 0–2°C, keep above –0.3°C; yellows fast if the chain breaks.",
+    "defect_checks": [
+      { "name": "Yellowing", "severity": "high", "look_for": "Respiration or ethylene exposure — check for yellowed leaves within the bag." },
+      { "name": "Slime / decay", "severity": "high", "look_for": "Bacterial rot — check the bag for liquid pooling and off odor." },
+      { "name": "Wilting", "severity": "medium", "look_for": "Moisture and turgor loss — check leaf crispness." }
+    ]
+  },
+  {
+    "id": "sci-008",
+    "commodity_id": "com-carrots",
+    "optimal_temp": "0°C",
+    "shelf_life_days": 120,
+    "ethylene": "High sensitivity",
+    "key_factors": "Ethylene induces bitterness (isocoumarin); keep away from apples/pears; 98% RH.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–1.5°C",
+    "priority_run": false,
+    "hold_guidance": "Non-climacteric, very cold-hardy — standard priority. Hold at 0°C, keep above –1.5°C; keep away from ethylene sources (apples, pears) to prevent bitterness.",
+    "defect_checks": [
+      { "name": "Bitterness (isocoumarin)", "severity": "medium", "look_for": "Ethylene exposure triggers terpenoid buildup — taste-test a sample and note musty or bitter off-flavor." },
+      { "name": "Splitting / cracking", "severity": "low", "look_for": "Growth stress or rough handling — visually inspect roots for longitudinal cracks." },
+      { "name": "Wilting / rubbery texture", "severity": "medium", "look_for": "Moisture loss in storage — flex a root and check for limpness vs. a clean snap." }
+    ]
+  },
+  {
+    "id": "sci-009",
+    "commodity_id": "com-broccoli",
+    "optimal_temp": "0°C",
+    "shelf_life_days": 14,
+    "ethylene": "Moderate sensitivity",
+    "key_factors": "High respiration rate; icing or vacuum cooling; yellowing accelerates above 4°C.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–0.5°C",
+    "priority_run": true,
+    "hold_guidance": "Non-climacteric, high respiration — run this load first; ice or vacuum-cool immediately. Hold at 0°C, keep above –0.5°C; yellowing accelerates above 4°C.",
+    "defect_checks": [
+      { "name": "Yellowing of florets", "severity": "high", "look_for": "Over-maturity or a warm chain — check crown color for any yellow bud break." },
+      { "name": "Hollow stem", "severity": "low", "look_for": "Rapid growth or nitrogen imbalance in the field — slice the stem and check for a hollow core." },
+      { "name": "Floret shatter / bract wilting", "severity": "medium", "look_for": "Moisture loss or physical damage — check floret firmness and freshness of the stem cut." }
+    ]
+  },
+  {
+    "id": "sci-010",
+    "commodity_id": "com-cauliflower",
+    "optimal_temp": "0–2°C",
+    "shelf_life_days": 14,
+    "ethylene": "Low",
+    "key_factors": "Maintain cold chain and high humidity; minimize mechanical damage.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–0.5°C",
+    "priority_run": false,
+    "hold_guidance": "Non-climacteric. Hold at 0–2°C, keep above –0.5°C. Standard priority.",
+    "defect_checks": [
+      { "name": "Curd browning / bruising", "severity": "medium", "look_for": "Mechanical damage or ethylene exposure — inspect the curd surface for brown speckling." },
+      { "name": "Riceyness (loose curd)", "severity": "low", "look_for": "Over-maturity in the field — check curd texture for a granular, loose surface." },
+      { "name": "Wrapper-leaf yellowing", "severity": "low", "look_for": "Aging jacket leaves — check wrapper leaves for yellowing or wilt; the curd itself should stay white." }
+    ]
+  },
+  {
+    "id": "sci-011",
+    "commodity_id": "com-cabbage",
+    "optimal_temp": "0–2°C",
+    "shelf_life_days": 14,
+    "ethylene": "Low",
+    "key_factors": "Maintain cold chain and high humidity; minimize mechanical damage.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–1.5°C",
+    "priority_run": false,
+    "hold_guidance": "Non-climacteric, very cold-hardy — standard priority, long shelf life. Hold at 0–2°C, keep above –1.5°C.",
+    "defect_checks": [
+      { "name": "Core splitting", "severity": "low", "look_for": "Over-maturity or growth stress — check the core for radial cracks." },
+      { "name": "Soft rot at core", "severity": "high", "look_for": "Bacterial decay from damage or heat — press the core and check for mushy, wet tissue and odor." },
+      { "name": "Outer-leaf discoloration", "severity": "low", "look_for": "Field weathering — strip the outer leaf and check the head underneath." }
+    ]
+  },
+  {
+    "id": "sci-012",
+    "commodity_id": "com-redonion",
+    "optimal_temp": "0–2°C",
+    "shelf_life_days": 14,
+    "ethylene": "Low",
+    "key_factors": "Maintain cold chain and high humidity; minimize mechanical damage.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–1°C",
+    "priority_run": false,
+    "hold_guidance": "Non-climacteric, cures well — standard priority. Hold at 0–2°C, keep above –1°C; low humidity preferred to prevent neck rot.",
+    "defect_checks": [
+      { "name": "Sprouting", "severity": "medium", "look_for": "Inadequate curing or warm storage — check the neck for green sprout emergence." },
+      { "name": "Neck rot / soft rot", "severity": "high", "look_for": "Moisture or poor curing — press the neck and check for soft, watery decay and odor." },
+      { "name": "Sunscald / bleaching", "severity": "low", "look_for": "Field sun exposure before harvest — check outer skin for bleached, papery patches." }
+    ]
+  },
+  {
+    "id": "sci-013",
+    "commodity_id": "com-celery",
+    "optimal_temp": "0°C",
+    "shelf_life_days": 30,
+    "ethylene": "Moderate",
+    "key_factors": "Prone to pithiness and wilting; high RH essential; avoid freezing.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–0.5°C",
+    "priority_run": false,
+    "hold_guidance": "Non-climacteric. Hold at 0°C; keep above –0.5°C — celery freezes easily and turns pithy. Standard priority; 30-day shelf clock.",
+    "defect_checks": [
+      { "name": "Pithiness", "severity": "medium", "look_for": "Hollow, spongy petioles from heat stress or age — snap a rib and check for a hollow, fibrous core." },
+      { "name": "Wilting / rubbery texture", "severity": "medium", "look_for": "Moisture loss — flex outer ribs and check for limpness." },
+      { "name": "Blackheart", "severity": "low", "look_for": "Calcium-deficiency internal browning — cut the base and check inner petioles for dark tissue." }
+    ]
+  },
+  {
+    "id": "sci-014",
+    "commodity_id": "com-bellpepper",
+    "optimal_temp": "7–10°C",
+    "shelf_life_days": 14,
+    "ethylene": "Low",
+    "key_factors": "Chill-sensitive — do not hold below 7°C; minimize mechanical damage.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "7°C",
+    "priority_run": false,
+    "hold_guidance": "Non-climacteric but chill-sensitive — do not hold below 7°C or pitting develops within days. Hold at 7–10°C. Standard priority.",
+    "defect_checks": [
+      { "name": "Chilling injury (pitting)", "severity": "medium", "look_for": "Stored too cold — check skin for sunken, pitted lesions." },
+      { "name": "Stem-end decay", "severity": "high", "look_for": "Bruising or moisture at the calyx — check the stem attachment for soft, dark tissue." },
+      { "name": "Shriveling", "severity": "low", "look_for": "Moisture loss — check skin for wrinkling and softness." }
+    ]
+  },
+  {
+    "id": "sci-015",
+    "commodity_id": "com-cilantro",
+    "optimal_temp": "0–2°C",
+    "shelf_life_days": 14,
+    "ethylene": "Low",
+    "key_factors": "Maintain cold chain and high humidity; minimize mechanical damage.",
+    "source_ref": "Postharvest Technology (UC Davis) · retrieved (RAG), not re-synthesized",
+    "climacteric": false,
+    "chilling_threshold": "–0.3°C",
+    "priority_run": true,
+    "hold_guidance": "Non-climacteric, high respiration — run this load first. Hold at 0–2°C, keep above –0.3°C; yellows fast if the chain breaks.",
+    "defect_checks": [
+      { "name": "Yellowing", "severity": "high", "look_for": "Ethylene exposure or over-maturity — check leaves for yellow tint." },
+      { "name": "Slime / decay", "severity": "high", "look_for": "Bacterial rot from moisture or bruising — check the bunch base and odor." },
+      { "name": "Wilting", "severity": "medium", "look_for": "Moisture loss — check leaf turgor." }
+    ]
+  }
+]

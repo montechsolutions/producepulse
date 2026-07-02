@@ -1,0 +1,38 @@
+[
+  {
+    "id": "cq-001",
+    "question": "What is driving the broccoli price forecast?",
+    "category": "Markets",
+    "answer_ref": "al-002"
+  },
+  {
+    "id": "cq-002",
+    "question": "Where is my biggest margin risk this week?",
+    "category": "Margin",
+    "answer_ref": "brief-2026-06-29"
+  },
+  {
+    "id": "cq-003",
+    "question": "Why was the spinach lot rejected?",
+    "category": "Quality",
+    "answer_ref": "al-001"
+  },
+  {
+    "id": "cq-004",
+    "question": "How is Salinas heat affecting leaf yield?",
+    "category": "Operations",
+    "answer_ref": "al-003"
+  },
+  {
+    "id": "cq-005",
+    "question": "What inbound loads are delayed?",
+    "category": "Receiving",
+    "answer_ref": "al-004"
+  },
+  {
+    "id": "cq-006",
+    "question": "Which inventory is aging out?",
+    "category": "Inventory",
+    "answer_ref": "al-006"
+  }
+]

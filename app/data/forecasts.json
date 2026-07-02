@@ -1,0 +1,302 @@
+[
+  {
+    "id": "fc-001",
+    "commodity_id": "com-romaine",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 17.05,
+    "unit": "$/CS",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-002",
+    "commodity_id": "com-romaine",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 186.35,
+    "unit": "CS",
+    "confidence": "low",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-003",
+    "commodity_id": "com-iceberg",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 15.94,
+    "unit": "$/CS",
+    "confidence": "high",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-004",
+    "commodity_id": "com-iceberg",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 256.42,
+    "unit": "CS",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-005",
+    "commodity_id": "com-greenleaf",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 17.22,
+    "unit": "$/CS",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-006",
+    "commodity_id": "com-greenleaf",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 63.08,
+    "unit": "CS",
+    "confidence": "low",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-007",
+    "commodity_id": "com-spinach",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 1.71,
+    "unit": "$/LB",
+    "confidence": "high",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-008",
+    "commodity_id": "com-spinach",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 75.82,
+    "unit": "LB",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-009",
+    "commodity_id": "com-springmix",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 2.04,
+    "unit": "$/LB",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-010",
+    "commodity_id": "com-springmix",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 95.97,
+    "unit": "LB",
+    "confidence": "low",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-011",
+    "commodity_id": "com-kale",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 16.03,
+    "unit": "$/CS",
+    "confidence": "high",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-012",
+    "commodity_id": "com-kale",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 63.27,
+    "unit": "CS",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-013",
+    "commodity_id": "com-arugula",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 2.39,
+    "unit": "$/LB",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-014",
+    "commodity_id": "com-arugula",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 95.57,
+    "unit": "LB",
+    "confidence": "low",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-015",
+    "commodity_id": "com-carrots",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 0.44,
+    "unit": "$/LB",
+    "confidence": "high",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-016",
+    "commodity_id": "com-carrots",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 125.69,
+    "unit": "LB",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-017",
+    "commodity_id": "com-broccoli",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 23.1,
+    "unit": "$/CS",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-018",
+    "commodity_id": "com-broccoli",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 95.51,
+    "unit": "CS",
+    "confidence": "low",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-019",
+    "commodity_id": "com-cauliflower",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 23.28,
+    "unit": "$/CS",
+    "confidence": "high",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-020",
+    "commodity_id": "com-cauliflower",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 257.29,
+    "unit": "CS",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-021",
+    "commodity_id": "com-cabbage",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 11.22,
+    "unit": "$/CS",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-022",
+    "commodity_id": "com-cabbage",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 180.54,
+    "unit": "CS",
+    "confidence": "low",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-023",
+    "commodity_id": "com-redonion",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 0.43,
+    "unit": "$/LB",
+    "confidence": "high",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-024",
+    "commodity_id": "com-redonion",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 109.58,
+    "unit": "LB",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-025",
+    "commodity_id": "com-celery",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 28.91,
+    "unit": "$/CS",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-026",
+    "commodity_id": "com-celery",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 123.5,
+    "unit": "CS",
+    "confidence": "low",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-027",
+    "commodity_id": "com-bellpepper",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 17.36,
+    "unit": "$/CS",
+    "confidence": "high",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-028",
+    "commodity_id": "com-bellpepper",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 198.78,
+    "unit": "CS",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-029",
+    "commodity_id": "com-cilantro",
+    "horizon": "14d",
+    "metric": "price",
+    "value": 14.15,
+    "unit": "$/CS",
+    "confidence": "medium",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  },
+  {
+    "id": "fc-030",
+    "commodity_id": "com-cilantro",
+    "horizon": "14d",
+    "metric": "demand",
+    "value": 209.01,
+    "unit": "CS",
+    "confidence": "low",
+    "generated_at": "2026-06-28T07:30:00.000Z"
+  }
+]

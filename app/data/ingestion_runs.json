@@ -1,0 +1,272 @@
+[
+  {
+    "id": "run-001",
+    "source_id": "src-usda-terminal",
+    "started_at": "2026-06-29T05:30:00.000Z",
+    "finished_at": "2026-06-29T05:34:14.000Z",
+    "status": "success",
+    "rows": 2490,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-002",
+    "source_id": "src-usda-terminal",
+    "started_at": "2026-06-28T05:30:00.000Z",
+    "finished_at": "2026-06-28T05:34:20.000Z",
+    "status": "success",
+    "rows": 2316,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-003",
+    "source_id": "src-usda-terminal",
+    "started_at": "2026-06-27T05:30:00.000Z",
+    "finished_at": "2026-06-27T05:37:56.000Z",
+    "status": "success",
+    "rows": 1890,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-004",
+    "source_id": "src-shipping-point",
+    "started_at": "2026-06-29T04:30:00.000Z",
+    "finished_at": "2026-06-29T04:35:02.000Z",
+    "status": "success",
+    "rows": 1279,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-005",
+    "source_id": "src-shipping-point",
+    "started_at": "2026-06-28T04:30:00.000Z",
+    "finished_at": "2026-06-28T04:37:46.000Z",
+    "status": "success",
+    "rows": 1670,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-006",
+    "source_id": "src-shipping-point",
+    "started_at": "2026-06-27T04:30:00.000Z",
+    "finished_at": "2026-06-27T04:34:52.000Z",
+    "status": "success",
+    "rows": 1734,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-007",
+    "source_id": "src-mx-customs",
+    "started_at": "2026-06-28T00:30:00.000Z",
+    "finished_at": "2026-06-28T00:36:15.000Z",
+    "status": "partial",
+    "rows": 338,
+    "notes": "Upstream file delayed; partial load"
+  },
+  {
+    "id": "run-008",
+    "source_id": "src-mx-customs",
+    "started_at": "2026-06-27T00:30:00.000Z",
+    "finished_at": "2026-06-27T00:36:59.000Z",
+    "status": "success",
+    "rows": 300,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-009",
+    "source_id": "src-mx-customs",
+    "started_at": "2026-06-26T00:30:00.000Z",
+    "finished_at": "2026-06-26T00:33:34.000Z",
+    "status": "success",
+    "rows": 272,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-010",
+    "source_id": "src-noaa",
+    "started_at": "2026-06-29T06:30:00.000Z",
+    "finished_at": "2026-06-29T06:35:52.000Z",
+    "status": "success",
+    "rows": 10182,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-011",
+    "source_id": "src-noaa",
+    "started_at": "2026-06-28T06:30:00.000Z",
+    "finished_at": "2026-06-28T06:37:57.000Z",
+    "status": "success",
+    "rows": 6891,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-012",
+    "source_id": "src-noaa",
+    "started_at": "2026-06-27T06:30:00.000Z",
+    "finished_at": "2026-06-27T06:32:48.000Z",
+    "status": "success",
+    "rows": 6679,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-013",
+    "source_id": "src-gdd",
+    "started_at": "2026-06-29T03:30:00.000Z",
+    "finished_at": "2026-06-29T03:34:34.000Z",
+    "status": "success",
+    "rows": 1133,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-014",
+    "source_id": "src-gdd",
+    "started_at": "2026-06-28T03:30:00.000Z",
+    "finished_at": "2026-06-28T03:35:57.000Z",
+    "status": "success",
+    "rows": 986,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-015",
+    "source_id": "src-gdd",
+    "started_at": "2026-06-27T03:30:00.000Z",
+    "finished_at": "2026-06-27T03:35:29.000Z",
+    "status": "success",
+    "rows": 1148,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-016",
+    "source_id": "src-erp",
+    "started_at": "2026-06-29T06:55:00.000Z",
+    "finished_at": "2026-06-29T07:02:55.000Z",
+    "status": "success",
+    "rows": 6369,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-017",
+    "source_id": "src-erp",
+    "started_at": "2026-06-28T06:55:00.000Z",
+    "finished_at": "2026-06-28T07:01:55.000Z",
+    "status": "success",
+    "rows": 5894,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-018",
+    "source_id": "src-erp",
+    "started_at": "2026-06-27T06:55:00.000Z",
+    "finished_at": "2026-06-27T06:58:58.000Z",
+    "status": "success",
+    "rows": 5380,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-019",
+    "source_id": "src-wms",
+    "started_at": "2026-06-29T06:40:00.000Z",
+    "finished_at": "2026-06-29T06:43:17.000Z",
+    "status": "success",
+    "rows": 6099,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-020",
+    "source_id": "src-wms",
+    "started_at": "2026-06-28T06:40:00.000Z",
+    "finished_at": "2026-06-28T06:45:18.000Z",
+    "status": "success",
+    "rows": 7045,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-021",
+    "source_id": "src-wms",
+    "started_at": "2026-06-27T06:40:00.000Z",
+    "finished_at": "2026-06-27T06:48:37.000Z",
+    "status": "success",
+    "rows": 6823,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-022",
+    "source_id": "src-qc",
+    "started_at": "2026-06-29T02:30:00.000Z",
+    "finished_at": "2026-06-29T02:32:44.000Z",
+    "status": "success",
+    "rows": 252,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-023",
+    "source_id": "src-qc",
+    "started_at": "2026-06-28T02:30:00.000Z",
+    "finished_at": "2026-06-28T02:37:05.000Z",
+    "status": "success",
+    "rows": 328,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-024",
+    "source_id": "src-qc",
+    "started_at": "2026-06-27T02:30:00.000Z",
+    "finished_at": "2026-06-27T02:37:54.000Z",
+    "status": "success",
+    "rows": 305,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-025",
+    "source_id": "src-postharvest",
+    "started_at": "2026-06-23T07:30:00.000Z",
+    "finished_at": "2026-06-23T07:37:57.000Z",
+    "status": "success",
+    "rows": 44,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-026",
+    "source_id": "src-postharvest",
+    "started_at": "2026-06-22T07:30:00.000Z",
+    "finished_at": "2026-06-22T07:38:14.000Z",
+    "status": "success",
+    "rows": 51,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-027",
+    "source_id": "src-postharvest",
+    "started_at": "2026-06-21T07:30:00.000Z",
+    "finished_at": "2026-06-21T07:34:26.000Z",
+    "status": "success",
+    "rows": 49,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-028",
+    "source_id": "src-agmet",
+    "started_at": "2026-06-20T07:30:00.000Z",
+    "finished_at": "2026-06-20T07:33:12.000Z",
+    "status": "success",
+    "rows": 85,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-029",
+    "source_id": "src-agmet",
+    "started_at": "2026-06-19T07:30:00.000Z",
+    "finished_at": "2026-06-19T07:35:42.000Z",
+    "status": "success",
+    "rows": 90,
+    "notes": "Completed"
+  },
+  {
+    "id": "run-030",
+    "source_id": "src-agmet",
+    "started_at": "2026-06-18T07:30:00.000Z",
+    "finished_at": "2026-06-18T07:37:31.000Z",
+    "status": "success",
+    "rows": 71,
+    "notes": "Completed"
+  }
+]

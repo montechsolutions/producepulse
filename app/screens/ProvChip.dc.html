@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<span style="display:inline-flex;align-items:center;gap:6px;padding:3px 8px;border:1px solid var(--line,#DDD5C4);border-radius:var(--r-sm,4px);background:var(--paper,#F4F0E6);">
+  <span style="width:6px;height:6px;border-radius:50%;flex:none;background:{{ dotColor }};"></span>
+  <span style="font:500 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft,#4A453C);white-space:nowrap;">{{ label }}</span>
+</span>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:140,&quot;height&quot;:24},&quot;kind&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;hard-signal&quot;,&quot;pre-computed&quot;,&quot;science&quot;,&quot;inference&quot;],&quot;default&quot;:&quot;hard-signal&quot;,&quot;tsType&quot;:&quot;string&quot;},&quot;label&quot;:{&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;&quot;,&quot;tsType&quot;:&quot;string&quot;}}">
+class Component extends DCLogic {
+  renderVals() {
+    const map = {
+      'hard-signal': { c: '#4A7A4E', l: 'Hard signal' },
+      'pre-computed': { c: '#C4922E', l: 'Pre-computed' },
+      'science':      { c: '#5B7C9E', l: 'Science' },
+      'inference':    { c: '#8A8272', l: 'Inference' },
+    };
+    const k = this.props.kind || 'inference';
+    const m = map[k] || map.inference;
+    return { dotColor: m.c, label: this.props.label || m.l };
+  }
+}
+</script>
+</body>
+</html>

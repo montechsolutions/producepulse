@@ -1,0 +1,12 @@
+[
+  {
+    "id": "fac-01",
+    "name": "Golden Yield — Langley High Care",
+    "location": "Langley, BC, Canada",
+    "lines": 6,
+    "shifts": 2,
+    "capacity_cs_day": 9200,
+    "temp_zone": "0–4°C",
+    "region": "Western Canada"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "note-001",
+    "author_id": "usr-01",
+    "commodity_id": "com-broccoli",
+    "date": "2026-06-29T03:30:00.000Z",
+    "tag": "sourcing",
+    "resolved": false,
+    "note": "Called Church Bros — can cover 200 CS broccoli Thu at +12%. Holding pending brief guidance."
+  },
+  {
+    "id": "note-002",
+    "author_id": "usr-05",
+    "commodity_id": "com-spinach",
+    "date": "2026-06-29T04:30:00.000Z",
+    "tag": "quality",
+    "resolved": false,
+    "note": "Rejected Duda spinach lot 26-118 on yellowing. Cold chain audit requested."
+  },
+  {
+    "id": "note-003",
+    "author_id": "usr-02",
+    "commodity_id": "com-celery",
+    "date": "2026-06-28T07:30:00.000Z",
+    "tag": "inventory",
+    "resolved": false,
+    "note": "Prioritize COOLER-3 celery for tomorrow run — aging past 4 days."
+  },
+  {
+    "id": "note-004",
+    "author_id": "usr-04",
+    "commodity_id": "com-carrots",
+    "date": "2026-06-27T07:30:00.000Z",
+    "tag": "markets",
+    "resolved": true,
+    "note": "Locked Grimmway carrot pricing through W28. No action needed."
+  }
+]

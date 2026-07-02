@@ -1,0 +1,86 @@
+[
+  {
+    "id": "al-001",
+    "tag": "op_alert",
+    "commodity_id": "com-spinach",
+    "commodity": "Spinach",
+    "status": "active",
+    "rank_score": 0.94,
+    "created_at": "2026-06-29T04:30:00.000Z",
+    "severity": "high",
+    "message": "Spinach lot rejected on yellowing — 240 CS short for Thu ship.",
+    "ask_seed": "Why was the spinach lot rejected and what is my exposure on Thursday orders?"
+  },
+  {
+    "id": "al-002",
+    "tag": "ml_alert",
+    "commodity_id": "com-broccoli",
+    "commodity": "Broccoli",
+    "status": "active",
+    "rank_score": 0.91,
+    "created_at": "2026-06-29T01:30:00.000Z",
+    "severity": "high",
+    "message": "Broccoli price forecast +18% over 14d — Bajío flooding cuts MX supply.",
+    "ask_seed": "What is driving the broccoli price forecast and should I cover forward?"
+  },
+  {
+    "id": "al-003",
+    "tag": "ml_alert",
+    "commodity_id": "com-romaine",
+    "commodity": "Romaine",
+    "status": "active",
+    "rank_score": 0.83,
+    "created_at": "2026-06-28T22:30:00.000Z",
+    "severity": "medium",
+    "message": "Romaine yield trending 5pts below target amid Salinas heat.",
+    "ask_seed": "Why is romaine yield below target this week?"
+  },
+  {
+    "id": "al-004",
+    "tag": "op_alert",
+    "commodity_id": "com-cilantro",
+    "commodity": "Cilantro",
+    "status": "active",
+    "rank_score": 0.78,
+    "created_at": "2026-06-28T17:30:00.000Z",
+    "severity": "medium",
+    "message": "Cilantro inbound delayed — Gonzales load rework for grit.",
+    "ask_seed": "What is the status of the delayed cilantro inbound load?"
+  },
+  {
+    "id": "al-005",
+    "tag": "ml_alert",
+    "commodity_id": "com-carrots",
+    "commodity": "Carrots",
+    "status": "active",
+    "rank_score": 0.66,
+    "created_at": "2026-06-28T07:30:00.000Z",
+    "severity": "low",
+    "message": "Carrot sizing accelerating under Bakersfield heat — grade mix shift.",
+    "ask_seed": "How will the Bakersfield heat affect carrot grade mix?"
+  },
+  {
+    "id": "al-006",
+    "tag": "op_alert",
+    "commodity_id": "com-celery",
+    "commodity": "Celery",
+    "status": "active",
+    "rank_score": 0.58,
+    "created_at": "2026-06-28T07:30:00.000Z",
+    "severity": "low",
+    "message": "Celery inventory aging past 4 days in COOLER-3.",
+    "ask_seed": "Which celery inventory is aging and where?"
+  },
+  {
+    "id": "al-007",
+    "tag": "ml_alert",
+    "commodity_id": "com-iceberg",
+    "commodity": "Iceberg",
+    "status": "resolved",
+    "rank_score": 0.4,
+    "created_at": "2026-06-26T07:30:00.000Z",
+    "severity": "low",
+    "message": "Iceberg wind abrasion signal cleared — quality within spec.",
+    "ask_seed": "What happened with the iceberg wind abrasion signal?"
+  }
+]

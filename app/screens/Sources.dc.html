@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#F4F0E6; --paper-panel:#FCFAF4; --dark:#1E1B16;
+  --ink:#1A1A17; --ink-soft:#4A453C; --ink-mute:#8A8272;
+  --gold:#C4922E; --gold-bright:#E0A93F; --gold-wash:#F0E4C8;
+  --line:#DDD5C4; --line-strong:#C9BFA8;
+  --good:#4A7A4E; --good-wash:#E4EDE2;
+  --watch:#C4922E; --watch-wash:#F3E8CC;
+  --risk:#B4463C; --risk-wash:#F2DDD8;
+  --science:#5B7C9E;
+  --r-sm:4px; --r-md:6px; --r-lg:8px;
+}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:var(--paper);color:var(--ink);font-family:'Public Sans',system-ui,-apple-system,sans-serif}
+@keyframes pp-skel{0%,100%{opacity:.4}50%{opacity:.22}}
+.pp-skel{background:var(--line);border-radius:var(--r-sm);animation:pp-skel 1.4s ease-in-out infinite}
+.src-row{display:grid;grid-template-columns:2.2fr 130px 120px 100px 140px 90px;gap:12px;align-items:center;padding:11px 16px;border-bottom:1px solid var(--line);width:100%;min-width:820px;text-align:left;background:none;border-left:3px solid transparent;border-right:none;border-top:none;cursor:pointer;transition:background .12s}
+.src-row:hover{background:var(--gold-wash)}
+.run-row{display:grid;grid-template-columns:150px 170px 100px 110px 90px 1fr;gap:12px;align-items:center;padding:10px 16px;border-bottom:1px solid var(--line);min-width:820px}
+.src-table-scroll,.run-table-scroll{overflow-x:auto}
+.chip-btn{display:inline-flex;align-items:center;padding:6px 13px;border-radius:14px;background:var(--paper-panel);border:1px solid var(--line-strong);color:var(--ink-soft);font:500 12px 'Public Sans',sans-serif;cursor:pointer;white-space:nowrap;transition:background .12s,border-color .12s,color .12s}
+.chip-btn:hover{border-color:var(--gold)}
+@media (max-width:1023px){ .pp-navrail{width:72px !important} }
+@media (max-width:767px){ .pp-navrail{display:none !important} }
+</style>
+</helmet>
+<div style="display:flex;height:100vh;width:100%;overflow:hidden;background:var(--paper)">
+
+  <nav class="pp-navrail" onMouseEnter="{{ onRailEnter }}" onMouseLeave="{{ onRailLeave }}" style="flex:none;width:{{ railW }};background:var(--dark);color:#B8B0A0;display:flex;flex-direction:column;transition:width .16s ease;overflow:hidden;position:relative;z-index:20">
+    <div style="padding:32px 0 20px">
+      <div style="display:flex;align-items:center;padding:0 20px;gap:10px;min-height:32px">
+        <div style="width:32px;height:32px;border-radius:var(--r-lg);background:var(--dark);border:1px solid rgba(255,255,255,.12);display:flex;align-items:center;justify-content:center;flex:none;padding:0 5px">
+          <dc-import name="PulseLine" hint-size="22px,12px" style="display:block;width:22px;height:12px"></dc-import>
+        </div>
+        <sc-if value="{{ expanded }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;line-height:1;white-space:nowrap;overflow:hidden">
+            <div style="font-size:16px"><span style="font:400 16px 'Public Sans',sans-serif;color:#B8B0A0">Produce</span><span style="font:500 16px 'Newsreader',Georgia,serif;color:#E8E2D4;margin-left:3px">Pulse</span></div>
+            <div style="font:500 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B8B0A0;margin-top:4px">Golden Yield</div>
+          </div>
+          <button onClick="{{ toggle }}" title="Pin panel" style="margin-left:auto;background:none;border:none;color:#B8B0A0;cursor:pointer;display:flex;padding:4px" style-hover="color:#E8E2D4">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 3v18"></path></svg>
+          </button>
+        </sc-if>
+      </div>
+    </div>
+    <sc-if value="{{ expanded }}" hint-placeholder-val="{{ false }}">
+      <div style="padding:4px 24px 6px;font:500 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;color:#B8B0A0">Surfaces</div>
+    </sc-if>
+    <div style="display:flex;flex-direction:column;gap:1px;flex:1;min-height:0">
+      <button onClick="{{ goPulse }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Pulse</span>
+      </button>
+      <button onClick="{{ goCommodities }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7 20h10"></path><path d="M10 20c5.5-2.5.8-6.4 3-10"></path><path d="M9.5 9.4c1.1.8 1.8 2.2 2.3 3.7-2 .4-3.5.4-4.8-.3-1.2-.6-2.3-1.9-3-4.2 2.8-.5 4.4 0 5.5.8z"></path><path d="M14.1 6a7 7 0 0 0-1.1 4c1.9-.1 3.3-.6 4.3-1.4 1-1 1.6-2.3 1.7-4.6-2.7.1-4 1-4.9 2z"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Commodities</span>
+      </button>
+      <button onClick="{{ goSales }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4 2v20l2-1 2 1 2-1 2 1 2-1 2 1 2-1 2 1V2l-2 1-2-1-2 1-2-1-2 1-2-1-2 1Z"></path><path d="M16 8h-6"></path><path d="M16 12h-6"></path><path d="M14 16h-4"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Sales</span>
+      </button>
+      <button onClick="{{ goReceiving }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m16 16 2 2 4-4"></path><path d="M21 10V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0"></path><polyline points="3.29 7 12 12 20.71 7"></polyline><line x1="12" x2="12" y1="22" y2="12"></line></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Receiving</span>
+      </button>
+      <button onClick="{{ goDiagnose }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2"></path><path d="M17 3h2a2 2 0 0 1 2 2v2"></path><path d="M21 17v2a2 2 0 0 1-2 2h-2"></path><path d="M7 21H5a2 2 0 0 1-2-2v-2"></path><circle cx="11.5" cy="11.5" r="2.5"></circle><path d="m13.3 13.3 2.2 2.2"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Diagnose</span>
+      </button>
+      <button onClick="{{ goAsk }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Ask</span>
+      </button>
+      <button onClick="{{ goBrief }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path><path d="M14 2v4a2 2 0 0 0 2 2h4"></path><path d="M16 13H8"></path><path d="M16 17H8"></path><path d="M10 9H8"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Brief</span>
+      </button>
+      <button onClick="{{ goWire }}" style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:pointer;color:#B8B0A0;text-align:left;transition:color .12s,background .12s,border-color .12s" style-hover="background:rgba(255,255,255,.05)">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M4.9 19.1C1 15.2 1 8.8 4.9 4.9"></path><path d="M7.8 16.2c-2.3-2.3-2.3-6.1 0-8.5"></path><circle cx="12" cy="12" r="2"></circle><path d="M16.2 7.8c2.3 2.3 2.3 6.1 0 8.5"></path><path d="M19.1 4.9C23 8.8 23 15.2 19.1 19.1"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Wire</span>
+      </button>
+      <button style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:default;color:#726B5D;text-align:left">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect width="8" height="4" x="8" y="2" rx="1"></rect><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"></path><path d="M12 11h4"></path><path d="M12 16h4"></path><path d="M8 11h.01"></path><path d="M8 16h.01"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Desk Notes</span>
+      </button>
+      <button style="display:flex;align-items:center;width:100%;background:none;border:none;border-left:3px solid transparent;padding:11px 0 11px 26px;cursor:default;color:#B8B0A0;text-align:left;border-left-color:#E0A93F;color:#E0A93F">
+        <span style="flex:none;display:flex;width:20px;height:20px"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"></ellipse><path d="M3 5V19A9 3 0 0 0 21 19V5"></path><path d="M3 12A9 3 0 0 0 21 12"></path></svg></span>
+        <span style="font:500 14px 'Public Sans',sans-serif;white-space:nowrap;overflow:hidden;transition:opacity .15s,max-width .15s,margin .15s;{{ labelStyle }}">Sources</span>
+      </button>
+    </div>
+    <div style="flex:none;padding:14px 0 18px">
+      <div style="display:flex;align-items:center;padding:0 20px;gap:12px">
+        <div style="width:32px;height:32px;border-radius:50%;background:#3A352C;color:#E8E2D4;display:flex;align-items:center;justify-content:center;font:500 12px 'IBM Plex Mono',monospace;flex:none">{{ userInitials }}</div>
+        <sc-if value="{{ expanded }}" hint-placeholder-val="{{ false }}">
+          <div style="display:flex;flex-direction:column;line-height:1.2;white-space:nowrap;overflow:hidden">
+            <span style="font:500 13px 'Public Sans',sans-serif;color:#E8E2D4">{{ userName }}</span>
+            <span style="font:400 11px/14px 'IBM Plex Mono',monospace;color:#8A8272">{{ userRole }}</span>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </nav>
+
+  <div style="flex:1;min-width:0;display:flex;flex-direction:column;height:100vh">
+
+    <header style="flex:none;height:56px;background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;gap:20px;padding:0 24px">
+      <div style="flex:none;min-width:120px">
+        <div style="font:500 22px/26px 'Newsreader',Georgia,serif;color:var(--ink)">{{ screenTitle }}</div>
+        <div style="font:400 12px/14px 'Public Sans',sans-serif;color:var(--ink-mute)">{{ breadcrumb }}</div>
+      </div>
+      <div style="flex:1;min-width:24px;height:24px;overflow:hidden;opacity:.9">
+        <dc-import name="PulseLine" sweep="{{ true }}" hint-size="100%,24px" style="display:block;width:100%;height:100%"></dc-import>
+      </div>
+      <div style="flex:none;display:flex;align-items:center;gap:16px">
+        <sc-if value="{{ loading }}" hint-placeholder-val="{{ true }}">
+          <div class="pp-skel" style="width:130px;height:26px;border-radius:13px"></div>
+        </sc-if>
+        <sc-if value="{{ hasError }}" hint-placeholder-val="{{ false }}">
+          <button onClick="{{ retry }}" style="display:flex;align-items:center;gap:6px;background:none;border:none;cursor:pointer;font:400 13px 'Public Sans',sans-serif;color:var(--risk)">Couldn't load sources. Retry.</button>
+        </sc-if>
+        <sc-if value="{{ ok }}" hint-placeholder-val="{{ false }}">
+          <div style="display:inline-flex;align-items:center;gap:7px;padding:5px 11px;border-radius:14px;background:{{ pillBg }}">
+            <span style="width:7px;height:7px;border-radius:50%;flex:none;background:{{ pillDot }}"></span>
+            <span style="font:400 13px 'Public Sans',sans-serif;color:{{ pillColor }};white-space:nowrap">{{ pillText }}</span>
+          </div>
+        </sc-if>
+        <span style="font:400 13px 'Public Sans',sans-serif;color:var(--ink-soft);white-space:nowrap">{{ userName }}</span>
+      </div>
+    </header>
+
+    <main style="flex:1;min-height:0;overflow:auto;padding:32px">
+      <div style="max-width:1320px;margin:0 auto;width:100%;display:flex;flex-direction:column;gap:28px">
+
+        <sc-if value="{{ loading }}" hint-placeholder-val="{{ true }}">
+          <div style="display:flex;flex-direction:column;gap:20px">
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+              <div class="pp-skel" style="height:96px;border-radius:var(--r-md)"></div>
+              <div class="pp-skel" style="height:96px;border-radius:var(--r-md)"></div>
+              <div class="pp-skel" style="height:96px;border-radius:var(--r-md)"></div>
+            </div>
+            <div class="pp-skel" style="height:340px;border-radius:var(--r-md)"></div>
+            <div class="pp-skel" style="height:340px;border-radius:var(--r-md)"></div>
+          </div>
+        </sc-if>
+
+        <sc-if value="{{ hasError }}" hint-placeholder-val="{{ false }}">
+          <div style="padding:56px;text-align:center;font:400 15px/23px 'Public Sans',sans-serif;color:var(--risk)">Couldn't load source data. <button onClick="{{ retry }}" style="background:none;border:none;color:var(--risk);text-decoration:underline;cursor:pointer;font:inherit">Retry.</button></div>
+        </sc-if>
+
+        <sc-if value="{{ ok }}" hint-placeholder-val="{{ false }}">
+
+          <!-- ROW A: SUMMARY STRIP -->
+          <section style="display:grid;grid-template-columns:repeat(3,1fr);gap:16px">
+            <div style="background:var(--paper-panel);border:1px solid var(--line);border-radius:var(--r-md);padding:16px 20px">
+              <div style="font:600 10px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute)">Sources green</div>
+              <div style="display:flex;align-items:baseline;gap:6px;margin-top:6px">
+                <span style="font:500 32px/36px 'Newsreader',Georgia,serif;color:var(--ink)">{{ greenCount }}</span>
+                <span style="font:400 15px 'Public Sans',sans-serif;color:var(--ink-mute)">/ {{ totalCount }}</span>
+              </div>
+              <div style="font:400 12px/16px 'Public Sans',sans-serif;color:var(--ink-soft);margin-top:5px">syncing on schedule</div>
+            </div>
+            <div style="background:var(--paper-panel);border:1px solid var(--line);border-radius:var(--r-md);padding:16px 20px;{{ syncCardBorder }}">
+              <div style="font:600 10px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute)">Sources syncing</div>
+              <div style="display:flex;align-items:baseline;gap:6px;margin-top:6px">
+                <span style="font:500 32px/36px 'Newsreader',Georgia,serif;color:{{ syncCountColor }}">{{ amberCount }}</span>
+              </div>
+              <div style="font:400 12px/16px 'Public Sans',sans-serif;color:var(--ink-soft);margin-top:5px">amber status · behind cadence</div>
+            </div>
+            <div style="background:var(--paper-panel);border:1px solid var(--line);border-radius:var(--r-md);padding:16px 20px;{{ issuesCardBorder }}">
+              <div style="font:600 10px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-mute)">Run issues (14d)</div>
+              <div style="display:flex;align-items:baseline;gap:6px;margin-top:6px">
+                <span style="font:500 32px/36px 'Newsreader',Georgia,serif;color:{{ issuesCountColor }}">{{ issuesCount }}</span>
+              </div>
+              <div style="font:400 12px/16px 'Public Sans',sans-serif;color:var(--ink-soft);margin-top:5px">non-success ingestion runs</div>
+            </div>
+          </section>
+
+          <!-- ROW B: SOURCES TABLE -->
+          <section style="background:var(--paper-panel);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden">
+            <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:16px 16px 12px">
+              <h3 style="font:600 13px/16px 'Public Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:0">Sources</h3>
+              <dc-import name="DataLayerLabel" files="sources · 6 layers" hint-size="140px,16px" style="display:block"></dc-import>
+            </div>
+            <div class="src-table-scroll">
+              <div class="src-row" style="cursor:default;font:600 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-mute);background:var(--paper);border-bottom:1px solid var(--line-strong)">
+                <span>Source</span><span>Type</span><span>Cadence</span><span>Status</span><span>Last sync</span><span style="text-align:right">Records</span>
+              </div>
+              <sc-for list="{{ sourceRows }}" as="s" hint-placeholder-count="6">
+                <button onClick="{{ s.onClick }}" class="src-row" style="border-left-color:{{ s.activeBorder }};background:{{ s.rowBg }}">
+                  <span style="font:500 14px 'Public Sans',sans-serif;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ s.name }}</span>
+                  <span style="display:inline-flex;align-self:start;padding:3px 9px;border-radius:var(--r-sm);background:var(--gold-wash);color:var(--ink-soft);font:500 12px 'Public Sans',sans-serif;white-space:nowrap">{{ s.typeLabel }}</span>
+                  <span style="font:400 13px/18px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink-soft);white-space:nowrap">{{ s.cadence }}</span>
+                  <span style="display:flex;align-items:center;gap:7px">
+                    <span style="width:8px;height:8px;border-radius:50%;flex:none;background:{{ s.statusDot }}"></span>
+                    <span style="font:500 12px/16px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.04em;color:{{ s.statusDot }}">{{ s.statusLabel }}</span>
+                  </span>
+                  <span style="font:400 13px/18px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink-soft);white-space:nowrap">{{ s.lastSync }}</span>
+                  <span style="font:500 13px/18px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink-soft);text-align:right;white-space:nowrap">{{ s.records }}</span>
+                </button>
+              </sc-for>
+            </div>
+          </section>
+
+          <!-- ROW C: DIVIDER -->
+          <div style="height:24px;opacity:.55"><dc-import name="PulseLine" hint-size="100%,24px" style="display:block;width:100%;height:100%"></dc-import></div>
+
+          <!-- ROW D: INGESTION RUN LOG -->
+          <section style="background:var(--paper-panel);border:1px solid var(--line);border-radius:var(--r-md);overflow:hidden">
+            <div style="padding:16px 16px 12px;display:flex;flex-direction:column;gap:12px">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap">
+                <h3 style="font:600 13px/16px 'Public Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);margin:0">Ingestion run log</h3>
+                <dc-import name="DataLayerLabel" files="ingestion_runs" hint-size="120px,16px" style="display:block"></dc-import>
+              </div>
+              <div style="display:flex;gap:8px;flex-wrap:wrap">
+                <sc-for list="{{ filterChips }}" as="c" hint-placeholder-count="7">
+                  <button onClick="{{ c.onClick }}" class="chip-btn" style="{{ c.activeStyle }}">{{ c.label }}</button>
+                </sc-for>
+              </div>
+            </div>
+
+            <div class="run-table-scroll">
+              <div class="run-row" style="font:600 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.04em;text-transform:uppercase;color:var(--ink-mute);background:var(--paper);border-bottom:1px solid var(--line-strong)">
+                <span>Timestamp</span><span>Source</span><span>Status</span><span style="text-align:right">Rows</span><span>Duration</span><span>Error</span>
+              </div>
+
+              <sc-if value="{{ hasRuns }}" hint-placeholder-val="{{ true }}">
+                <sc-for list="{{ runRows }}" as="r" hint-placeholder-count="6">
+                  <div class="run-row" style="background:{{ r.rowBg }}">
+                    <span style="font:400 13px/18px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink-soft);white-space:nowrap">{{ r.timestamp }}</span>
+                    <span style="font:500 13px/18px 'Public Sans',sans-serif;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ r.sourceName }}</span>
+                    <span style="display:inline-flex;align-self:start;padding:3px 9px;border-radius:var(--r-sm);background:{{ r.statusWash }};color:{{ r.statusColor }};font:600 11px/14px 'IBM Plex Mono',ui-monospace,monospace;letter-spacing:.05em">{{ r.statusLabel }}</span>
+                    <span style="font:500 13px/18px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink-soft);text-align:right;white-space:nowrap">{{ r.rows }}</span>
+                    <span style="font:400 13px/18px 'IBM Plex Mono',ui-monospace,monospace;color:var(--ink-soft);white-space:nowrap">{{ r.duration }}</span>
+                    <span style="font:400 13px/19px 'Public Sans',sans-serif;color:{{ r.errorColor }};max-width:60ch;text-wrap:pretty">{{ r.error }}</span>
+                  </div>
+                </sc-for>
+              </sc-if>
+              <sc-if value="{{ noRuns }}" hint-placeholder-val="{{ false }}">
+                <div style="padding:40px;text-align:center;font:400 14px/21px 'Public Sans',sans-serif;color:var(--ink-mute)">No runs recorded for this source in the window.</div>
+              </sc-if>
+            </div>
+          </section>
+
+        </sc-if>
+
+      </div>
+    </main>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { expanded:false, hovered:false, loading:true, error:null, sources:[], runs:[], users:[], filterSourceId:null };
+
+  componentDidMount(){ this.load(); }
+  async load(){
+    this.setState({loading:true,error:null});
+    try{
+      const {dataLayer}=await import('../lib/dataLayer.js');
+      const g=e=>dataLayer.get(e);
+      const [sources,runs,users]=await Promise.all([ g('sources'), g('ingestion_runs'), g('users') ]);
+      this.setState({sources,runs,users,loading:false});
+    }catch(e){ this.setState({error:String((e&&e.message)||e),loading:false}); }
+  }
+
+  commaNum(n){ return Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,','); }
+  fmtDateTime(iso){
+    const d=new Date(iso);
+    const months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+    const hh=String(d.getUTCHours()).padStart(2,'0'), mm=String(d.getUTCMinutes()).padStart(2,'0');
+    return months[d.getUTCMonth()]+' '+d.getUTCDate()+', '+hh+':'+mm;
+  }
+  durationStr(ms){
+    const totalSec=Math.max(0,Math.round(ms/1000));
+    const m=Math.floor(totalSec/60), s=totalSec%60;
+    if(m<=0) return s+'s';
+    return m+'m '+String(s).padStart(2,'0')+'s';
+  }
+
+  renderVals(){
+    const st=this.state;
+    const expanded=st.expanded||st.hovered;
+    const railW=expanded?'220px':'72px';
+    const labelStyle=expanded?'opacity:1;max-width:150px;margin-left:12px':'opacity:0;max-width:0;margin-left:0';
+
+    const user=st.users[0]||null;
+    const src=st.sources;
+    const nonGreen=src.filter(s=>s.status!=='green').length;
+    const allGreen=src.length>0&&nonGreen===0;
+    const pill=allGreen?{dot:'#4A7A4E',bg:'#E4EDE2',color:'#3B6640',text:'All sources current'}
+      :{dot:'#C4922E',bg:'#F3E8CC',color:'#8A6A1E',text:nonGreen+' source'+(nonGreen===1?'':'s')+' syncing'};
+
+    // ---- friendly type map, grounded in real source names ----
+    const TYPE_MAP={
+      'src-usda-terminal':'Market price', 'src-shipping-point':'Market price',
+      'src-mx-customs':'Trade flow',
+      'src-noaa':'Weather', 'src-gdd':'Weather',
+      'src-erp':'ERP (internal)', 'src-wms':'WMS (internal)', 'src-qc':'QC (internal)',
+      'src-postharvest':'Science (RAG)', 'src-agmet':'Science (RAG)',
+    };
+    const statusColor={green:'var(--good)',amber:'var(--watch)',red:'var(--risk)'};
+    const statusLabel={green:'GREEN',amber:'AMBER',red:'RED'};
+
+    const filterId=st.filterSourceId;
+    const sourceRows=src.map(s=>{
+      const active=filterId===s.id;
+      return {
+        id:s.id, name:s.name,
+        typeLabel:TYPE_MAP[s.id]||'—',
+        cadence:s.cadence,
+        statusDot:statusColor[s.status]||'var(--ink-mute)',
+        statusLabel:statusLabel[s.status]||String(s.status).toUpperCase(),
+        lastSync:this.fmtDateTime(s.last_sync),
+        records:this.commaNum(s.records),
+        rowBg: active ? 'var(--gold-wash)' : (s.status==='red'?'var(--risk-wash)':s.status==='amber'?'var(--watch-wash)':'var(--paper-panel)'),
+        activeBorder: active ? 'var(--gold-bright)' : 'transparent',
+        onClick:()=>this.setState({filterSourceId: active ? null : s.id}),
+      };
+    });
+
+    const greenCount=src.filter(s=>s.status==='green').length;
+    const amberCount=src.filter(s=>s.status==='amber').length;
+    const redCount=src.filter(s=>s.status==='red').length;
+    const totalCount=src.length;
+
+    // ---- 14-day run issues ----
+    const now=new Date('2026-06-29T09:30:00.000Z').getTime();
+    const cutoff=now-14*24*3600*1000;
+    const runs14=st.runs.filter(r=>new Date(r.started_at).getTime()>=cutoff);
+    const issuesCount=runs14.filter(r=>r.status!=='success').length;
+
+    // ---- filter chips ----
+    const filterChips=[{id:null,label:'All sources'}, ...src.map(s=>({id:s.id,label:s.name}))].map(c=>{
+      const isAll=c.id===null;
+      const active=isAll ? filterId===null : filterId===c.id;
+      return {
+        label:c.label,
+        activeStyle: active ? 'background:var(--gold-wash);border-color:var(--gold);color:var(--ink);font-weight:600' : '',
+        onClick:()=>this.setState({filterSourceId:c.id}),
+      };
+    });
+
+    // ---- run rows ----
+    const nameOf=sid=>{ const s=src.find(x=>x.id===sid); return s?s.name:sid; };
+    let runsFiltered = filterId===null ? st.runs.slice() : st.runs.filter(r=>r.source_id===filterId);
+    runsFiltered.sort((a,b)=> new Date(b.started_at) - new Date(a.started_at));
+    const runRows=runsFiltered.map(r=>{
+      const isFail=r.status!=='success';
+      const ms=new Date(r.finished_at).getTime()-new Date(r.started_at).getTime();
+      return {
+        timestamp:this.fmtDateTime(r.started_at),
+        sourceName:nameOf(r.source_id),
+        statusLabel: r.status==='success'?'SUCCESS':r.status.toUpperCase(),
+        statusColor: isFail?'var(--risk)':'var(--good)',
+        statusWash: isFail?'var(--risk-wash)':'var(--good-wash)',
+        rows:this.commaNum(r.rows),
+        duration:this.durationStr(ms),
+        error: isFail ? (r.notes||'Run did not complete cleanly.') : '—',
+        errorColor: isFail ? 'var(--risk)' : 'var(--ink-mute)',
+        rowBg: isFail ? 'var(--risk-wash)' : 'transparent',
+      };
+    });
+
+    return {
+      expanded, railW, labelStyle,
+      onRailEnter:()=>this.setState({hovered:true}), onRailLeave:()=>this.setState({hovered:false}),
+      toggle:()=>this.setState(s=>({expanded:!s.expanded})),
+      goPulse:()=>{ try{ window.location.href='Produce Pulse.dc.html'; }catch(e){} },
+      goCommodities:()=>{ try{ window.location.href='Commodity Detail.dc.html'; }catch(e){} },
+      goAsk:()=>{ try{ window.location.href='Ask.dc.html'; }catch(e){} },
+      goBrief:()=>{ try{ window.location.href='Brief.dc.html'; }catch(e){} },
+      goWire:()=>{ try{ window.location.href='Wire.dc.html'; }catch(e){} },
+      goReceiving:()=>{ try{ window.location.href='Receiving Check.dc.html'; }catch(e){} },
+      goSales:()=>{ try{ window.location.href='Sales.dc.html'; }catch(e){} },
+      goDiagnose:()=>{ try{ window.location.href='Diagnose.dc.html'; }catch(e){} },
+      retry:()=>this.load(),
+      loading:st.loading, hasError:!!st.error, ok:!st.loading&&!st.error,
+      screenTitle:'Sources', breadcrumb:'Golden Yield · Langley High Care',
+      userName:user?user.name:'', userRole:user?user.role:'', userInitials:user?user.initials:'',
+      pillDot:pill.dot, pillBg:pill.bg, pillColor:pill.color, pillText:pill.text,
+
+      greenCount, amberCount, totalCount, redCount,
+      syncCountColor: amberCount>0 ? 'var(--watch)' : 'var(--ink)',
+      syncCardBorder: amberCount>0 ? 'border-color:var(--watch)' : '',
+      issuesCount, issuesCountColor: issuesCount>0 ? 'var(--risk)' : 'var(--ink)',
+      issuesCardBorder: issuesCount>0 ? 'border-color:var(--risk)' : '',
+
+      sourceRows,
+      filterChips,
+      runRows, hasRuns:runRows.length>0, noRuns:runRows.length===0,
+    };
+  }
+}
+
+</script>
+</body>
+</html>

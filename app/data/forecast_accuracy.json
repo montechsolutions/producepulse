@@ -1,0 +1,137 @@
+[
+  {
+    "id": "fa-001",
+    "commodity_id": "com-romaine",
+    "period": "2026-W25",
+    "forecast_value": 95,
+    "actual_value": 86,
+    "error_pct": 10.5,
+    "mape": 11.7
+  },
+  {
+    "id": "fa-002",
+    "commodity_id": "com-iceberg",
+    "period": "2026-W25",
+    "forecast_value": 112,
+    "actual_value": 122,
+    "error_pct": 8.2,
+    "mape": 14.8
+  },
+  {
+    "id": "fa-003",
+    "commodity_id": "com-greenleaf",
+    "period": "2026-W25",
+    "forecast_value": 106,
+    "actual_value": 99,
+    "error_pct": 7.1,
+    "mape": 7.1
+  },
+  {
+    "id": "fa-004",
+    "commodity_id": "com-spinach",
+    "period": "2026-W25",
+    "forecast_value": 97,
+    "actual_value": 97,
+    "error_pct": 0,
+    "mape": 14.8
+  },
+  {
+    "id": "fa-005",
+    "commodity_id": "com-springmix",
+    "period": "2026-W25",
+    "forecast_value": 116,
+    "actual_value": 111,
+    "error_pct": 4.5,
+    "mape": 7.9
+  },
+  {
+    "id": "fa-006",
+    "commodity_id": "com-kale",
+    "period": "2026-W25",
+    "forecast_value": 111,
+    "actual_value": 110,
+    "error_pct": 0.9,
+    "mape": 8.8
+  },
+  {
+    "id": "fa-007",
+    "commodity_id": "com-arugula",
+    "period": "2026-W25",
+    "forecast_value": 112,
+    "actual_value": 121,
+    "error_pct": 7.4,
+    "mape": 9.3
+  },
+  {
+    "id": "fa-008",
+    "commodity_id": "com-carrots",
+    "period": "2026-W25",
+    "forecast_value": 114,
+    "actual_value": 109,
+    "error_pct": 4.6,
+    "mape": 13.4
+  },
+  {
+    "id": "fa-009",
+    "commodity_id": "com-broccoli",
+    "period": "2026-W25",
+    "forecast_value": 96,
+    "actual_value": 87,
+    "error_pct": 10.3,
+    "mape": 8
+  },
+  {
+    "id": "fa-010",
+    "commodity_id": "com-cauliflower",
+    "period": "2026-W25",
+    "forecast_value": 106,
+    "actual_value": 110,
+    "error_pct": 3.6,
+    "mape": 9.3
+  },
+  {
+    "id": "fa-011",
+    "commodity_id": "com-cabbage",
+    "period": "2026-W25",
+    "forecast_value": 110,
+    "actual_value": 104,
+    "error_pct": 5.8,
+    "mape": 6.7
+  },
+  {
+    "id": "fa-012",
+    "commodity_id": "com-redonion",
+    "period": "2026-W25",
+    "forecast_value": 103,
+    "actual_value": 112,
+    "error_pct": 8,
+    "mape": 11.9
+  },
+  {
+    "id": "fa-013",
+    "commodity_id": "com-celery",
+    "period": "2026-W25",
+    "forecast_value": 93,
+    "actual_value": 87,
+    "error_pct": 6.9,
+    "mape": 7.1
+  },
+  {
+    "id": "fa-014",
+    "commodity_id": "com-bellpepper",
+    "period": "2026-W25",
+    "forecast_value": 117,
+    "actual_value": 110,
+    "error_pct": 6.4,
+    "mape": 10.5
+  },
+  {
+    "id": "fa-015",
+    "commodity_id": "com-cilantro",
+    "period": "2026-W25",
+    "forecast_value": 117,
+    "actual_value": 127,
+    "error_pct": 7.9,
+    "mape": 13.8
+  }
+]

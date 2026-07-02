@@ -1,0 +1,61 @@
+[
+  {
+    "id": "wx-001",
+    "origin_id": "org-salinas",
+    "date": "2026-06-28",
+    "type": "heat",
+    "severity": "moderate",
+    "message": "3-day heat spike, highs 33°C; bolting risk on leaf.",
+    "impact": [
+      "com-romaine",
+      "com-greenleaf",
+      "com-springmix"
+    ]
+  },
+  {
+    "id": "wx-002",
+    "origin_id": "org-yuma",
+    "date": "2026-06-27",
+    "type": "wind",
+    "severity": "low",
+    "message": "Elevated winds; minor tip-burn abrasion possible.",
+    "impact": [
+      "com-iceberg"
+    ]
+  },
+  {
+    "id": "wx-003",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-29",
+    "type": "rain",
+    "severity": "high",
+    "message": "Heavy rain flooding fields; harvest delays 4–6 days.",
+    "impact": [
+      "com-broccoli",
+      "com-cauliflower",
+      "com-cilantro"
+    ]
+  },
+  {
+    "id": "wx-004",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-26",
+    "type": "frost",
+    "severity": "low",
+    "message": "Overnight lows near 4°C; no damage expected.",
+    "impact": [
+      "com-celery"
+    ]
+  },
+  {
+    "id": "wx-005",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-28",
+    "type": "heat",
+    "severity": "high",
+    "message": "Extended heat dome; carrot sizing accelerating.",
+    "impact": [
+      "com-carrots"
+    ]
+  }
+]

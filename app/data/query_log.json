@@ -1,0 +1,362 @@
+[
+  {
+    "id": "ql-0001",
+    "user_id": "usr-01",
+    "query": "broccoli price forecast",
+    "timestamp": "2026-06-29T07:25:00.000Z",
+    "cost_cad": 0.0029,
+    "tokens": 1208,
+    "canonical_id": "cq-001"
+  },
+  {
+    "id": "ql-0002",
+    "user_id": "usr-02",
+    "query": "spinach rejection exposure",
+    "timestamp": "2026-06-29T06:48:00.000Z",
+    "cost_cad": 0.0036,
+    "tokens": 1218,
+    "canonical_id": "cq-002"
+  },
+  {
+    "id": "ql-0003",
+    "user_id": "usr-03",
+    "query": "romaine yield vs target",
+    "timestamp": "2026-06-29T06:11:00.000Z",
+    "cost_cad": 0.0016,
+    "tokens": 404,
+    "canonical_id": "cq-003"
+  },
+  {
+    "id": "ql-0004",
+    "user_id": "usr-04",
+    "query": "margin risk this week",
+    "timestamp": "2026-06-29T05:34:00.000Z",
+    "cost_cad": 0.002,
+    "tokens": 979,
+    "canonical_id": "cq-004"
+  },
+  {
+    "id": "ql-0005",
+    "user_id": "usr-05",
+    "query": "delayed cilantro load",
+    "timestamp": "2026-06-29T04:57:00.000Z",
+    "cost_cad": 0.0018,
+    "tokens": 1032,
+    "canonical_id": "cq-005"
+  },
+  {
+    "id": "ql-0006",
+    "user_id": "usr-01",
+    "query": "carrot grade mix",
+    "timestamp": "2026-06-29T04:20:00.000Z",
+    "cost_cad": 0.0039,
+    "tokens": 679,
+    "canonical_id": "cq-006"
+  },
+  {
+    "id": "ql-0007",
+    "user_id": "usr-02",
+    "query": "broccoli price forecast",
+    "timestamp": "2026-06-29T03:43:00.000Z",
+    "cost_cad": 0.0019,
+    "tokens": 589,
+    "canonical_id": "cq-001"
+  },
+  {
+    "id": "ql-0008",
+    "user_id": "usr-03",
+    "query": "spinach rejection exposure",
+    "timestamp": "2026-06-29T03:06:00.000Z",
+    "cost_cad": 0.0048,
+    "tokens": 1930,
+    "canonical_id": "cq-002"
+  },
+  {
+    "id": "ql-0009",
+    "user_id": "usr-04",
+    "query": "romaine yield vs target",
+    "timestamp": "2026-06-29T02:29:00.000Z",
+    "cost_cad": 0.0017,
+    "tokens": 443,
+    "canonical_id": "cq-003"
+  },
+  {
+    "id": "ql-0010",
+    "user_id": "usr-05",
+    "query": "margin risk this week",
+    "timestamp": "2026-06-29T01:52:00.000Z",
+    "cost_cad": 0.0029,
+    "tokens": 661,
+    "canonical_id": "cq-004"
+  },
+  {
+    "id": "ql-0011",
+    "user_id": "usr-01",
+    "query": "delayed cilantro load",
+    "timestamp": "2026-06-29T01:15:00.000Z",
+    "cost_cad": 0.0041,
+    "tokens": 963,
+    "canonical_id": "cq-005"
+  },
+  {
+    "id": "ql-0012",
+    "user_id": "usr-02",
+    "query": "carrot grade mix",
+    "timestamp": "2026-06-29T00:38:00.000Z",
+    "cost_cad": 0.0021,
+    "tokens": 2172,
+    "canonical_id": "cq-006"
+  },
+  {
+    "id": "ql-0013",
+    "user_id": "usr-03",
+    "query": "broccoli price forecast",
+    "timestamp": "2026-06-29T00:01:00.000Z",
+    "cost_cad": 0.0033,
+    "tokens": 1526,
+    "canonical_id": "cq-001"
+  },
+  {
+    "id": "ql-0014",
+    "user_id": "usr-04",
+    "query": "spinach rejection exposure",
+    "timestamp": "2026-06-28T23:24:00.000Z",
+    "cost_cad": 0.0018,
+    "tokens": 1407,
+    "canonical_id": "cq-002"
+  },
+  {
+    "id": "ql-0015",
+    "user_id": "usr-05",
+    "query": "romaine yield vs target",
+    "timestamp": "2026-06-28T22:47:00.000Z",
+    "cost_cad": 0.0046,
+    "tokens": 2340,
+    "canonical_id": "cq-003"
+  },
+  {
+    "id": "ql-0016",
+    "user_id": "usr-01",
+    "query": "margin risk this week",
+    "timestamp": "2026-06-28T22:10:00.000Z",
+    "cost_cad": 0.0034,
+    "tokens": 1006,
+    "canonical_id": "cq-004"
+  },
+  {
+    "id": "ql-0017",
+    "user_id": "usr-02",
+    "query": "delayed cilantro load",
+    "timestamp": "2026-06-28T21:33:00.000Z",
+    "cost_cad": 0.0044,
+    "tokens": 1215,
+    "canonical_id": "cq-005"
+  },
+  {
+    "id": "ql-0018",
+    "user_id": "usr-03",
+    "query": "carrot grade mix",
+    "timestamp": "2026-06-28T20:56:00.000Z",
+    "cost_cad": 0.0012,
+    "tokens": 1250,
+    "canonical_id": "cq-006"
+  },
+  {
+    "id": "ql-0019",
+    "user_id": "usr-04",
+    "query": "broccoli price forecast",
+    "timestamp": "2026-06-28T20:19:00.000Z",
+    "cost_cad": 0.0035,
+    "tokens": 2086,
+    "canonical_id": "cq-001"
+  },
+  {
+    "id": "ql-0020",
+    "user_id": "usr-05",
+    "query": "spinach rejection exposure",
+    "timestamp": "2026-06-28T19:42:00.000Z",
+    "cost_cad": 0.0015,
+    "tokens": 673,
+    "canonical_id": "cq-002"
+  },
+  {
+    "id": "ql-0021",
+    "user_id": "usr-01",
+    "query": "romaine yield vs target",
+    "timestamp": "2026-06-28T19:05:00.000Z",
+    "cost_cad": 0.0029,
+    "tokens": 2298,
+    "canonical_id": "cq-003"
+  },
+  {
+    "id": "ql-0022",
+    "user_id": "usr-02",
+    "query": "margin risk this week",
+    "timestamp": "2026-06-28T18:28:00.000Z",
+    "cost_cad": 0.0048,
+    "tokens": 1305,
+    "canonical_id": "cq-004"
+  },
+  {
+    "id": "ql-0023",
+    "user_id": "usr-03",
+    "query": "delayed cilantro load",
+    "timestamp": "2026-06-28T17:51:00.000Z",
+    "cost_cad": 0.0046,
+    "tokens": 2015,
+    "canonical_id": "cq-005"
+  },
+  {
+    "id": "ql-0024",
+    "user_id": "usr-04",
+    "query": "carrot grade mix",
+    "timestamp": "2026-06-28T17:14:00.000Z",
+    "cost_cad": 0.0044,
+    "tokens": 1510,
+    "canonical_id": "cq-006"
+  },
+  {
+    "id": "ql-0025",
+    "user_id": "usr-05",
+    "query": "broccoli price forecast",
+    "timestamp": "2026-06-28T16:37:00.000Z",
+    "cost_cad": 0.0036,
+    "tokens": 1052,
+    "canonical_id": "cq-001"
+  },
+  {
+    "id": "ql-0026",
+    "user_id": "usr-01",
+    "query": "spinach rejection exposure",
+    "timestamp": "2026-06-28T16:00:00.000Z",
+    "cost_cad": 0.0041,
+    "tokens": 510,
+    "canonical_id": "cq-002"
+  },
+  {
+    "id": "ql-0027",
+    "user_id": "usr-02",
+    "query": "romaine yield vs target",
+    "timestamp": "2026-06-28T15:23:00.000Z",
+    "cost_cad": 0.0045,
+    "tokens": 1651,
+    "canonical_id": "cq-003"
+  },
+  {
+    "id": "ql-0028",
+    "user_id": "usr-03",
+    "query": "margin risk this week",
+    "timestamp": "2026-06-28T14:46:00.000Z",
+    "cost_cad": 0.0026,
+    "tokens": 2016,
+    "canonical_id": "cq-004"
+  },
+  {
+    "id": "ql-0029",
+    "user_id": "usr-04",
+    "query": "delayed cilantro load",
+    "timestamp": "2026-06-28T14:09:00.000Z",
+    "cost_cad": 0.0045,
+    "tokens": 851,
+    "canonical_id": "cq-005"
+  },
+  {
+    "id": "ql-0030",
+    "user_id": "usr-05",
+    "query": "carrot grade mix",
+    "timestamp": "2026-06-28T13:32:00.000Z",
+    "cost_cad": 0.0031,
+    "tokens": 2474,
+    "canonical_id": "cq-006"
+  },
+  {
+    "id": "ql-0031",
+    "user_id": "usr-01",
+    "query": "broccoli price forecast",
+    "timestamp": "2026-06-28T12:55:00.000Z",
+    "cost_cad": 0.004,
+    "tokens": 2096,
+    "canonical_id": "cq-001"
+  },
+  {
+    "id": "ql-0032",
+    "user_id": "usr-02",
+    "query": "spinach rejection exposure",
+    "timestamp": "2026-06-28T12:18:00.000Z",
+    "cost_cad": 0.0026,
+    "tokens": 1356,
+    "canonical_id": "cq-002"
+  },
+  {
+    "id": "ql-0033",
+    "user_id": "usr-03",
+    "query": "romaine yield vs target",
+    "timestamp": "2026-06-28T11:41:00.000Z",
+    "cost_cad": 0.0029,
+    "tokens": 697,
+    "canonical_id": "cq-003"
+  },
+  {
+    "id": "ql-0034",
+    "user_id": "usr-04",
+    "query": "margin risk this week",
+    "timestamp": "2026-06-28T11:04:00.000Z",
+    "cost_cad": 0.0017,
+    "tokens": 1481,
+    "canonical_id": "cq-004"
+  },
+  {
+    "id": "ql-0035",
+    "user_id": "usr-05",
+    "query": "delayed cilantro load",
+    "timestamp": "2026-06-28T10:27:00.000Z",
+    "cost_cad": 0.0013,
+    "tokens": 1570,
+    "canonical_id": "cq-005"
+  },
+  {
+    "id": "ql-0036",
+    "user_id": "usr-01",
+    "query": "carrot grade mix",
+    "timestamp": "2026-06-28T09:50:00.000Z",
+    "cost_cad": 0.002,
+    "tokens": 1325,
+    "canonical_id": "cq-006"
+  },
+  {
+    "id": "ql-0037",
+    "user_id": "usr-02",
+    "query": "broccoli price forecast",
+    "timestamp": "2026-06-28T09:13:00.000Z",
+    "cost_cad": 0.0018,
+    "tokens": 1101,
+    "canonical_id": "cq-001"
+  },
+  {
+    "id": "ql-0038",
+    "user_id": "usr-03",
+    "query": "spinach rejection exposure",
+    "timestamp": "2026-06-28T08:36:00.000Z",
+    "cost_cad": 0.0039,
+    "tokens": 538,
+    "canonical_id": "cq-002"
+  },
+  {
+    "id": "ql-0039",
+    "user_id": "usr-04",
+    "query": "romaine yield vs target",
+    "timestamp": "2026-06-28T07:59:00.000Z",
+    "cost_cad": 0.0026,
+    "tokens": 1146,
+    "canonical_id": "cq-003"
+  },
+  {
+    "id": "ql-0040",
+    "user_id": "usr-05",
+    "query": "margin risk this week",
+    "timestamp": "2026-06-28T07:22:00.000Z",
+    "cost_cad": 0.0045,
+    "tokens": 689,
+    "canonical_id": "cq-004"
+  }
+]

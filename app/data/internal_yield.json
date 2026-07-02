@@ -1,0 +1,137 @@
+[
+  {
+    "id": "yld-001",
+    "commodity_id": "com-romaine",
+    "period": "2026-W26",
+    "input_qty": 3084,
+    "output_qty": 2467,
+    "yield_pct": 80,
+    "target_pct": 84
+  },
+  {
+    "id": "yld-002",
+    "commodity_id": "com-iceberg",
+    "period": "2026-W26",
+    "input_qty": 3518,
+    "output_qty": 2885,
+    "yield_pct": 82,
+    "target_pct": 86
+  },
+  {
+    "id": "yld-003",
+    "commodity_id": "com-greenleaf",
+    "period": "2026-W26",
+    "input_qty": 2400,
+    "output_qty": 2088,
+    "yield_pct": 87,
+    "target_pct": 89
+  },
+  {
+    "id": "yld-004",
+    "commodity_id": "com-spinach",
+    "period": "2026-W26",
+    "input_qty": 4262,
+    "output_qty": 3708,
+    "yield_pct": 87,
+    "target_pct": 87
+  },
+  {
+    "id": "yld-005",
+    "commodity_id": "com-springmix",
+    "period": "2026-W26",
+    "input_qty": 2970,
+    "output_qty": 2465,
+    "yield_pct": 83,
+    "target_pct": 89
+  },
+  {
+    "id": "yld-006",
+    "commodity_id": "com-kale",
+    "period": "2026-W26",
+    "input_qty": 2469,
+    "output_qty": 2148,
+    "yield_pct": 87,
+    "target_pct": 90
+  },
+  {
+    "id": "yld-007",
+    "commodity_id": "com-arugula",
+    "period": "2026-W26",
+    "input_qty": 1612,
+    "output_qty": 1338,
+    "yield_pct": 83,
+    "target_pct": 87
+  },
+  {
+    "id": "yld-008",
+    "commodity_id": "com-carrots",
+    "period": "2026-W26",
+    "input_qty": 4257,
+    "output_qty": 3533,
+    "yield_pct": 83,
+    "target_pct": 87
+  },
+  {
+    "id": "yld-009",
+    "commodity_id": "com-broccoli",
+    "period": "2026-W26",
+    "input_qty": 2386,
+    "output_qty": 1885,
+    "yield_pct": 79,
+    "target_pct": 84
+  },
+  {
+    "id": "yld-010",
+    "commodity_id": "com-cauliflower",
+    "period": "2026-W26",
+    "input_qty": 3010,
+    "output_qty": 2559,
+    "yield_pct": 85,
+    "target_pct": 92
+  },
+  {
+    "id": "yld-011",
+    "commodity_id": "com-cabbage",
+    "period": "2026-W26",
+    "input_qty": 1447,
+    "output_qty": 1172,
+    "yield_pct": 81,
+    "target_pct": 86
+  },
+  {
+    "id": "yld-012",
+    "commodity_id": "com-redonion",
+    "period": "2026-W26",
+    "input_qty": 2630,
+    "output_qty": 2025,
+    "yield_pct": 77,
+    "target_pct": 82
+  },
+  {
+    "id": "yld-013",
+    "commodity_id": "com-celery",
+    "period": "2026-W26",
+    "input_qty": 3111,
+    "output_qty": 2582,
+    "yield_pct": 83,
+    "target_pct": 84
+  },
+  {
+    "id": "yld-014",
+    "commodity_id": "com-bellpepper",
+    "period": "2026-W26",
+    "input_qty": 3635,
+    "output_qty": 3053,
+    "yield_pct": 84,
+    "target_pct": 90
+  },
+  {
+    "id": "yld-015",
+    "commodity_id": "com-cilantro",
+    "period": "2026-W26",
+    "input_qty": 2124,
+    "output_qty": 1933,
+    "yield_pct": 91,
+    "target_pct": 92
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "inv-001",
+    "commodity_id": "com-romaine",
+    "facility_id": "fac-01",
+    "qty_on_hand": 339,
+    "unit": "CS",
+    "age_days": 2,
+    "location": "COOLER-3",
+    "status": "ok"
+  },
+  {
+    "id": "inv-002",
+    "commodity_id": "com-iceberg",
+    "facility_id": "fac-01",
+    "qty_on_hand": 412,
+    "unit": "CS",
+    "age_days": 3,
+    "location": "COOLER-4",
+    "status": "watch"
+  },
+  {
+    "id": "inv-003",
+    "commodity_id": "com-greenleaf",
+    "facility_id": "fac-01",
+    "qty_on_hand": 174,
+    "unit": "CS",
+    "age_days": 3,
+    "location": "COOLER-1",
+    "status": "ok"
+  },
+  {
+    "id": "inv-004",
+    "commodity_id": "com-spinach",
+    "facility_id": "fac-01",
+    "qty_on_hand": 55,
+    "unit": "LB",
+    "age_days": 4,
+    "location": "COOLER-2",
+    "status": "ok"
+  },
+  {
+    "id": "inv-005",
+    "commodity_id": "com-springmix",
+    "facility_id": "fac-01",
+    "qty_on_hand": 164,
+    "unit": "LB",
+    "age_days": 1,
+    "location": "COOLER-3",
+    "status": "ok"
+  },
+  {
+    "id": "inv-006",
+    "commodity_id": "com-kale",
+    "facility_id": "fac-01",
+    "qty_on_hand": 55,
+    "unit": "CS",
+    "age_days": 1,
+    "location": "COOLER-4",
+    "status": "ok"
+  },
+  {
+    "id": "inv-007",
+    "commodity_id": "com-arugula",
+    "facility_id": "fac-01",
+    "qty_on_hand": 430,
+    "unit": "LB",
+    "age_days": 0,
+    "location": "COOLER-1",
+    "status": "watch"
+  },
+  {
+    "id": "inv-008",
+    "commodity_id": "com-carrots",
+    "facility_id": "fac-01",
+    "qty_on_hand": 171,
+    "unit": "LB",
+    "age_days": 2,
+    "location": "COOLER-2",
+    "status": "ok"
+  },
+  {
+    "id": "inv-009",
+    "commodity_id": "com-broccoli",
+    "facility_id": "fac-01",
+    "qty_on_hand": 403,
+    "unit": "CS",
+    "age_days": 0,
+    "location": "COOLER-3",
+    "status": "ok"
+  },
+  {
+    "id": "inv-010",
+    "commodity_id": "com-cauliflower",
+    "facility_id": "fac-01",
+    "qty_on_hand": 239,
+    "unit": "CS",
+    "age_days": 2,
+    "location": "COOLER-4",
+    "status": "ok"
+  },
+  {
+    "id": "inv-011",
+    "commodity_id": "com-cabbage",
+    "facility_id": "fac-01",
+    "qty_on_hand": 379,
+    "unit": "CS",
+    "age_days": 5,
+    "location": "COOLER-1",
+    "status": "ok"
+  },
+  {
+    "id": "inv-012",
+    "commodity_id": "com-redonion",
+    "facility_id": "fac-01",
+    "qty_on_hand": 169,
+    "unit": "LB",
+    "age_days": 1,
+    "location": "COOLER-2",
+    "status": "watch"
+  },
+  {
+    "id": "inv-013",
+    "commodity_id": "com-celery",
+    "facility_id": "fac-01",
+    "qty_on_hand": 435,
+    "unit": "CS",
+    "age_days": 4,
+    "location": "COOLER-3",
+    "status": "ok"
+  },
+  {
+    "id": "inv-014",
+    "commodity_id": "com-bellpepper",
+    "facility_id": "fac-01",
+    "qty_on_hand": 344,
+    "unit": "CS",
+    "age_days": 4,
+    "location": "COOLER-4",
+    "status": "ok"
+  },
+  {
+    "id": "inv-015",
+    "commodity_id": "com-cilantro",
+    "facility_id": "fac-01",
+    "qty_on_hand": 406,
+    "unit": "CS",
+    "age_days": 1,
+    "location": "COOLER-1",
+    "status": "ok"
+  }
+]

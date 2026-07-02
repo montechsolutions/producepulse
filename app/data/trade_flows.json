@@ -1,0 +1,52 @@
+[
+  {
+    "id": "trd-001",
+    "commodity_id": "com-broccoli",
+    "origin_country": "Mexico",
+    "dest_country": "USA",
+    "volume": 8200,
+    "unit": "MT",
+    "period": "2026-06",
+    "direction": "import"
+  },
+  {
+    "id": "trd-002",
+    "commodity_id": "com-cilantro",
+    "origin_country": "Mexico",
+    "dest_country": "USA",
+    "volume": 1450,
+    "unit": "MT",
+    "period": "2026-06",
+    "direction": "import"
+  },
+  {
+    "id": "trd-003",
+    "commodity_id": "com-cauliflower",
+    "origin_country": "Mexico",
+    "dest_country": "USA",
+    "volume": 3100,
+    "unit": "MT",
+    "period": "2026-06",
+    "direction": "import"
+  },
+  {
+    "id": "trd-004",
+    "commodity_id": "com-carrots",
+    "origin_country": "USA",
+    "dest_country": "Canada",
+    "volume": 5600,
+    "unit": "MT",
+    "period": "2026-06",
+    "direction": "export"
+  },
+  {
+    "id": "trd-005",
+    "commodity_id": "com-romaine",
+    "origin_country": "USA",
+    "dest_country": "Canada",
+    "volume": 4200,
+    "unit": "MT",
+    "period": "2026-06",
+    "direction": "export"
+  }
+]

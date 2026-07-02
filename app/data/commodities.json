@@ -1,0 +1,114 @@
+[
+  {
+    "id": "com-romaine",
+    "name": "Romaine",
+    "category": "Leafy Greens",
+    "unit": "CS",
+    "spec": "24ct"
+  },
+  {
+    "id": "com-iceberg",
+    "name": "Iceberg",
+    "category": "Leafy Greens",
+    "unit": "CS",
+    "spec": "24ct"
+  },
+  {
+    "id": "com-greenleaf",
+    "name": "Green Leaf",
+    "category": "Leafy Greens",
+    "unit": "CS",
+    "spec": "24ct"
+  },
+  {
+    "id": "com-spinach",
+    "name": "Spinach",
+    "category": "Leafy Greens",
+    "unit": "LB",
+    "spec": "baby"
+  },
+  {
+    "id": "com-springmix",
+    "name": "Spring Mix",
+    "category": "Leafy Greens",
+    "unit": "LB",
+    "spec": "washed"
+  },
+  {
+    "id": "com-kale",
+    "name": "Kale",
+    "category": "Leafy Greens",
+    "unit": "CS",
+    "spec": "24ct"
+  },
+  {
+    "id": "com-arugula",
+    "name": "Arugula",
+    "category": "Leafy Greens",
+    "unit": "LB",
+    "spec": "baby"
+  },
+  {
+    "id": "com-carrots",
+    "name": "Carrots",
+    "category": "Root Veg",
+    "unit": "LB",
+    "spec": "jumbo"
+  },
+  {
+    "id": "com-broccoli",
+    "name": "Broccoli",
+    "category": "Cruciferous",
+    "unit": "CS",
+    "spec": "14ct"
+  },
+  {
+    "id": "com-cauliflower",
+    "name": "Cauliflower",
+    "category": "Cruciferous",
+    "unit": "CS",
+    "spec": "12ct"
+  },
+  {
+    "id": "com-cabbage",
+    "name": "Cabbage",
+    "category": "Cruciferous",
+    "unit": "CS",
+    "spec": "45lb"
+  },
+  {
+    "id": "com-redonion",
+    "name": "Red Onion",
+    "category": "Alliums",
+    "unit": "LB",
+    "spec": "jumbo"
+  },
+  {
+    "id": "com-celery",
+    "name": "Celery",
+    "category": "Stalk",
+    "unit": "CS",
+    "spec": "30ct"
+  },
+  {
+    "id": "com-bellpepper",
+    "name": "Bell Pepper",
+    "category": "Fruiting",
+    "unit": "CS",
+    "spec": "green"
+  },
+  {
+    "id": "com-cilantro",
+    "name": "Cilantro",
+    "category": "Herbs",
+    "unit": "CS",
+    "spec": "30ct"
+  },
+  {
+    "id": "com-mango",
+    "name": "Mango",
+    "category": "Tropical",
+    "unit": "CS",
+    "spec": "7-9ct"
+  }
+]

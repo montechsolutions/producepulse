@@ -1,0 +1,152 @@
+[
+  {
+    "id": "cst-001",
+    "commodity_id": "com-romaine",
+    "period": "2026-W26",
+    "material_cost": 18.5,
+    "labor_cost": 5.18,
+    "overhead": 2.59,
+    "total_cost": 26.27,
+    "unit": "$/CS"
+  },
+  {
+    "id": "cst-002",
+    "commodity_id": "com-iceberg",
+    "period": "2026-W26",
+    "material_cost": 14,
+    "labor_cost": 3.92,
+    "overhead": 1.96,
+    "total_cost": 19.88,
+    "unit": "$/CS"
+  },
+  {
+    "id": "cst-003",
+    "commodity_id": "com-greenleaf",
+    "period": "2026-W26",
+    "material_cost": 16,
+    "labor_cost": 4.48,
+    "overhead": 2.24,
+    "total_cost": 22.72,
+    "unit": "$/CS"
+  },
+  {
+    "id": "cst-004",
+    "commodity_id": "com-spinach",
+    "period": "2026-W26",
+    "material_cost": 1.85,
+    "labor_cost": 0.52,
+    "overhead": 0.26,
+    "total_cost": 2.63,
+    "unit": "$/LB"
+  },
+  {
+    "id": "cst-005",
+    "commodity_id": "com-springmix",
+    "period": "2026-W26",
+    "material_cost": 2.1,
+    "labor_cost": 0.59,
+    "overhead": 0.29,
+    "total_cost": 2.98,
+    "unit": "$/LB"
+  },
+  {
+    "id": "cst-006",
+    "commodity_id": "com-kale",
+    "period": "2026-W26",
+    "material_cost": 15,
+    "labor_cost": 4.2,
+    "overhead": 2.1,
+    "total_cost": 21.3,
+    "unit": "$/CS"
+  },
+  {
+    "id": "cst-007",
+    "commodity_id": "com-arugula",
+    "period": "2026-W26",
+    "material_cost": 2.4,
+    "labor_cost": 0.67,
+    "overhead": 0.34,
+    "total_cost": 3.41,
+    "unit": "$/LB"
+  },
+  {
+    "id": "cst-008",
+    "commodity_id": "com-carrots",
+    "period": "2026-W26",
+    "material_cost": 0.42,
+    "labor_cost": 0.12,
+    "overhead": 0.06,
+    "total_cost": 0.6,
+    "unit": "$/LB"
+  },
+  {
+    "id": "cst-009",
+    "commodity_id": "com-broccoli",
+    "period": "2026-W26",
+    "material_cost": 22,
+    "labor_cost": 6.16,
+    "overhead": 3.08,
+    "total_cost": 31.24,
+    "unit": "$/CS"
+  },
+  {
+    "id": "cst-010",
+    "commodity_id": "com-cauliflower",
+    "period": "2026-W26",
+    "material_cost": 24,
+    "labor_cost": 6.72,
+    "overhead": 3.36,
+    "total_cost": 34.08,
+    "unit": "$/CS"
+  },
+  {
+    "id": "cst-011",
+    "commodity_id": "com-cabbage",
+    "period": "2026-W26",
+    "material_cost": 12,
+    "labor_cost": 3.36,
+    "overhead": 1.68,
+    "total_cost": 17.04,
+    "unit": "$/CS"
+  },
+  {
+    "id": "cst-012",
+    "commodity_id": "com-redonion",
+    "period": "2026-W26",
+    "material_cost": 0.38,
+    "labor_cost": 0.11,
+    "overhead": 0.05,
+    "total_cost": 0.54,
+    "unit": "$/LB"
+  },
+  {
+    "id": "cst-013",
+    "commodity_id": "com-celery",
+    "period": "2026-W26",
+    "material_cost": 26,
+    "labor_cost": 7.28,
+    "overhead": 3.64,
+    "total_cost": 36.92,
+    "unit": "$/CS"
+  },
+  {
+    "id": "cst-014",
+    "commodity_id": "com-bellpepper",
+    "period": "2026-W26",
+    "material_cost": 19,
+    "labor_cost": 5.32,
+    "overhead": 2.66,
+    "total_cost": 26.98,
+    "unit": "$/CS"
+  },
+  {
+    "id": "cst-015",
+    "commodity_id": "com-cilantro",
+    "period": "2026-W26",
+    "material_cost": 13,
+    "labor_cost": 3.64,
+    "overhead": 1.82,
+    "total_cost": 18.46,
+    "unit": "$/CS"
+  }
+]

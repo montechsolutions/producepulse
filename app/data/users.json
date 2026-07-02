@@ -1,0 +1,37 @@
+[
+  {
+    "id": "usr-01",
+    "name": "Dana Whitfield",
+    "role": "Procurement Buyer",
+    "initials": "DW",
+    "email": "dwhitfield@goldenyield.ca"
+  },
+  {
+    "id": "usr-02",
+    "name": "Marcus Ostrander",
+    "role": "Operations Lead",
+    "initials": "MO",
+    "email": "mostrander@goldenyield.ca"
+  },
+  {
+    "id": "usr-03",
+    "name": "Priya Raman",
+    "role": "VP Supply Chain",
+    "initials": "PR",
+    "email": "praman@goldenyield.ca"
+  },
+  {
+    "id": "usr-04",
+    "name": "Cole Tanaka",
+    "role": "Category Buyer",
+    "initials": "CT",
+    "email": "ctanaka@goldenyield.ca"
+  },
+  {
+    "id": "usr-05",
+    "name": "Renée Lachance",
+    "role": "Quality Manager",
+    "initials": "RL",
+    "email": "rlachance@goldenyield.ca"
+  }
+]

@@ -1,0 +1,947 @@
+[
+  {
+    "id": "prc-0001",
+    "commodity_id": "com-romaine",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-23",
+    "price": 16.28,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0002",
+    "commodity_id": "com-romaine",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-24",
+    "price": 17.5,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0003",
+    "commodity_id": "com-romaine",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-25",
+    "price": 19.81,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0004",
+    "commodity_id": "com-romaine",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-26",
+    "price": 20.69,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0005",
+    "commodity_id": "com-romaine",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-27",
+    "price": 19.17,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0006",
+    "commodity_id": "com-romaine",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-28",
+    "price": 16.92,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0007",
+    "commodity_id": "com-romaine",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-29",
+    "price": 16.39,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0008",
+    "commodity_id": "com-iceberg",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-23",
+    "price": 12.32,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0009",
+    "commodity_id": "com-iceberg",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-24",
+    "price": 13.24,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0010",
+    "commodity_id": "com-iceberg",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-25",
+    "price": 14.99,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0011",
+    "commodity_id": "com-iceberg",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-26",
+    "price": 15.66,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0012",
+    "commodity_id": "com-iceberg",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-27",
+    "price": 14.51,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0013",
+    "commodity_id": "com-iceberg",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-28",
+    "price": 12.8,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0014",
+    "commodity_id": "com-iceberg",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-29",
+    "price": 12.41,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0015",
+    "commodity_id": "com-greenleaf",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-23",
+    "price": 16.81,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0016",
+    "commodity_id": "com-greenleaf",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-24",
+    "price": 17.92,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0017",
+    "commodity_id": "com-greenleaf",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-25",
+    "price": 16.93,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0018",
+    "commodity_id": "com-greenleaf",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-26",
+    "price": 14.93,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0019",
+    "commodity_id": "com-greenleaf",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-27",
+    "price": 14.09,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0020",
+    "commodity_id": "com-greenleaf",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-28",
+    "price": 15.34,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0021",
+    "commodity_id": "com-greenleaf",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-29",
+    "price": 17.31,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0022",
+    "commodity_id": "com-spinach",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-23",
+    "price": 1.63,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0023",
+    "commodity_id": "com-spinach",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-24",
+    "price": 1.75,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0024",
+    "commodity_id": "com-spinach",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-25",
+    "price": 1.98,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0025",
+    "commodity_id": "com-spinach",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-26",
+    "price": 2.07,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0026",
+    "commodity_id": "com-spinach",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-27",
+    "price": 1.92,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0027",
+    "commodity_id": "com-spinach",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-28",
+    "price": 1.69,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0028",
+    "commodity_id": "com-spinach",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-29",
+    "price": 1.64,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0029",
+    "commodity_id": "com-springmix",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-23",
+    "price": 2.21,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0030",
+    "commodity_id": "com-springmix",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-24",
+    "price": 2.35,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0031",
+    "commodity_id": "com-springmix",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-25",
+    "price": 2.22,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0032",
+    "commodity_id": "com-springmix",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-26",
+    "price": 1.96,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0033",
+    "commodity_id": "com-springmix",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-27",
+    "price": 1.85,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0034",
+    "commodity_id": "com-springmix",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-28",
+    "price": 2.01,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0035",
+    "commodity_id": "com-springmix",
+    "origin_id": "org-guanajuato",
+    "date": "2026-06-29",
+    "price": 2.27,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0036",
+    "commodity_id": "com-kale",
+    "origin_id": "org-salinas",
+    "date": "2026-06-23",
+    "price": 16.78,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0037",
+    "commodity_id": "com-kale",
+    "origin_id": "org-salinas",
+    "date": "2026-06-24",
+    "price": 15.57,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0038",
+    "commodity_id": "com-kale",
+    "origin_id": "org-salinas",
+    "date": "2026-06-25",
+    "price": 13.74,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0039",
+    "commodity_id": "com-kale",
+    "origin_id": "org-salinas",
+    "date": "2026-06-26",
+    "price": 13.28,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0040",
+    "commodity_id": "com-kale",
+    "origin_id": "org-salinas",
+    "date": "2026-06-27",
+    "price": 14.7,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0041",
+    "commodity_id": "com-kale",
+    "origin_id": "org-salinas",
+    "date": "2026-06-28",
+    "price": 16.45,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0042",
+    "commodity_id": "com-kale",
+    "origin_id": "org-salinas",
+    "date": "2026-06-29",
+    "price": 16.61,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0043",
+    "commodity_id": "com-arugula",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-23",
+    "price": 2.11,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0044",
+    "commodity_id": "com-arugula",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-24",
+    "price": 2.27,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0045",
+    "commodity_id": "com-arugula",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-25",
+    "price": 2.57,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0046",
+    "commodity_id": "com-arugula",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-26",
+    "price": 2.68,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0047",
+    "commodity_id": "com-arugula",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-27",
+    "price": 2.49,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0048",
+    "commodity_id": "com-arugula",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-28",
+    "price": 2.2,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0049",
+    "commodity_id": "com-arugula",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-29",
+    "price": 2.13,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0050",
+    "commodity_id": "com-carrots",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-23",
+    "price": 0.37,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0051",
+    "commodity_id": "com-carrots",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-24",
+    "price": 0.4,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0052",
+    "commodity_id": "com-carrots",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-25",
+    "price": 0.45,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0053",
+    "commodity_id": "com-carrots",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-26",
+    "price": 0.47,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0054",
+    "commodity_id": "com-carrots",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-27",
+    "price": 0.44,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0055",
+    "commodity_id": "com-carrots",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-28",
+    "price": 0.38,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0056",
+    "commodity_id": "com-carrots",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-29",
+    "price": 0.37,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0057",
+    "commodity_id": "com-broccoli",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-23",
+    "price": 20.58,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0058",
+    "commodity_id": "com-broccoli",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-24",
+    "price": 23.34,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0059",
+    "commodity_id": "com-broccoli",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-25",
+    "price": 24.63,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0060",
+    "commodity_id": "com-broccoli",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-26",
+    "price": 23.05,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0061",
+    "commodity_id": "com-broccoli",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-27",
+    "price": 20.32,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0062",
+    "commodity_id": "com-broccoli",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-28",
+    "price": 19.42,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0063",
+    "commodity_id": "com-broccoli",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-29",
+    "price": 21.35,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0064",
+    "commodity_id": "com-cauliflower",
+    "origin_id": "org-santamaria",
+    "date": "2026-06-23",
+    "price": 25.87,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0065",
+    "commodity_id": "com-cauliflower",
+    "origin_id": "org-santamaria",
+    "date": "2026-06-24",
+    "price": 22.9,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0066",
+    "commodity_id": "com-cauliflower",
+    "origin_id": "org-santamaria",
+    "date": "2026-06-25",
+    "price": 21.13,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0067",
+    "commodity_id": "com-cauliflower",
+    "origin_id": "org-santamaria",
+    "date": "2026-06-26",
+    "price": 22.5,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0068",
+    "commodity_id": "com-cauliflower",
+    "origin_id": "org-santamaria",
+    "date": "2026-06-27",
+    "price": 25.51,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0069",
+    "commodity_id": "com-cauliflower",
+    "origin_id": "org-santamaria",
+    "date": "2026-06-28",
+    "price": 26.87,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0070",
+    "commodity_id": "com-cauliflower",
+    "origin_id": "org-santamaria",
+    "date": "2026-06-29",
+    "price": 25.1,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0071",
+    "commodity_id": "com-cabbage",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-23",
+    "price": 10.56,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0072",
+    "commodity_id": "com-cabbage",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-24",
+    "price": 11.35,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0073",
+    "commodity_id": "com-cabbage",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-25",
+    "price": 12.85,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0074",
+    "commodity_id": "com-cabbage",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-26",
+    "price": 13.42,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0075",
+    "commodity_id": "com-cabbage",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-27",
+    "price": 12.44,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0076",
+    "commodity_id": "com-cabbage",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-28",
+    "price": 10.98,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0077",
+    "commodity_id": "com-cabbage",
+    "origin_id": "org-oxnard",
+    "date": "2026-06-29",
+    "price": 10.63,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0078",
+    "commodity_id": "com-redonion",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-23",
+    "price": 0.36,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0079",
+    "commodity_id": "com-redonion",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-24",
+    "price": 0.4,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0080",
+    "commodity_id": "com-redonion",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-25",
+    "price": 0.43,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0081",
+    "commodity_id": "com-redonion",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-26",
+    "price": 0.4,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0082",
+    "commodity_id": "com-redonion",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-27",
+    "price": 0.35,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0083",
+    "commodity_id": "com-redonion",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-28",
+    "price": 0.34,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0084",
+    "commodity_id": "com-redonion",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-29",
+    "price": 0.37,
+    "unit": "$/LB",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0085",
+    "commodity_id": "com-celery",
+    "origin_id": "org-huron",
+    "date": "2026-06-23",
+    "price": 24.3,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0086",
+    "commodity_id": "com-celery",
+    "origin_id": "org-huron",
+    "date": "2026-06-24",
+    "price": 22.9,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0087",
+    "commodity_id": "com-celery",
+    "origin_id": "org-huron",
+    "date": "2026-06-25",
+    "price": 24.88,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0088",
+    "commodity_id": "com-celery",
+    "origin_id": "org-huron",
+    "date": "2026-06-26",
+    "price": 28.09,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0089",
+    "commodity_id": "com-celery",
+    "origin_id": "org-huron",
+    "date": "2026-06-27",
+    "price": 29.01,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0090",
+    "commodity_id": "com-celery",
+    "origin_id": "org-huron",
+    "date": "2026-06-28",
+    "price": 26.64,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0091",
+    "commodity_id": "com-celery",
+    "origin_id": "org-huron",
+    "date": "2026-06-29",
+    "price": 23.57,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0092",
+    "commodity_id": "com-bellpepper",
+    "origin_id": "org-imperial",
+    "date": "2026-06-23",
+    "price": 21.26,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0093",
+    "commodity_id": "com-bellpepper",
+    "origin_id": "org-imperial",
+    "date": "2026-06-24",
+    "price": 20.3,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0094",
+    "commodity_id": "com-bellpepper",
+    "origin_id": "org-imperial",
+    "date": "2026-06-25",
+    "price": 17.92,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0095",
+    "commodity_id": "com-bellpepper",
+    "origin_id": "org-imperial",
+    "date": "2026-06-26",
+    "price": 16.72,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0096",
+    "commodity_id": "com-bellpepper",
+    "origin_id": "org-imperial",
+    "date": "2026-06-27",
+    "price": 18.01,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0097",
+    "commodity_id": "com-bellpepper",
+    "origin_id": "org-imperial",
+    "date": "2026-06-28",
+    "price": 20.38,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0098",
+    "commodity_id": "com-bellpepper",
+    "origin_id": "org-imperial",
+    "date": "2026-06-29",
+    "price": 21.24,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0099",
+    "commodity_id": "com-cilantro",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-23",
+    "price": 12.16,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0100",
+    "commodity_id": "com-cilantro",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-24",
+    "price": 13.79,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0101",
+    "commodity_id": "com-cilantro",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-25",
+    "price": 14.56,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0102",
+    "commodity_id": "com-cilantro",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-26",
+    "price": 13.62,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0103",
+    "commodity_id": "com-cilantro",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-27",
+    "price": 12,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0104",
+    "commodity_id": "com-cilantro",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-28",
+    "price": 11.48,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  },
+  {
+    "id": "prc-0105",
+    "commodity_id": "com-cilantro",
+    "origin_id": "org-bakersfield",
+    "date": "2026-06-29",
+    "price": 12.61,
+    "unit": "$/CS",
+    "source_id": "src-usda-terminal"
+  }
+]

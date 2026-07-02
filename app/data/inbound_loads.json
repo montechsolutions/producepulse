@@ -1,0 +1,134 @@
+[
+  {
+    "id": "in-001",
+    "supplier_id": "sup-taylor",
+    "commodity_id": "com-romaine",
+    "eta": "2026-06-29T09:30:00.000Z",
+    "qty": 89,
+    "unit": "CS",
+    "status": "in-transit",
+    "temp_ok": false,
+    "po_number": "PO-2606100"
+  },
+  {
+    "id": "in-002",
+    "supplier_id": "sup-duda",
+    "commodity_id": "com-iceberg",
+    "eta": "2026-06-29T13:30:00.000Z",
+    "qty": 155,
+    "unit": "CS",
+    "status": "in-transit",
+    "temp_ok": true,
+    "po_number": "PO-2606101"
+  },
+  {
+    "id": "in-003",
+    "supplier_id": "sup-tanimura",
+    "commodity_id": "com-greenleaf",
+    "eta": "2026-06-29T17:30:00.000Z",
+    "qty": 315,
+    "unit": "CS",
+    "status": "checked-in",
+    "temp_ok": true,
+    "po_number": "PO-2606102"
+  },
+  {
+    "id": "in-004",
+    "supplier_id": "sup-church",
+    "commodity_id": "com-spinach",
+    "eta": "2026-06-29T21:30:00.000Z",
+    "qty": 71,
+    "unit": "LB",
+    "status": "scheduled",
+    "temp_ok": true,
+    "po_number": "PO-2606103"
+  },
+  {
+    "id": "in-005",
+    "supplier_id": "sup-gonzales",
+    "commodity_id": "com-springmix",
+    "eta": "2026-06-30T01:30:00.000Z",
+    "qty": 122,
+    "unit": "LB",
+    "status": "in-transit",
+    "temp_ok": true,
+    "po_number": "PO-2606104"
+  },
+  {
+    "id": "in-006",
+    "supplier_id": "sup-bonipak",
+    "commodity_id": "com-kale",
+    "eta": "2026-06-30T05:30:00.000Z",
+    "qty": 350,
+    "unit": "CS",
+    "status": "in-transit",
+    "temp_ok": true,
+    "po_number": "PO-2606105"
+  },
+  {
+    "id": "in-007",
+    "supplier_id": "sup-grimmway",
+    "commodity_id": "com-arugula",
+    "eta": "2026-06-30T09:30:00.000Z",
+    "qty": 331,
+    "unit": "LB",
+    "status": "checked-in",
+    "temp_ok": true,
+    "po_number": "PO-2606106"
+  },
+  {
+    "id": "in-008",
+    "supplier_id": "sup-drivelines",
+    "commodity_id": "com-carrots",
+    "eta": "2026-06-30T13:30:00.000Z",
+    "qty": 270,
+    "unit": "LB",
+    "status": "scheduled",
+    "temp_ok": false,
+    "po_number": "PO-2606107"
+  },
+  {
+    "id": "in-009",
+    "supplier_id": "sup-taylor",
+    "commodity_id": "com-broccoli",
+    "eta": "2026-06-30T17:30:00.000Z",
+    "qty": 180,
+    "unit": "CS",
+    "status": "in-transit",
+    "temp_ok": true,
+    "po_number": "PO-2606108"
+  },
+  {
+    "id": "in-010",
+    "supplier_id": "sup-duda",
+    "commodity_id": "com-cauliflower",
+    "eta": "2026-06-30T21:30:00.000Z",
+    "qty": 228,
+    "unit": "CS",
+    "status": "in-transit",
+    "temp_ok": true,
+    "po_number": "PO-2606109"
+  },
+  {
+    "id": "in-011",
+    "supplier_id": "sup-tanimura",
+    "commodity_id": "com-cabbage",
+    "eta": "2026-07-01T01:30:00.000Z",
+    "qty": 269,
+    "unit": "CS",
+    "status": "checked-in",
+    "temp_ok": true,
+    "po_number": "PO-2606110"
+  },
+  {
+    "id": "in-012",
+    "supplier_id": "sup-church",
+    "commodity_id": "com-redonion",
+    "eta": "2026-07-01T05:30:00.000Z",
+    "qty": 216,
+    "unit": "LB",
+    "status": "scheduled",
+    "temp_ok": true,
+    "po_number": "PO-2606111"
+  }
+]

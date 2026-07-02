@@ -1,0 +1,58 @@
+[
+  {
+    "id": "sup-taylor",
+    "name": "Taylor Fresh Farms",
+    "origin_id": "org-salinas",
+    "rating": 4.6,
+    "terms": "Net 21"
+  },
+  {
+    "id": "sup-duda",
+    "name": "Duda Farm Fresh",
+    "origin_id": "org-oxnard",
+    "rating": 4.3,
+    "terms": "Net 30"
+  },
+  {
+    "id": "sup-tanimura",
+    "name": "Tanimura & Antle",
+    "origin_id": "org-salinas",
+    "rating": 4.7,
+    "terms": "Net 21"
+  },
+  {
+    "id": "sup-church",
+    "name": "Church Brothers",
+    "origin_id": "org-yuma",
+    "rating": 4.2,
+    "terms": "Net 30"
+  },
+  {
+    "id": "sup-gonzales",
+    "name": "Gonzales Produce Co",
+    "origin_id": "org-guanajuato",
+    "rating": 3.9,
+    "terms": "Net 45"
+  },
+  {
+    "id": "sup-bonipak",
+    "name": "Bonipak",
+    "origin_id": "org-santamaria",
+    "rating": 4.4,
+    "terms": "Net 21"
+  },
+  {
+    "id": "sup-grimmway",
+    "name": "Grimmway Farms",
+    "origin_id": "org-bakersfield",
+    "rating": 4.5,
+    "terms": "Net 30"
+  },
+  {
+    "id": "sup-drivelines",
+    "name": "Driveline Fresh",
+    "origin_id": "org-imperial",
+    "rating": 4,
+    "terms": "Net 30"
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "id": "src-usda-terminal",
+    "name": "USDA Terminal Market",
+    "layer": "Market",
+    "status": "green",
+    "last_sync": "2026-06-29T05:30:00.000Z",
+    "cadence": "Daily 06:00",
+    "records": 14820,
+    "kind": "API"
+  },
+  {
+    "id": "src-shipping-point",
+    "name": "USDA Shipping Point",
+    "layer": "Market",
+    "status": "green",
+    "last_sync": "2026-06-29T04:30:00.000Z",
+    "cadence": "Daily 06:00",
+    "records": 9310,
+    "kind": "API"
+  },
+  {
+    "id": "src-mx-customs",
+    "name": "MX Customs Trade Feed",
+    "layer": "Market",
+    "status": "amber",
+    "last_sync": "2026-06-28T00:30:00.000Z",
+    "cadence": "Weekly",
+    "records": 2140,
+    "kind": "File"
+  },
+  {
+    "id": "src-noaa",
+    "name": "NOAA Regional Weather",
+    "layer": "Weather",
+    "status": "green",
+    "last_sync": "2026-06-29T06:30:00.000Z",
+    "cadence": "Hourly",
+    "records": 52300,
+    "kind": "API"
+  },
+  {
+    "id": "src-gdd",
+    "name": "Growing Degree Days Model",
+    "layer": "Weather",
+    "status": "green",
+    "last_sync": "2026-06-29T03:30:00.000Z",
+    "cadence": "Daily",
+    "records": 6100,
+    "kind": "Model"
+  },
+  {
+    "id": "src-erp",
+    "name": "ERP — Orders & Inventory",
+    "layer": "Internal",
+    "status": "green",
+    "last_sync": "2026-06-29T06:55:00.000Z",
+    "cadence": "Every 15 min",
+    "records": 41200,
+    "kind": "DB"
+  },
+  {
+    "id": "src-wms",
+    "name": "WMS — Receiving & Yield",
+    "layer": "Internal",
+    "status": "green",
+    "last_sync": "2026-06-29T06:40:00.000Z",
+    "cadence": "Every 15 min",
+    "records": 38650,
+    "kind": "DB"
+  },
+  {
+    "id": "src-qc",
+    "name": "QC Inspection Log",
+    "layer": "Internal",
+    "status": "green",
+    "last_sync": "2026-06-29T02:30:00.000Z",
+    "cadence": "On event",
+    "records": 1870,
+    "kind": "DB"
+  },
+  {
+    "id": "src-postharvest",
+    "name": "Postharvest Science Library",
+    "layer": "Science",
+    "status": "green",
+    "last_sync": "2026-06-23T07:30:00.000Z",
+    "cadence": "Curated",
+    "records": 340,
+    "kind": "RAG"
+  },
+  {
+    "id": "src-agmet",
+    "name": "Ag Meteorology Journals",
+    "layer": "Science",
+    "status": "green",
+    "last_sync": "2026-06-20T07:30:00.000Z",
+    "cadence": "Curated",
+    "records": 520,
+    "kind": "RAG"
+  }
+]
